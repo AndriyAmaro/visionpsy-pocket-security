@@ -5,4 +5,4 @@ outputs/
 __pycache__/
 *.pyc
 logs/
-adapter_out/
+# adapter_out/ publicado no repo (44MB) — reproduz o LoRA local

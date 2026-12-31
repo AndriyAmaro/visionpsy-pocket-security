@@ -34,6 +34,7 @@ def avaliar_doc(arquivo: str, gt: dict, ablacao: str = None) -> dict:
         pii = [p for p in pii if p["origem"] != "regex"]
     textos_detectados = {normalizar(p["texto"]) for p in pii}
     gt_pii = gt.get("pii", [])
+    gt_norm = {normalizar(g["valor"]) for g in gt_pii if normalizar(g["valor"]) and len(normalizar(g["valor"])) >= 3}
     acertos = 0
     detalhes = []
     for g in gt_pii:
@@ -45,6 +46,12 @@ def avaliar_doc(arquivo: str, gt: dict, ablacao: str = None) -> dict:
         detalhes.append({"esperado": g["valor"][:50], "tipo": g["tipo"], "achou": match})
     total = len(gt_pii)
     recall = acertos / total if total else 0
+    # FP de tarja (over-redaction): detectado que não casa com nenhum PII do ground truth
+    fps = []
+    for p in pii:
+        pn = normalizar(p["texto"])
+        if pn and len(pn) >= 3 and not any(pn in g or g in pn for g in gt_norm):
+            fps.append({"tipo": p["tipo"], "texto": p["texto"][:50], "origem": p.get("origem", "?")})
     return {
         "arquivo": arquivo,
         "regime": gt.get("regime"),
@@ -53,6 +60,8 @@ def avaliar_doc(arquivo: str, gt: dict, ablacao: str = None) -> dict:
         "acertos": acertos,
         "recall": round(recall, 3),
         "n_detectados": len(pii),
+        "fp_tarja": len(fps),
+        "fp_detalhes": fps,
         "latencia_s": r["latencia_total_s"],
         "detalhes": detalhes,
     }
@@ -91,14 +100,20 @@ def main():
         print(f"  {reg}: {statistics.mean(rs):.3f} ± {statistics.stdev(rs) if len(rs)>1 else 0:.3f} (n={len(rs)})")
     print(f"Tempo total: {total_s:.1f}s ({total_s/len(recalls):.1f}s/doc)")
 
-    # erros (onde erra)
+    # erros (onde erra) + FP de tarja (over-redaction)
     erros = []
+    fps = []
     for r in resultados:
         for d in r["detalhes"]:
             if not d["achou"]:
                 erros.append(f"{r['arquivo']} ({r['regime']}): NAO achou {d['tipo']}='{d['esperado']}'")
-    print(f"\nErros ({len(erros)}):")
+        for f in r.get("fp_detalhes", []):
+            fps.append(f"{r['arquivo']} ({r['regime']}): tarjou FP {f['tipo']}='{f['texto']}' [{f['origem']}]")
+    print(f"\nErros de recall ({len(erros)}):")
     for e in erros[:20]:
+        print(f"  {e}")
+    print(f"\nFP de tarja / over-redaction ({len(fps)}):")
+    for e in fps[:20]:
         print(f"  {e}")
 
     # salvar
@@ -112,6 +127,8 @@ def main():
         "tempo_total_s": round(total_s, 1),
         "tempo_por_doc_s": round(total_s / len(recalls), 2),
         "erros": erros,
+        "fp_tarja_total": len(fps),
+        "fp_tarja_detalhes": fps,
         "resultados": resultados,
     }
     nome = f"eval_{ablacao or 'completo'}_{int(time.time())}.json"

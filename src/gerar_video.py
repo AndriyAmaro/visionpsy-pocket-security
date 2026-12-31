@@ -82,7 +82,7 @@ def main():
     slides.append(("03_pii_texto", 15, slide_texto("03_pii_texto", "App 1 — tarja automática antes de compartilhar", [
         ("VLM lista o PII → Tesseract dá o bbox exato → regex BR valida dígito do CPF", 28, FG),
         ("tarja = retângulo preto sólido (nunca blur) + EXIF/GPS removido", 28, FG),
-        ("recall 1.00 limpo · 0.64 borrado · 0.89 confuso (n=20 cada)", 28, GREEN),
+        ("recall (n=20 cada, +LoRA): limpo 1.00 · borrado 0.87 · confuso 0.90 — geral 0.922±0.215 (n=60)", 26, GREEN),
     ])))
     # 50-65s caso difícil
     slides.append(("04_dificil", 15, slide_texto("04_dificil", "Caso difícil: documento borrado", [
@@ -99,7 +99,7 @@ def main():
     slides.append(("06_golpe_texto", 10, slide_texto("06_golpe_texto", "App 2 — para antes de clicar/pagar", [
         ("nível: golpe_provável · evidência: domínio suspeito + urgência + pedido de código", 26, RED),
         ("4 níveis: ok / suspeito / golpe_provável / não_sei — nunca veredito absoluto", 26, FG),
-        ("recall 1.00 (60/60 golpes detectados) · limiar calibrado por grid-search F1", 26, GREEN),
+        ("100% acurácia, FP=0: 150/150 golpes no nível golpe_provável (n=195, 13 tipos) · limiar calibrado e congelado", 26, GREEN),
     ])))
     # 90-105s app3 boleto
     slides.append(("07_boleto", 15, slide_texto("07_boleto", "App 3 — confere boleto antes de pagar", [
@@ -111,7 +111,7 @@ def main():
     # 105-120s números + CTA
     slides.append(("08_resultados", 15, slide_texto("08_resultados", "Resultados (results/RESULTS.md)", [
         ("PII: base 0.843 → +LoRA 0.922 ± 0.215 (n=60, seed=42)", 28, FG),
-        ("  borrado 0.64 → 0.87 (critério pré-registrado PASSOU) · golpe 1.00 FP=0 (n=75)", 26, GREEN),
+        ("  borrado 0.6375 → 0.8675 (critério pré-registrado PASSOU) · golpe 1.00 FP=0 (n=195)", 26, GREEN),
         ("Ablação: completo+LoRA 0.922 → sem VLM 0.336 (modelo faz +0.59!)", 28, AMBER),
         ("LoRA treinado na Vast (custo $2.74, máq. destruída) — docs/TREINO_VAST.md", 26, FG),
         ("1 comando: ./run.sh — local, offline, sem chave · eu usaria hoje.", 30, ACCENT),

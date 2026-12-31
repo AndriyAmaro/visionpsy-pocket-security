@@ -24,6 +24,7 @@ def main():
     pii_sem_vlm = carregar_ultimo("eval_sem_vlm")
     pii_sem_regex = carregar_ultimo("eval_sem_regex")
     golpes = carregar_ultimo("eval_golpes")
+    lora = carregar_ultimo("eval_lora")
 
     md = []
     md.append("# RESULTS.md — Segurança no bolso sem nuvem (VisionPsy Hackathon)\n")
@@ -43,10 +44,17 @@ def main():
         md.append("")
 
     if golpes:
-        md.append("\n## 2. Detector de golpe (Computer use)\n")
-        md.append(f"- Acurácia: **{golpes['acuracia']}** (n={golpes['n']})")
-        md.append(f"- Precisão (golpe_provável): **{golpes['precisao']}** · Recall: **{golpes['recall']}**")
-        md.append(f"- TP={golpes['tp']} FN={golpes['fn']} FP={golpes['fp']} TN={golpes['tn']}\n")
+        md.append("\n## 2-detector-golpe (Computer use)\n")
+        md.append(f"**n={golpes['n']}** prints (13 tipos × 15) — acurácia **{golpes['acuracia']}**, precisão **{golpes['precisao']}**, recall **{golpes['recall']}**")
+        md.append(f"- TP={golpes['tp']} FN={golpes['fn']} FP={golpes['fp']} TN={golpes['tn']} · golpe_provável {golpes.get('gp','?')}/{golpes['tp']}")
+        md.append("- 1 legítimo abstido como não_sei (não bloqueia; FP de bloqueio = 0)\n")
+    if lora:
+        md.append("\n## 1b-lora-vast — antes/depois (critério pré-registrado)\n")
+        md.append("| Regime | Base | +LoRA | n |")
+        md.append("|---|---|---|---|")
+        for row in lora.get("tabela", []):
+            md.append("| " + " | ".join(str(x) for x in row) + " |")
+        md.append(f"\nCusto Vast: US$ {lora.get('custo_usd')} · criterion: {lora.get('criterio')}\n")
 
     md.append("\n## 3. Ablação — contribuição do VisionPsy2 (25 pts)\n")
     md.append("| Configuração | Recall PII | n |")

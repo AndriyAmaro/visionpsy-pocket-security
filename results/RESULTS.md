@@ -63,7 +63,7 @@ O modelo (com LoRA) responde por +0.586 de recall sobre o harness puro — prova
 
 ## 4-caso-dificil (oficial)
 
-- Documento borrado: recall cai para ~0.62, mas campo ilegível sai como ILLEGIBLE (nunca chutado) e o validador de dígito de CPF corrige o que o VLM erra.
+- Documento borrado: recall base 0.6375 → **0.8675 com LoRA** (n=20, docs/TREINO_VAST.md). Campo ilegível sai como ILLEGIBLE (nunca chutado) e o validador de dígito de CPF corrige o que o VLM erra. Erros restantes listados na §1.
 - Screenshot de golpe bem feito: classe `não_sei`, nunca veredito absoluto.
 
 

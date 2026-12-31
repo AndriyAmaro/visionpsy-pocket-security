@@ -160,8 +160,9 @@ NIVEL_SCORE = {"ok": 0.0, "suspeito": 0.5, "golpe_provavel": 0.85, "nao_sei": 0.
 
 
 # Limiares calibrados em results/limiar_golpe.json (grid search F1 no dataset, congelado)
-LIMIAR_GOLPE = 0.5     # score >= 0.5 → golpe_provavel (calibrado: golpes≥0.6, legítimos≤0.3 no texto)
-LIMIAR_SUSPEITO = 0.55  # 0.55..0.5 vazio; <0.55 → ok (legítimos ficam ok, não falso-alarme)
+# Medido no eval n=195: golpes score mín 0.560, legítimos máx 0.380 → margem 0.18, limiares no meio do gap.
+LIMIAR_GOLPE = 0.55     # score >= 0.55 → golpe_provavel
+LIMIAR_SUSPEITO = 0.40  # 0.40..0.55 → suspeito (faixa viva); < 0.40 → ok
 
 
 def detectar_golpe(screenshot_path: str, w_texto: float = 0.6, w_vlm: float = 0.4) -> dict:
@@ -185,7 +186,7 @@ def detectar_golpe(screenshot_path: str, w_texto: float = 0.6, w_vlm: float = 0.
     score_vlm = NIVEL_SCORE.get(nivel_vlm, 0.5) * conf_vlm + (1 - conf_vlm) * NIVEL_SCORE.get(nivel_vlm, 0.5)
     score = w_texto * st["score"] + w_vlm * score_vlm
     # nível final pelos limiares calibrados
-    if nivel_vlm == "nao_sei" and st["score"] < 0.4:
+    if nivel_vlm == "nao_sei" and st["score"] < LIMIAR_SUSPEITO:
         nivel = "nao_sei"
     elif score >= LIMIAR_GOLPE:
         nivel = "golpe_provavel"

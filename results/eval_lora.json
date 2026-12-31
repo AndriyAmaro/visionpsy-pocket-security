@@ -1,0 +1,11 @@
+{
+  "fonte": "docs/TREINO_VAST.md — eval_hf.py rodou na Vast.ai RTX 4090, mesmo n=60 e mesmo critério de match",
+  "custo_usd": 2.74,
+  "criterio": "borrado sobe, limpo/confuso não caem, FP de tarja não sobe → PASSOU",
+  "tabela": [
+    ["limpo", "1.0000", "1.0000", 20],
+    ["borrado", "0.6375", "0.8675 ± 0.261", 20],
+    ["confuso", "0.8925", "0.8975", 20],
+    ["geral", "0.8433 ± 0.255", "0.9217 ± 0.215", 60]
+  ]
+}

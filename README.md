@@ -9,10 +9,11 @@
 [![Modelo](https://img.shields.io/badge/model-QVAC_VisionPsy2--850M-7c3aed)](https://huggingface.co/qvac/VisionPsy2-850M)
 [![Offline](https://img.shields.io/badge/inference-100%25_local/offline-22c55e)](#arquitetura)
 [![PT-BR](https://img.shields.io/badge/dominio-PT--BR_(CPF/CNPJ/PIX)-009c3b)](#)
-[![Licença](https://img.shields.io/badge/license-Apache_2.0-555)](#)
+[![Licença](https://img.shields.io/badge/license-Apache_2.0-555)](LICENSE)
 
 **[▶ Demo vídeo (2 min)](https://github.com/AndriyAmaro/visionpsy-pocket-security/releases/tag/v0.1-demo)** &nbsp;|&nbsp;
 **[Resultados com n](results/RESULTS.md)** &nbsp;|&nbsp;
+**[Writeup EN](docs/WRITEUP.md)** &nbsp;|&nbsp;
 **[Para o júri](#o-que-o-júri-pediu-e-onde-está)** &nbsp;|&nbsp;
 **[Rode em 1 comando](#rode-você-mesmo)**
 
@@ -30,7 +31,7 @@
   <tr><td align="right"><b>0.922</b></td><td>recall de tarja de PII com LoRA (±0.215, n=60 docs sintéticos BR), vs 0.843 do modelo base — <a href="results/RESULTS.md#1-tarja-pii--recall-por-regime-everyday">RESULTS.md §1</a></td></tr>
   <tr><td align="right"><b>0.64→0.87</b></td><td>recall no regime <b>borrado</b> (o caso difícil) após LoRA leve na Vast.ai: 0.6375→0.8675, critério pré-registrado, custo <b>US$ 2.74</b>, máquinas destruídas — melhoria declarada da janela 11–17/01 (<a href="results/RESULTS.md#1-tarja-pii--recall-por-regime-everyday">§1</a>, <a href="docs/TREINO_VAST.md">docs/TREINO_VAST.md</a>)</td></tr>
   <tr><td align="right"><b>+0.59</b></td><td>contribuição medida do VisionPsy2 (ablação): recall 0.922 com VLM vs 0.336 só regex+OCR (n=60) — prova dos 25 pontos (<a href="results/RESULTS.md#3-ablacao--contribuição-do-visionpsy2-25-pts">§3</a>)</td></tr>
-  <tr><td align="right"><b>100%</b></td><td>de divergência em boleto falso detectada (dígito CNPJ módulo 11 + valor lido ≠ esperado → "DIVERGENTE — não pague")</td></tr>
+  <tr><td align="right"><b>veredito</b></td><td>boleto adulterado → "DIVERGENTE — não pague" (dígito CNPJ módulo 11 + valor lido ≠ esperado); acurácia do veredito em n=30 boletos sintéticos — <a href="results/RESULTS.md#6-boleto">RESULTS.md §6</a></td></tr>
   <tr><td align="right"><b>4–6s</b></td><td>por print de golpe / foto de boleto na RTX 4050 6GB; tarja PII ~101s/doc (voto majoritário n=3 + TTA — o preço da precisão); média±desvio por pilar em <a href="results/LATENCIA.md">results/LATENCIA.md</a></td></tr>
   <tr><td align="right"><b>0</b></td><td>servidores, chaves de API ou bytes na nuvem na inferência — modelo ~550MB roda local via llama.cpp</td></tr>
   <tr><td align="right"><b>US$ 2.74</b></td><td>custo total do treino (Vast.ai RTX 4090, teto US$ 0.60/h respeitado, instâncias destruídas após uso)</td></tr>
