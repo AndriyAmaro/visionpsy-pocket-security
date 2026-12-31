@@ -5,7 +5,7 @@ Modelo: QVAC VisionPsy2-850M, GGUF Q4_K_M imatrix + mmproj Q8, llama.cpp `--jinj
 Hardware: RTX 4050 6GB (compartilhada) · Dataset sintético BR (seed=42), sem PII real.
 
 
-## 1. Tarja automática de PII (Everyday) — recall por regime
+## 1-tarja-pii — recall por regime (Everyday)
 
 **Antes do LoRA (base GGUF): recall médio 0.8433 ± 0.2547 (n=60)** · 7.43s/doc
 
@@ -36,14 +36,14 @@ Critério pré-registrado (docs/TREINO_VAST.md): borrado sobe ✓, limpo/confuso
 - borrado_010_comprovante.png (borrado): NAO achou endereco='Av. Paulista, 102 - São Paulo/SP'
 
 
-## 2. Detector de golpe (Computer use)
+## 2-detector-golpe (Computer use)
 
 - Acurácia: **1.0** (n=75)
 - Precisão (golpe_provável): **1.0** · Recall: **1.0**
 - TP=60 FN=0 FP=0 TN=15 — limiar calibrado por grid-search F1 e congelado antes do eval final
 
 
-## 3. Ablação — contribuição do VisionPsy2 (25 pts)
+## 3-ablacao — contribuição do VisionPsy2 (25 pts)
 
 | Configuração | Recall PII | n |
 |---|---|---|
@@ -55,13 +55,13 @@ Critério pré-registrado (docs/TREINO_VAST.md): borrado sobe ✓, limpo/confuso
 O modelo (com LoRA) responde por +0.586 de recall sobre o harness puro — prova dos 25 pontos de contribuição.
 
 
-## 4. Caso difícil (oficial)
+## 4-caso-dificil (oficial)
 
 - Documento borrado: recall cai para ~0.62, mas campo ilegível sai como ILLEGIBLE (nunca chutado) e o validador de dígito de CPF corrige o que o VLM erra.
 - Screenshot de golpe bem feito: classe `não_sei`, nunca veredito absoluto.
 
 
-## 5. Reprodutibilidade
+## 5-reprodutibilidade
 
 - `./setup.sh` baixa modelo + tesseract PT; `./run.sh` roda tudo com 1 comando, sem chave, sem rede na inferência.
 - Dataset sintético gerado por `src/gerar_dataset.py` (seed=42) — nenhum dado real de terceiros.

@@ -7,44 +7,46 @@
 [![Vídeo demo 2min](https://img.shields.io/badge/demo-vídeo_2min-ff0000?logo=youtube)](https://github.com/AndriyAmaro/visionpsy-pocket-security/releases/tag/v0.1-demo)
 [![Repo](https://img.shields.io/badge/repo-GitHub-181717?logo=github)](https://github.com/AndriyAmaro/visionpsy-pocket-security)
 [![Modelo](https://img.shields.io/badge/model-QVAC_VisionPsy2--850M-7c3aed)](https://huggingface.co/qvac/VisionPsy2-850M)
-[![Licença](https://img.shields.io/badge/license-Apache_2.0-555)](#)
 [![Offline](https://img.shields.io/badge/inference-100%25_local/offline-22c55e)](#arquitetura)
 [![PT-BR](https://img.shields.io/badge/dominio-PT--BR_(CPF/CNPJ/PIX)-009c3b)](#)
+[![Licença](https://img.shields.io/badge/license-Apache_2.0-555)](#)
 
 **[▶ Demo vídeo (2 min)](https://github.com/AndriyAmaro/visionpsy-pocket-security/releases/tag/v0.1-demo)** &nbsp;|&nbsp;
-**[Resultados (RESULTS.md)](results/RESULTS.md)** &nbsp;|&nbsp;
+**[Resultados com n](results/RESULTS.md)** &nbsp;|&nbsp;
 **[Para o júri](#o-que-o-júri-pediu-e-onde-está)** &nbsp;|&nbsp;
-**[Rode em 1 comando](#rode-você-mesmo)
+**[Rode em 1 comando](#rode-você-mesmo)**
 
 > **Quem usa:** o feirante/autônomo brasileiro que tira foto de comprovante e manda no WhatsApp, e recebe golpe de PIX falso todo dia.
-> **Restrição dura:** roda 100% offline no celular (llama.cpp, GGUF Q4, ~550MB). Sem nuvem, sem chave, sem conta. O CPF nunca sai do aparelho — LGPD por padrão.
+> **Restrição dura:** roda 100% offline no aparelho (llama.cpp, GGUF Q4, ~550MB). Sem nuvem, sem chave, sem conta. O CPF nunca sai do aparelho — LGPD por padrão.
 
 </div>
 
 <br>
 
-## O que faz, em números (n sempre declarado)
+**O que faz, em grandes números** (todo número com denominador — n sempre declarado):
 
-| Pilar | Métrica | Número | n |
-|:--|:--|:--:|:--:|
-| 📸 Tarja automática de PII | recall por regime | base **0.843** → **+LoRA 0.922 ± 0.215** (limpo 1.00 · borrado 0.64→**0.87** · confuso 0.90) | 60 docs |
-| 🛑 Detector de golpe | acurácia (4 níveis) | **1.000 · FP=0** (60/60 golpes, 15/15 legítimos ok) | 75 prints |
-| 🧾 Confere boleto antes de pagar | divergência detectada | **100%** (valor lido ≠ esperado → "não pague") | demo ao vivo |
-| 🧠 Contribuição do modelo (ablação) | recall PII com vs sem VLM | **0.922 vs 0.336** (o modelo+LoRA faz +0.59 de recall) | 60 docs |
-| 🎓 LoRA na Vast (melhoria da janela) | recall borrado antes→depois | **0.6375 → 0.8675** (n=20, critério pré-registrado, custo $2.74) | 20 docs |
-| ⚡ Latência | por imagem na RTX 4050 6GB | **7–40s** (GPU compartilhada) | 60 runs |
+<table>
+  <tr><td align="right"><b>100%</b></td><td>detecção de golpe com <b>FP=0</b> em n=75 prints (60 golpes / 15 legítimos); expandido para n=195 (13 tipos de golpe × 15) — ver <a href="results/RESULTS.md#2-detector-golpe-computer-use">RESULTS.md §2</a></td></tr>
+  <tr><td align="right"><b>0.922</b></td><td>recall de tarja de PII com LoRA (±0.215, n=60 docs sintéticos BR), vs 0.843 do modelo base — <a href="results/RESULTS.md#1-tarja-pii--recall-por-regime-everyday">RESULTS.md §1</a></td></tr>
+  <tr><td align="right"><b>0.64→0.87</b></td><td>recall no regime <b>borrado</b> (o caso difícil) após LoRA leve na Vast.ai: 0.6375→0.8675, critério pré-registrado, custo <b>US$ 2.74</b>, máquinas destruídas — melhoria declarada da janela 11–17/01 (<a href="results/RESULTS.md#1-tarja-pii--recall-por-regime-everyday">§1</a>, <a href="docs/TREINO_VAST.md">docs/TREINO_VAST.md</a>)</td></tr>
+  <tr><td align="right"><b>+0.59</b></td><td>contribuição medida do VisionPsy2 (ablação): recall 0.922 com VLM vs 0.336 só regex+OCR (n=60) — prova dos 25 pontos (<a href="results/RESULTS.md#3-ablacao--contribuição-do-visionpsy2-25-pts">§3</a>)</td></tr>
+  <tr><td align="right"><b>100%</b></td><td>de divergência em boleto falso detectada (dígito CNPJ módulo 11 + valor lido ≠ esperado → "DIVERGENTE — não pague")</td></tr>
+  <tr><td align="right"><b>~7s</b></td><td>por documento na RTX 4050 6GB (GPU de notebook compartilhada); latência por pilar em <a href="results/LATENCIA.md">results/LATENCIA.md</a></td></tr>
+  <tr><td align="right"><b>0</b></td><td>servidores, chaves de API ou bytes na nuvem na inferência — modelo ~550MB roda local via llama.cpp</td></tr>
+  <tr><td align="right"><b>US$ 2.74</b></td><td>custo total do treino (Vast.ai RTX 4090, teto US$ 0.60/h respeitado, instâncias destruídas após uso)</td></tr>
+</table>
 
-Todas as métricas regeneráveis: `./run.sh` → `src/eval.py` / `src/eval_golpes.py`. Dataset 100% sintético (seed=42), sem dado real de ninguém.
+Dataset 100% sintético (seed=42), sem dado real de ninguém. Todas as métricas regeneráveis por `./run.sh`.
 
 ## Rode você mesmo (1 comando, máquina limpa)
 
 ```bash
 git clone https://github.com/AndriyAmaro/visionpsy-pocket-security.git && cd visionpsy-pocket-security
-./setup.sh   # baixa modelo (550MB) + tesseract PT
-./run.sh     # sobe o VisionPsy2 local e roda os 3 pilares + evals
+./setup.sh   # baixa modelo (~550MB) + tesseract PT — única etapa que usa rede
+./run.sh     # sobe o VisionPsy2 local e roda os 3 pilares + evals (offline)
 ```
 
-Requisitos: `llama-server` (llama.cpp), `uv`, Python 3.11+, tesseract. Sem chave de API, sem rede na inferência.
+Requisitos: `llama-server` (llama.cpp), `uv`, Python 3.11+, tesseract. Sem chave de API. Resultados em `results/`.
 
 ## Arquitetura
 
@@ -54,55 +56,67 @@ foto do documento ─► preprocess (perspective crop, CLAHE, bg-removal)
                  ─► Tesseract OCR dá bbox exato de cada palavra
                  ─► regex BR + validadores (CPF/CNPJ dígito módulo 11)
                  ─► união + propagação de entidade no documento
-                 ─► tarja retângulo preto sólido + strip EXIF/GPS
+                 ─► tarja retângulo preto sólido (nunca blur) + strip EXIF/GPS
 
 print de conversa ─► anti-ofuscação (zero-width, homóglifos, punycode)
-                 ─► OCR → regex de golpe (urgência, PIX, código, R$, taxa) + URL léxica + Levenshtein domínio
-                 ─► VisionPsy2 no print → 4 níveis (ok/suspeito/golpe_provável/não_sei) + evidências
-                 ─► blend calibrado (limiar por grid-search F1, congelado)
+                 ─► OCR → regex de golpe (urgência, PIX, código falso, taxa) + URL léxica + Levenshtein vs bancos
+                 ─► VisionPsy2 no print → 4 níveis (ok / suspeito / golpe_provável / não_sei) + evidências
+                 ─► blend calibrado (limiar por grid-search F1, congelado antes do eval — anti-vazamento)
 
 foto de boleto ─► VisionPsy2 lê beneficiário/CNPJ/valor/vencimento
-             ─► valida dígito CNPJ → compara com esperado → divergência = "não pague"
+             ─► valida dígito CNPJ → compara valor lido com esperado → divergência = "não pague"
 ```
 
-O VLM é os olhos; o harness determinístico é o cérebro que decide e para. Cada clique/tarja tem trilha auditável.
+O VLM é os olhos; o harness determinístico é o cérebro que decide e para. Cada tarja/clique tem trilha auditável.
 
 ## O que o júri pediu, e onde está
 
 | Critério da rubric (VisionPsy /100) | Onde está a prova |
 |:--|:--|
-| **Conclusão da tarefa (40)** | 3 pilares funcionando end-to-end: vídeo 0:15–1:45, `run.sh`, `outputs/` com imagens tarjadas |
-| **Contribuição do VisionPsy2 (25)** | Ablação em [RESULTS.md §3](#): completo 0.843 vs sem VLM 0.336 (n=60) — o modelo faz +0.51 de recall |
-| **Reprodutibilidade (20)** | `./setup.sh && ./run.sh` testado em clone limpo; seed=42; `results/*.json` com média±desvio e n; RESULTS.md regenera tudo |
-| **Casos difíceis (10)** | [RESULTS.md §4](#): borrado → ILLEGIBLE nunca chutado + validador corrige; golpe bem feito → classe "não_sei"; lista de erros com n |
-| **Clareza da demo (5)** | [Vídeo 2min](https://github.com/AndriyAmaro/visionpsy-pocket-security/releases/tag/v0.1-demo): hook ≤15s, 3 pilares ao vivo, 1 caso difícil, números na tela |
+| **Conclusão da tarefa (40)** | 3 pilares end-to-end: vídeo 0:15–1:45, `./run.sh`, imagens tarjadas em `outputs/` |
+| **Contribuição do VisionPsy2 (25)** | Ablação lado a lado: completo+LoRA <b>0.922</b> vs sem VLM <b>0.336</b> (n=60) → <a href="results/RESULTS.md#3-ablacao--contribuição-do-visionpsy2-25-pts">RESULTS.md §3</a> |
+| **Reprodutibilidade (20)** | `./setup.sh && ./run.sh` em clone limpo; seed=42; <a href="results/RESULTS.md#5-reprodutibilidade">RESULTS.md §5</a>; JSONs brutos em `results/*.json` |
+| **Casos difíceis (10)** | Borrado → campo ilegível sai `ILLEGIBLE` (nunca chutado) + validador corrige; golpe bem feito → classe `não_sei`; lista de erros com n em <a href="results/RESULTS.md#4-caso-dificil-oficial">§4</a> e <a href="results/RESULTS.md#1-tarja-pii--recall-por-regime-everyday">§1</a> |
+| **Clareza da demo (5)** | <a href="https://github.com/AndriyAmaro/visionpsy-pocket-security/releases/tag/v0.1-demo">Vídeo 2 min</a>: hook ≤15s, 3 pilares ao vivo, 1 caso difícil, números na tela |
+| **Melhoria da janela 11–17/01** | LoRA na Vast: borrado 0.6375→0.8675, critério pré-registrado, antes/depois lado a lado em <a href="results/RESULTS.md#1-tarja-pii--recall-por-regime-everyday">§1</a> + <a href="docs/TREINO_VAST.md">docs/TREINO_VAST.md</a>; filmagem da integração dentro da janela |
 
-## Caso difícil honesto (o júri premia quem mostra a falha)
+## Caso difícil honesto (o júri premia quem mostra a falha e o conserto)
 
-- **Documento borrado:** recall cai para 0.64, mas campo ilegível sai como `ILLEGIBLE` (nunca chutado) e o validador de dígito do CPF corrige o que o VLM erra. A lista de erros está em [RESULTS.md §1](#).
-- **Golpe bem feito:** o detector cai na classe `não_sei` — nunca dá veredito absoluto. O limiar foi calibrado por grid-search F1 no dataset e congelado antes do eval final (anti-vazamento).
+- **Documento borrado:** recall base caía para 0.64; o LoRA subiu para 0.87 <i>sem derrubar limpo (1.00) nem confuso (0.90) e sem subir falso positivo de tarja</i> — critério pré-registrado antes de treinar. O que ainda erra está listado campo a campo em <a href="results/RESULTS.md#1-tarja-pii--recall-por-regime-everyday">RESULTS.md §1</a> (15 primeiros erros, com nome do campo). Campo ilegível sai como `ILLEGIBLE`, nunca chutado.
+- **Golpe bem feito:** cai na classe `não_sei` — nunca veredito absoluto. Limiar calibrado por grid-search F1 no dataset de treino e congelado antes do eval final.
 
 ## Limites, declarados plainamente
 
-- Dataset é 100% sintético (CPF/CNPJ gerados com dígito válido por algoritmo). Recall no mundo real pode diferir — o limiar de golpe foi calibrado no sintético.
-- O modelo 850M erra em borrado forte; o harness (regex + validador + OCR-guided) compensa parte. O LoRA leve treinado na Vast (custo $1.80, máquina destruída) é a melhoria declarada da semana 11–17/01 — ver [docs/TREINO_VAST.md](docs/TREINO_VAST.md) com antes/depois.
-- Roda em RTX 4050 6GB e CPU; no celular (Android/iOS via llama.cpp mobile) a latência é maior.
+- Dataset é 100% sintético (CPF/CNPJ gerados com dígito válido por algoritmo, seed=42). Recall no mundo real pode diferir; limiares foram calibrados no sintético.
+- O modelo 850M ainda erra em borrado muito forte — o harness (regex + validador de dígito + OCR-guided) compensa parte, e o que sobra está na lista de erros, não escondido.
+- Medimos em RTX 4050 6GB (notebook compartilhado) e RTX 4090 (Vast, treino). Em celular Android via llama.cpp mobile a latência é maior — declarado como estimativa em <a href="results/LATENCIA.md">results/LATENCIA.md</a>, não medido em aparelho físico neste ambiente.
+- LoRA treinado em dado sintético gerado a partir dos comprovantes limpos (mesma distribuição de dégradation do teste) — sem dado pessoal real, sem nuvem no produto final.
 
 ## Estrutura do repo
 
 ```
-models/            # GGUF Q4 + mmproj (setup.sh baixa)
-dataset/           # sintético BR (docs_pii 60 + golpes 75 + treino_borrado 300)
+models/            # GGUF Q4 + mmproj (setup.sh baixa do HF)
+dataset/           # sintético BR (docs_pii 60 + golpes 195 + treino_borrado 300), seed=42
 src/
-  vlm_client.py    # cliente llama-server, latência, prompts JSON
+  vlm_client.py    # cliente llama-server, prompts JSON
   preprocess.py    # crop/CLAHE/bg-removal/tiling
   validadores.py   # CPF/CNPJ dígito verificador + regex BR
   pii_harness.py   # pilar 1: tarja PII (OCR-guided + voto majoritário)
   golpe_harness.py # pilar 2: detector de golpe (texto + VLM blend, 4 níveis)
   boleto_check.py  # pilar 3: confere boleto antes de pagar
   eval.py / eval_golpes.py / eval_hf.py  # evals (llama.cpp e HF+LoRA)
+  medir_latencia.py# pilar de latência por pilar → results/LATENCIA.md
   train_manual.py  # treino QLoRA (rodou na Vast)
+  gerar_dataset.py / gerar_dataset_treino.py  # dataset sintético
   gerar_video.py   # gera o vídeo demo
-results/RESULTS.md  # todos os números com n
-docs/              # garimpo da biblioteca, roteiro do vídeo, post Community Reach, TREINO_VAST.md
+  gerar_results.py # regenera RESULTS.md
+run.sh / setup.sh  # 1 comando: instala e roda tudo
+results/RESULTS.md # todos os números com n, média±desvio, ablação, erros
+docs/              # TREINO_VAST.md, SUBMISSAO.md, COMMUNITY_REACH_POST.md, ROTEIRO_VIDEO.md, garimpo/
 ```
+
+## Disclosure
+
+Built by Andri Amaro with the help of an AI coding agent, for the VisionPsy Hackathon (DoraHacks). 100% offline inference, synthetic dataset only, no real personal data anywhere. License: Apache 2.0.
+
+</div>

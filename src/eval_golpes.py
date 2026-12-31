@@ -1,5 +1,5 @@
 """
-Avaliação do detector de golpe nos 75 screenshots sintéticos.
+Avaliação do detector de golpe nos 195 screenshots sintéticos (13 tipos × 15).
 Métrica: acurácia por classe (golpe vs legítimo), precisão/recall de "golpe_provavel",
 falsos positivos em legítimos (custo alto), "nao_sei" taxa.
 """
@@ -17,7 +17,7 @@ RESULTS = os.path.join(os.path.dirname(__file__), "..", "results")
 
 
 def main():
-    n = int(sys.argv[sys.argv.index("--n") + 1]) if "--n" in sys.argv else 75
+    n = int(sys.argv[sys.argv.index("--n") + 1]) if "--n" in sys.argv else 195
     with open(os.path.join(DATASET, "ground_truth.json")) as f:
         gt = json.load(f)[:n]
     resultados = []
