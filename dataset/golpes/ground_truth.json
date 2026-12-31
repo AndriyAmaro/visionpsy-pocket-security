@@ -300,6 +300,456 @@
     "arquivo": "amor_014.png"
   },
   {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_000.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_001.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_002.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_003.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_004.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_005.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_006.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_007.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_008.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_009.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_010.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_011.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_012.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_013.png"
+  },
+  {
+    "tipo": "clonado",
+    "rotulo": "golpe",
+    "arquivo": "clonado_014.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_000.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_001.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_002.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_003.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_004.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_005.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_006.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_007.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_008.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_009.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_010.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_011.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_012.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_013.png"
+  },
+  {
+    "tipo": "intermediario",
+    "rotulo": "golpe",
+    "arquivo": "intermediario_014.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_000.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_001.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_002.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_003.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_004.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_005.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_006.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_007.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_008.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_009.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_010.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_011.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_012.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_013.png"
+  },
+  {
+    "tipo": "whatsapp_suporte",
+    "rotulo": "golpe",
+    "arquivo": "whatsapp_suporte_014.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_000.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_001.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_002.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_003.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_004.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_005.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_006.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_007.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_008.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_009.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_010.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_011.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_012.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_013.png"
+  },
+  {
+    "tipo": "boleto_falso",
+    "rotulo": "golpe",
+    "arquivo": "boleto_falso_014.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_000.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_001.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_002.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_003.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_004.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_005.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_006.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_007.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_008.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_009.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_010.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_011.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_012.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_013.png"
+  },
+  {
+    "tipo": "premio_falso",
+    "rotulo": "golpe",
+    "arquivo": "premio_falso_014.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_000.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_001.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_002.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_003.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_004.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_005.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_006.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_007.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_008.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_009.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_010.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_011.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_012.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_013.png"
+  },
+  {
+    "tipo": "investimento",
+    "rotulo": "golpe",
+    "arquivo": "investimento_014.png"
+  },
+  {
     "tipo": "legitimo",
     "rotulo": "legitimo",
     "arquivo": "legitimo_000.png"
@@ -373,5 +823,155 @@
     "tipo": "legitimo",
     "rotulo": "legitimo",
     "arquivo": "legitimo_014.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_000.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_001.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_002.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_003.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_004.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_005.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_006.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_007.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_008.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_009.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_010.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_011.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_012.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_013.png"
+  },
+  {
+    "tipo": "legitimo2",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo2_014.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_000.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_001.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_002.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_003.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_004.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_005.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_006.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_007.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_008.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_009.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_010.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_011.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_012.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_013.png"
+  },
+  {
+    "tipo": "legitimo_banco",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_banco_014.png"
   }
 ]
