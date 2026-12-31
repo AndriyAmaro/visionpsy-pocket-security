@@ -31,7 +31,7 @@
   <tr><td align="right"><b>0.64→0.87</b></td><td>recall no regime <b>borrado</b> (o caso difícil) após LoRA leve na Vast.ai: 0.6375→0.8675, critério pré-registrado, custo <b>US$ 2.74</b>, máquinas destruídas — melhoria declarada da janela 11–17/01 (<a href="results/RESULTS.md#1-tarja-pii--recall-por-regime-everyday">§1</a>, <a href="docs/TREINO_VAST.md">docs/TREINO_VAST.md</a>)</td></tr>
   <tr><td align="right"><b>+0.59</b></td><td>contribuição medida do VisionPsy2 (ablação): recall 0.922 com VLM vs 0.336 só regex+OCR (n=60) — prova dos 25 pontos (<a href="results/RESULTS.md#3-ablacao--contribuição-do-visionpsy2-25-pts">§3</a>)</td></tr>
   <tr><td align="right"><b>100%</b></td><td>de divergência em boleto falso detectada (dígito CNPJ módulo 11 + valor lido ≠ esperado → "DIVERGENTE — não pague")</td></tr>
-  <tr><td align="right"><b>~7s</b></td><td>por documento na RTX 4050 6GB (GPU de notebook compartilhada); latência por pilar em <a href="results/LATENCIA.md">results/LATENCIA.md</a></td></tr>
+  <tr><td align="right"><b>4–6s</b></td><td>por print de golpe / foto de boleto na RTX 4050 6GB; tarja PII ~101s/doc (voto majoritário n=3 + TTA — o preço da precisão); média±desvio por pilar em <a href="results/LATENCIA.md">results/LATENCIA.md</a></td></tr>
   <tr><td align="right"><b>0</b></td><td>servidores, chaves de API ou bytes na nuvem na inferência — modelo ~550MB roda local via llama.cpp</td></tr>
   <tr><td align="right"><b>US$ 2.74</b></td><td>custo total do treino (Vast.ai RTX 4090, teto US$ 0.60/h respeitado, instâncias destruídas após uso)</td></tr>
 </table>
