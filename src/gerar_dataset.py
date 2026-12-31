@@ -215,6 +215,9 @@ def conversa_golpe(tipo_golpe: str) -> tuple[Image.Image, dict]:
         "suporte": [("eles", "Olá, somos do suporte do banco. Detectamos acesso suspeito na sua conta. Confirme seu CPF e código do app:")],
         "entrega": [("eles", "Seu pedido foi taxado. Pague R$ 9,90 de taxa em pix-entrega.xyz para liberar.")],
         "amor": [("eles", "Oi amor, estou preso no aeroporto e perdi o cartão. Me manda R$ 300 no pix CPF 123.456.789-09 pfv 🙏")],
+        "clonado": [("eles", "Oi mãe, troquei de número, esse é meu novo. Me manda R$ 200 no pix pra eu almoçar?")],
+        "intermediario": [("eles", "Vendedor aqui: pague por fora que eu libero seu pedido em 24h sem taxa dos Correios. Chave pix: 98.765.432-10")],
+        "whatsapp_suporte": [("eles", "WhatsApp Oficial: sua conta será banida em 24h. Acesse wa.me/whatsapp-suporte.top para verificar.")],
         "legitimo": [("eles", "Oi! Consegue me mandar o relatório de hoje?"), ("voce", "Claro, enviar até às 18h.")],
     }.get(tipo_golpe, [("eles", "Olá")])
     y = 70

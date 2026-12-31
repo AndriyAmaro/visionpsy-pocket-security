@@ -107,15 +107,51 @@ def achar_bbox_ocr(palavras: list[dict], texto_pii: str) -> list[list] | None:
 
 
 PROMPT_PII_TEXTO = """Você está vendo uma foto de documento brasileiro. Liste TODOS os dados pessoais sensíveis (PII) que conseguir ler:
-nome completo, CPF, CNPJ, RG, endereço, telefone, email, conta bancária, chave PIX, placa, número de documento.
+nome completo, CPF, CNPJ, RG, endereço, telefone, email, conta bancária, chave PIX, placa, número de documento, data de nascimento.
+
+Exemplos do que é PII:
+- CPF: 123.456.789-09 → {"tipo":"cpf","texto":"123.456.789-09"}
+- Nome: João da Silva → {"tipo":"nome","texto":"João da Silva"}
+- Endereço: Av. Paulista, 1000 - São Paulo/SP → {"tipo":"endereco","texto":"Av. Paulista, 1000 - São Paulo/SP"}
 
 Regras duras:
-- Transcreva SOMENTE o legível. Se ilegível, escreva ILLEGIBLE — nunca chute.
+- Transcreva SOMENTE o legível. Se ilegível, escreva ILLEGIBLE — nunca chute, nunca complete padrão.
 - NÃO invente coordenadas. Só o texto.
-- Responda APENAS em JSON:
-{"pii": [{"tipo": "cpf|cnpj|nome|endereco|telefone|email|conta|pix|placa|rg|outro", "texto": "texto exato lido"}]}
+- Responda APENAS em JSON válido, sem texto fora:
+{"pii": [{"tipo": "cpf|cnpj|nome|endereco|telefone|email|conta|pix|placa|rg|data|outro", "texto": "texto exato lido"}]}
 Se não houver, {"pii": []}.
 """
+
+
+def vlm_voto_majoritario(img_path: str, prompt: str, n_samples: int = 3, max_tokens: int = 600) -> tuple[list, list]:
+    """
+    Self-consistency: n samples com temperatura 0.3, voto majoritário por texto normalizado.
+    Early stopping: se os primeiros 3 já concordam 3/3, para.
+    Retorna (lista_consenso, todas_respostas).
+    """
+    respostas = []
+    for i in range(n_samples):
+        r = chat(img_path, prompt, max_tokens=max_tokens, temperature=0.3 if i > 0 else 0.0)
+        js = extrair_json(r["conteudo"])
+        if js and "pii" in js:
+            for p in js["pii"]:
+                if p.get("texto") and p["texto"] != "ILLEGIBLE":
+                    respostas.append({"tipo": p.get("tipo", "outro"), "texto": p["texto"], "origem": "vlm"})
+        # early stopping: 3 primeiros concordam todos
+        if i >= 2:
+            textos = [normalizar(x["texto"]) for x in respostas]
+            from collections import Counter
+            if textos and Counter(textos).most_common(1)[0][1] >= 3 and len(set(textos)) <= 2:
+                break
+    # voto: mantém os que apareceram em >= 2 samples (ou todos se só 1 sample)
+    from collections import Counter
+    cnt = Counter(normalizar(x["texto"]) for x in respostas)
+    min_votos = 2 if len(respostas) >= 3 else 1
+    consenso = []
+    for x in respostas:
+        if cnt[normalizar(x["texto"])] >= min_votos and x not in consenso:
+            consenso.append(x)
+    return consenso, respostas
 
 
 def detectar_pii(foto_path: str, pasta_saida: str = None, usar_vlm: bool = True) -> dict:
@@ -130,18 +166,23 @@ def detectar_pii(foto_path: str, pasta_saida: str = None, usar_vlm: bool = True)
 
     textos_pii: list[dict] = []  # {tipo, texto, origem}
 
-    # 2. VLM: vista global + tiles (só texto) — pulado se usar_vlm=False (ablation)
+    # 2. VLM: vista global com voto majoritário (self-consistency) + TTA de pré-processamento
     if usar_vlm:
         global_path = "/tmp/pii_global.png"
         vg = vista_global(img_proc, max_lado=1024)
         cv2.imwrite(global_path, vg if len(vg.shape) == 3 else cv2.cvtColor(vg, cv2.COLOR_GRAY2BGR))
-        r = chat(global_path, PROMPT_PII_TEXTO, max_tokens=600)
-        js = extrair_json(r["conteudo"])
-        if js and "pii" in js:
-            for p in js["pii"]:
-                if p.get("texto") and p["texto"] != "ILLEGIBLE":
-                    textos_pii.append({"tipo": p.get("tipo", "outro"), "texto": p["texto"], "origem": "vlm"})
-        logs.append(f"VLM global: {r['latencia_s']}s, {len(js['pii']) if js else 0} pii")
+        consenso, todas = vlm_voto_majoritario(global_path, PROMPT_PII_TEXTO, n_samples=3)
+        textos_pii.extend(consenso)
+        logs.append(f"VLM global (voto n=5): {len(todas)} raw → {len(consenso)} consenso")
+
+        # TTA: mesma imagem com pré-processamento alternativo (binarização) votando
+        gray = cv2.cvtColor(img_proc, cv2.COLOR_BGR2GRAY) if len(img_proc.shape) == 3 else img_proc
+        _, bin_img = cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+        bin_path = "/tmp/pii_bin.png"
+        cv2.imwrite(bin_path, bin_img)
+        consenso_bin, _ = vlm_voto_majoritario(bin_path, PROMPT_PII_TEXTO, n_samples=3)
+        textos_pii.extend(consenso_bin)
+        logs.append(f"VLM TTA binarizado: {len(consenso_bin)}")
 
         if max(w, h) > 1024:
             tiles = tiling(img_proc, tile_size=640, overlap=0.25)
@@ -168,6 +209,28 @@ def detectar_pii(foto_path: str, pasta_saida: str = None, usar_vlm: bool = True)
     texto_tudo = texto_ocr + " " + " ".join(t["texto"] for t in textos_pii)
     for pr in encontrar_pii_regex(texto_tudo):
         textos_pii.append({"tipo": pr["tipo"], "texto": pr["valor"], "origem": "regex"})
+
+    # 4b. VLM lê números na imagem binarizada (pega CPF/CNPJ que o OCR errou no borrado)
+    if usar_vlm:
+        gray2 = cv2.cvtColor(img_proc, cv2.COLOR_BGR2GRAY) if len(img_proc.shape) == 3 else img_proc
+        _, bin2 = cv2.threshold(gray2, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+        bin2_path = "/tmp/pii_bin2.png"
+        cv2.imwrite(bin2_path, bin2)
+        r_num = chat(bin2_path, """Liste SOMENTE os números que parecem CPF (11 dígitos, formato 000.000.000-00) ou CNPJ (14 dígitos) nesta imagem. Leia com atenção, dígito por dígito. Se não tiver certeza de algum dígito, escreva ? no lugar. Responda em JSON: {"numeros": [{"tipo":"cpf|cnpj","texto":"..."}]}""", max_tokens=400)
+        js_num = extrair_json(r_num["conteudo"])
+        if js_num and "numeros" in js_num:
+            for p in js_num["numeros"]:
+                if isinstance(p, str):
+                    p = {"tipo": "cpf", "texto": p}
+                t = p.get("texto", "") if isinstance(p, dict) else str(p)
+                if not t or "?" not in t:
+                    # valida dígito: se válido, é PII confirmado
+                    from validadores import cpf_valido, cnpj_valido
+                    if p.get("tipo") == "cpf" and cpf_valido(t):
+                        textos_pii.append({"tipo": "cpf", "texto": t, "origem": "vlm_digito"})
+                    elif p.get("tipo") == "cnpj" and cnpj_valido(t):
+                        textos_pii.append({"tipo": "cnpj", "texto": t, "origem": "vlm_digito"})
+            logs.append(f"VLM dígitos: {len(js_num.get('numeros', []))} candidatos")
 
     # dedup por texto normalizado
     vistos = set()
