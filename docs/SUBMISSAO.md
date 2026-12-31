@@ -10,18 +10,20 @@ Target user: the Brazilian freelancer / small merchant who photographs receipts 
 Built during the hackathon week (Jan 11–17, 2027). Reused: llama.cpp, Tesseract OCR, OpenCV. Built from scratch: the OCR-guided harness, BR validators, scam feature extractor, synthetic BR dataset.
 
 ## Pergunta 1 — Model setup
-VisionPsy2-850M (QVAC), Apache 2.0. GGUF Q4_K_M imatrix (464MB) + mmproj Q8 (109MB) from huggingface.co/qvac/VisionPsy2-850M-GGUF. Served with `llama-server --jinja --n-gpu-layers 99 --ctx-size 4096` (llama.cpp). Inference: `temperature=0` (greedy) for measurement, `max_tokens` 500–600, image as base64 data-URL in `/v1/chat/completions`. Hardware: RTX 4050 6GB (also tested CPU-only). Prompts fixed and short, in `src/vlm_client.py`; JSON-only output parsed with fallback regex. Latency measured per call (~7–40s depending on GPU load). No cloud, no API keys at inference.
+VisionPsy2-850M (QVAC), Apache 2.0. GGUF Q4_K_M imatrix (464MB) + mmproj Q8 (109MB) from huggingface.co/qvac/VisionPsy2-850M-GGUF. Served with `llama-server --jinja --n-gpu-layers 99 --ctx-size 4096` (llama.cpp). Inference: `temperature=0` (greedy) for measurement, `max_tokens` 500–600, image as base64 data-URL in `/v1/chat/completions`. Hardware: RTX 4050 6GB (also tested CPU-only). Prompts fixed and short, in `src/vlm_client.py`; JSON-only output parsed with fallback regex. Latency measured per pillar on RTX 4050 6GB (results/LATENCIA.md): scam print ~3.9±0.7s, boleto ~6.1±6.2s, PII doc ~100.7±38.7s (majority vote n=3 + TTA — the price of precision; single-pass ~1/3 of that). No cloud, no API keys at inference.
 
 ## Pergunta 2 — Where are the results
-`results/RESULTS.md` + JSON evals in `results/`.
-- PII redaction: recall mean **0.808 ± 0.260 (n=60 synthetic BR docs)** — limpo 0.958, borrado 0.618, confuso 0.850. Ablations: with/without VLM, with/without regex (table in RESULTS.md).
-- Scam detector: recall **1.000 (60/60 scams detected)**, precision vs 15 legit (see RESULTS.md for FP after calibration), 4-level output, threshold calibrated by grid-search F1 on the synthetic set and frozen before eval.
-- Every number regenerable: `./run.sh` → `src/eval.py` / `src/eval_golpes.py`. Dataset synthetic (seed=42), no real PII.
+`results/RESULTS.md` + JSON evals in `results/` + `docs/TREINO_VAST.md` (LoRA antes/depois).
+- PII redaction: base **0.843 ± 0.255 → +LoRA 0.922 ± 0.215 (n=60 synthetic BR docs)**: limpo 1.00, borrado 0.6375→**0.8675**, confuso 0.90. LoRA QLoRA r=16 trained on Vast.ai (RTX 4090, cost US$2.74, instances destroyed), criterion pre-registered, passed.
+- Scam detector: **100% accuracy, FP=0 (n=195 prints: 150 scams across 10 types + 45 legit)**, 4 levels, threshold calibrated by grid-search F1 and frozen.
+- Ablation: with VLM+LoRA 0.922 vs without VLM 0.336 (n=60) — the model carries +0.59 recall (25-pt contribution proven).
+- Every number regenerable: `./run.sh` → `src/eval.py` / `src/eval_golpes.py` / `src/eval_hf.py`. Dataset synthetic (seed=42), no real PII.
 
 ## Pergunta 3 — One hard case for Research
-**Blurred document where the VLM misreads the CPF but the check-digit validator saves it** — and the inverse: a well-crafted scam screenshot that the model classifies as `não_sei` (honest abstention) instead of a confident wrong answer. We'd like Research to look at calibrated abstention in small on-device VLMs: when should an 850M say "I don't know" vs guess? Our harness routes low-confidence cases to the deterministic layer, but the model's own confidence signal (`"abstain": true` in its JSON) is still noisy — improving that would directly raise the hard-case score.
+**Blurred document where the base VLM misreads the CPF (borrado recall 0.64) — the LoRA lifted it to 0.87, and the check-digit validator catches what the model still misses.** The open question for Research: how far can a 44MB LoRA on an 850M on-device VLM push degradation robustness before it overfits the synthetic blur distribution? Our synthetic blur may not match real camera motion blur — we'd like a real-device degradation benchmark. Second hard case: a well-crafted scam that lands in `não_sei` — calibrated abstention in sub-1B VLMs is still noisy; when should an 850M say "I don't know" vs guess?
 
 ## Links
-- Repo: github.com/<user>/visionpsy-build (public)
-- Video: ≤2min, hook ≤15s, live demo of both apps, 1 hard case, ablation table, RESULTS.md on screen
-- Community Reach: link to public post with third-party testers (BR fintech/security communities)
+- Repo: https://github.com/AndriyAmaro/visionpsy-pocket-security (public)
+- Video (2min): https://github.com/AndriyAmaro/visionpsy-pocket-security/releases/tag/v0.1-demo
+- Results: `results/RESULTS.md` in the repo
+- Community Reach: link to public post with third-party testers (BR fintech/security communities) — docs/COMMUNITY_REACH_POST.md
