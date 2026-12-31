@@ -51,6 +51,9 @@ def gerar_boleto(adulterado: bool):
     centavos = random.randint(0, 99)
     if adulterado and random.random() < 0.6:
         valor_img = valor + random.choice([100, 500, 1000])  # valor MAIOR que o combinado
+    # garante que TODO boleto "adulterado" foi de fato adulterado (pelo menos um campo)
+    if adulterado and cnpj_img == cnpj and valor_img == valor:
+        cnpj_img = cnpj_invalido(cnpj)
     valor_txt = f"R$ {valor_img},{centavos:02d}"
 
     # esperado = o combinado verdadeiro (para adulterado) ou o exibido (legítimo)

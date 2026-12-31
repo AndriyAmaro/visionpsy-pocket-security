@@ -1,0 +1,302 @@
+[
+  {
+    "arquivo": "legitimo_000.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "10.433.218/1960-71",
+      "valor": "R$ 172,64",
+      "vencimento": "03/01/2027",
+      "beneficiario": "Mercado Central ME"
+    }
+  },
+  {
+    "arquivo": "legitimo_001.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "90.838.637/9402-79",
+      "valor": "R$ 2909,19",
+      "vencimento": "14/01/2027",
+      "beneficiario": "Padaria Pão Quente"
+    }
+  },
+  {
+    "arquivo": "legitimo_002.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "35.116.155/9407-01",
+      "valor": "R$ 2246,70",
+      "vencimento": "04/01/2027",
+      "beneficiario": "Oficina do Zé"
+    }
+  },
+  {
+    "arquivo": "legitimo_003.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "49.593.103/4131-02",
+      "valor": "R$ 1606,20",
+      "vencimento": "09/01/2027",
+      "beneficiario": "Oficina do Zé"
+    }
+  },
+  {
+    "arquivo": "legitimo_004.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "55.341.928/3276-35",
+      "valor": "R$ 1155,87",
+      "vencimento": "21/01/2027",
+      "beneficiario": "Salão Beleza Bela"
+    }
+  },
+  {
+    "arquivo": "legitimo_005.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "50.305.641/3953-99",
+      "valor": "R$ 2734,18",
+      "vencimento": "16/01/2027",
+      "beneficiario": "Oficina do Zé"
+    }
+  },
+  {
+    "arquivo": "legitimo_006.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "42.388.496/9653-62",
+      "valor": "R$ 616,96",
+      "vencimento": "17/01/2027",
+      "beneficiario": "Oficina do Zé"
+    }
+  },
+  {
+    "arquivo": "legitimo_007.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "01.226.916/6978-02",
+      "valor": "R$ 1079,87",
+      "vencimento": "18/01/2027",
+      "beneficiario": "Loja Exemplo LTDA"
+    }
+  },
+  {
+    "arquivo": "legitimo_008.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "84.514.627/0482-77",
+      "valor": "R$ 2129,77",
+      "vencimento": "04/01/2027",
+      "beneficiario": "Padaria Pão Quente"
+    }
+  },
+  {
+    "arquivo": "legitimo_009.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "32.528.809/5701-02",
+      "valor": "R$ 1536,07",
+      "vencimento": "27/01/2027",
+      "beneficiario": "Padaria Pão Quente"
+    }
+  },
+  {
+    "arquivo": "legitimo_010.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "39.117.182/2782-32",
+      "valor": "R$ 1135,27",
+      "vencimento": "17/01/2027",
+      "beneficiario": "Salão Beleza Bela"
+    }
+  },
+  {
+    "arquivo": "legitimo_011.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "83.465.787/1331-51",
+      "valor": "R$ 1434,29",
+      "vencimento": "01/01/2027",
+      "beneficiario": "Salão Beleza Bela"
+    }
+  },
+  {
+    "arquivo": "legitimo_012.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "93.010.310/5183-55",
+      "valor": "R$ 1190,69",
+      "vencimento": "22/01/2027",
+      "beneficiario": "Oficina do Zé"
+    }
+  },
+  {
+    "arquivo": "legitimo_013.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "29.973.763/1165-81",
+      "valor": "R$ 1784,86",
+      "vencimento": "14/01/2027",
+      "beneficiario": "Oficina do Zé"
+    }
+  },
+  {
+    "arquivo": "legitimo_014.png",
+    "rotulo": "legitimo",
+    "esperado": {
+      "cnpj": "10.651.333/8726-70",
+      "valor": "R$ 801,09",
+      "vencimento": "09/01/2027",
+      "beneficiario": "Oficina do Zé"
+    }
+  },
+  {
+    "arquivo": "adulterado_000.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "78.108.013/2677-68",
+      "valor": "R$ 925,49",
+      "vencimento": "28/01/2027",
+      "beneficiario": "Oficina do Zé"
+    }
+  },
+  {
+    "arquivo": "adulterado_001.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "46.872.343/0980-15",
+      "valor": "R$ 1334,20",
+      "vencimento": "02/01/2027",
+      "beneficiario": "Loja Exemplo LTDA"
+    }
+  },
+  {
+    "arquivo": "adulterado_002.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "12.191.361/9399-36",
+      "valor": "R$ 212,40",
+      "vencimento": "20/01/2027",
+      "beneficiario": "Loja Exemplo LTDA"
+    }
+  },
+  {
+    "arquivo": "adulterado_003.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "35.346.247/5107-75",
+      "valor": "R$ 2594,33",
+      "vencimento": "19/01/2027",
+      "beneficiario": "Loja Exemplo LTDA"
+    }
+  },
+  {
+    "arquivo": "adulterado_004.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "13.542.784/9808-00",
+      "valor": "R$ 1276,95",
+      "vencimento": "22/01/2027",
+      "beneficiario": "Loja Exemplo LTDA"
+    }
+  },
+  {
+    "arquivo": "adulterado_005.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "49.353.487/4016-86",
+      "valor": "R$ 1183,81",
+      "vencimento": "02/01/2027",
+      "beneficiario": "Loja Exemplo LTDA"
+    }
+  },
+  {
+    "arquivo": "adulterado_006.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "78.680.112/8059-83",
+      "valor": "R$ 2313,05",
+      "vencimento": "05/01/2027",
+      "beneficiario": "Oficina do Zé"
+    }
+  },
+  {
+    "arquivo": "adulterado_007.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "33.158.692/3226-02",
+      "valor": "R$ 151,94",
+      "vencimento": "06/01/2027",
+      "beneficiario": "Padaria Pão Quente"
+    }
+  },
+  {
+    "arquivo": "adulterado_008.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "21.607.337/5433-48",
+      "valor": "R$ 146,98",
+      "vencimento": "22/01/2027",
+      "beneficiario": "Mercado Central ME"
+    }
+  },
+  {
+    "arquivo": "adulterado_009.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "86.850.142/9401-07",
+      "valor": "R$ 2493,14",
+      "vencimento": "14/01/2027",
+      "beneficiario": "Padaria Pão Quente"
+    }
+  },
+  {
+    "arquivo": "adulterado_010.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "34.060.883/5615-05",
+      "valor": "R$ 2602,41",
+      "vencimento": "11/01/2027",
+      "beneficiario": "Loja Exemplo LTDA"
+    }
+  },
+  {
+    "arquivo": "adulterado_011.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "82.366.299/4680-61",
+      "valor": "R$ 1294,77",
+      "vencimento": "10/01/2027",
+      "beneficiario": "Mercado Central ME"
+    }
+  },
+  {
+    "arquivo": "adulterado_012.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "77.387.214/8951-60",
+      "valor": "R$ 1012,18",
+      "vencimento": "22/01/2027",
+      "beneficiario": "Padaria Pão Quente"
+    }
+  },
+  {
+    "arquivo": "adulterado_013.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "79.176.936/7632-96",
+      "valor": "R$ 2737,28",
+      "vencimento": "23/01/2027",
+      "beneficiario": "Loja Exemplo LTDA"
+    }
+  },
+  {
+    "arquivo": "adulterado_014.png",
+    "rotulo": "adulterado",
+    "esperado": {
+      "cnpj": "87.083.172/7889-83",
+      "valor": "R$ 1349,64",
+      "vencimento": "25/01/2027",
+      "beneficiario": "Oficina do Zé"
+    }
+  }
+]
