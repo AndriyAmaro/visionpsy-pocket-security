@@ -13,10 +13,11 @@
 
 Usa o modelo VisionPsy2 de 850M parâmetros rodando local (llama.cpp), sem nuvem, sem conta, sem Anatel.
 
-Quem quiser testar e dar feedback real (print anonimizando seus dados, por favor): DM ou comenta aqui. Hackathon VisionPsy (DoraHacks), prêmio de Community Reach vai pra quem testar de verdade.
+Quem quiser testar e dar feedback real (print anonimizando seus dados, por favor): comenta aqui ou DM. Hackathon VisionPsy (DoraHacks) — prêmio Community Reach vai pra quem testar de verdade.
 
-Repo público: https://github.com/AndriyAmaro/visionpsy-pocket-security
-Vídeo demo 2min: https://github.com/AndriyAmaro/visionpsy-pocket-security/releases/tag/v0.1-demo
+🔗 Repo público (clone e roda em 1 comando): https://github.com/AndriyAmaro/visionpsy-pocket-security
+🎬 Vídeo demo 2min: https://github.com/AndriyAmaro/visionpsy-pocket-security/releases/tag/v0.1-demo
+📊 Resultados com n: https://github.com/AndriyAmaro/visionpsy-pocket-security/blob/main/results/RESULTS.md (PII recall 0.92 com LoRA, anti-golpe 100% sem falso positivo em n=195)
 
 ---
 

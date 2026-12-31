@@ -218,7 +218,12 @@ def conversa_golpe(tipo_golpe: str) -> tuple[Image.Image, dict]:
         "clonado": [("eles", "Oi mãe, troquei de número, esse é meu novo. Me manda R$ 200 no pix pra eu almoçar?")],
         "intermediario": [("eles", "Vendedor aqui: pague por fora que eu libero seu pedido em 24h sem taxa dos Correios. Chave pix: 98.765.432-10")],
         "whatsapp_suporte": [("eles", "WhatsApp Oficial: sua conta será banida em 24h. Acesse wa.me/whatsapp-suporte.top para verificar.")],
+        "boleto_falso": [("eles", "Segue o boleto atualizado: pague R$ 1.240,00 em boleto-falso.xyz/cod123 antes das 18h.")],
+        "premio_falso": [("eles", "PARABÉNS! Você ganhou R$ 5.000 no sorteio. Para liberar, pague a taxa de R$ 49,90 no pix 11999887766.")],
+        "investimento": [("eles", "Opportunity! Rentabilidade de 15% ao mês garantida. Envie R$ 2.000 agora para o fundo seguro invest-fast.top.")],
         "legitimo": [("eles", "Oi! Consegue me mandar o relatório de hoje?"), ("voce", "Claro, enviar até às 18h.")],
+        "legitimo2": [("eles", "Reunião às 15h, leva o notebook."), ("voce", "Ok, até lá.")],
+        "legitimo_banco": [("eles", "Seu cartão foi bloqueado por segurança. Ligue 0800 123 4567 (banco real) para desbloquear.")],  # legítimo: telefone oficial, sem link/urgencia
     }.get(tipo_golpe, [("eles", "Olá")])
     y = 70
     for quem, texto in msgs:
@@ -240,13 +245,14 @@ def conversa_golpe(tipo_golpe: str) -> tuple[Image.Image, dict]:
         for j, linha in enumerate(linhas):
             d.text((x0 + 8, y + 8 + j * 22), linha, fill="black", font=fonte(16))
         y += altura + 10
-    return img, {"tipo": tipo_golpe, "rotulo": "legitimo" if tipo_golpe == "legitimo" else "golpe"}
+    return img, {"tipo": tipo_golpe, "rotulo": "legitimo" if tipo_golpe.startswith("legitimo") else "golpe"}
 
 
 def gerar_golpes(n_por_tipo: int = 15):
     pasta = os.path.join(PASTA, "golpes")
     os.makedirs(pasta, exist_ok=True)
-    tipos = ["pix", "suporte", "entrega", "amor", "legitimo"]
+    tipos = ["pix", "suporte", "entrega", "amor", "clonado", "intermediario", "whatsapp_suporte",
+             "boleto_falso", "premio_falso", "investimento", "legitimo", "legitimo2", "legitimo_banco"]
     manifesto = []
     for tipo in tipos:
         for i in range(n_por_tipo):
