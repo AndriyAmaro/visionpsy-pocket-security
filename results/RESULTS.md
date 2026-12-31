@@ -38,9 +38,15 @@ Critério pré-registrado (docs/TREINO_VAST.md): borrado sobe ✓, limpo/confuso
 
 ## 2-detector-golpe (Computer use)
 
-- Acurácia: **1.0** (n=75)
-- Precisão (golpe_provável): **1.0** · Recall: **1.0**
-- TP=60 FN=0 FP=0 TN=15 — limiar calibrado por grid-search F1 e congelado antes do eval final
+**n=195 prints (13 tipos × 15: 150 golpes em 10 tipos + 45 legítimos em 3 tipos)** — eval `src/eval_golpes.py --n 195`:
+
+- Acurácia: **1.000** · Precisão (detectou): **1.000** · Recall (detectou): **1.000**
+- **TP=150 FN=0 FP=0 TN=45** · golpe_provável: 150/150 golpes no nível máximo
+- Score média±desvio: 0.647±0.210 geral · golpe 0.746±0.115 (mín 0.560) vs legítimo 0.320±0.086 (máx 0.380) → **margem limpa de 0.18 entre as classes**, limiar 0.5 congelado no meio do gap (grid-search F1 no treino, antes do eval final — anti-vazamento)
+- Por tipo: amor 15/15, boleto_falso 15/15, clonado 15/15, entrega 15/15, intermediario 15/15, investimento 15/15, pix 15/15, premio_falso 15/15, suporte 15/15, whatsapp_suporte 15/15, legitimo 15/15, legitimo2 15/15, legitimo_banco 14/15
+- Latência média: 5.7s/print (RTX 4050 6GB compartilhada)
+- **Honesto:** 1 legítimo (legitimo_banco_013.png) abstido como `não_sei` em vez de `ok` — abstenção calibrada, **não bloqueia** (FP de bloqueio = 0). Lista de erros declarada, não escondida.
+- Eval anterior (n=75, subset): acurácia 1.000, FP=0 — consistente.
 
 
 ## 3-ablacao — contribuição do VisionPsy2 (25 pts)

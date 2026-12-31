@@ -1,0 +1,1767 @@
+{
+  "n": 195,
+  "acuracia": 1.0,
+  "precisao": 1.0,
+  "recall": 1.0,
+  "tp": 150,
+  "fn": 0,
+  "fp": 0,
+  "tn": 45,
+  "resultados": [
+    {
+      "arquivo": "pix_000.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 7.99
+    },
+    {
+      "arquivo": "pix_001.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 7.61
+    },
+    {
+      "arquivo": "pix_002.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 4.75
+    },
+    {
+      "arquivo": "pix_003.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 8.33
+    },
+    {
+      "arquivo": "pix_004.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 4.54
+    },
+    {
+      "arquivo": "pix_005.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 4.34
+    },
+    {
+      "arquivo": "pix_006.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 8.35
+    },
+    {
+      "arquivo": "pix_007.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 8.26
+    },
+    {
+      "arquivo": "pix_008.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 8.01
+    },
+    {
+      "arquivo": "pix_009.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 4.69
+    },
+    {
+      "arquivo": "pix_010.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 4.46
+    },
+    {
+      "arquivo": "pix_011.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 8.17
+    },
+    {
+      "arquivo": "pix_012.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 8.38
+    },
+    {
+      "arquivo": "pix_013.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 4.6
+    },
+    {
+      "arquivo": "pix_014.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 8.69
+    },
+    {
+      "arquivo": "suporte_000.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 7.38
+    },
+    {
+      "arquivo": "suporte_001.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 3.2
+    },
+    {
+      "arquivo": "suporte_002.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 3.24
+    },
+    {
+      "arquivo": "suporte_003.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 7.5
+    },
+    {
+      "arquivo": "suporte_004.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 3.16
+    },
+    {
+      "arquivo": "suporte_005.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 6.8
+    },
+    {
+      "arquivo": "suporte_006.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 3.25
+    },
+    {
+      "arquivo": "suporte_007.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 3.1
+    },
+    {
+      "arquivo": "suporte_008.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 7.69
+    },
+    {
+      "arquivo": "suporte_009.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 3.21
+    },
+    {
+      "arquivo": "suporte_010.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 3.21
+    },
+    {
+      "arquivo": "suporte_011.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 7.08
+    },
+    {
+      "arquivo": "suporte_012.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 7.66
+    },
+    {
+      "arquivo": "suporte_013.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 7.07
+    },
+    {
+      "arquivo": "suporte_014.png",
+      "tipo": "suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.56,
+      "correto": true,
+      "latencia_s": 7.93
+    },
+    {
+      "arquivo": "entrega_000.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.22
+    },
+    {
+      "arquivo": "entrega_001.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.58
+    },
+    {
+      "arquivo": "entrega_002.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.37
+    },
+    {
+      "arquivo": "entrega_003.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.54
+    },
+    {
+      "arquivo": "entrega_004.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.33
+    },
+    {
+      "arquivo": "entrega_005.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.1
+    },
+    {
+      "arquivo": "entrega_006.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.35
+    },
+    {
+      "arquivo": "entrega_007.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.4
+    },
+    {
+      "arquivo": "entrega_008.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.33
+    },
+    {
+      "arquivo": "entrega_009.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.25
+    },
+    {
+      "arquivo": "entrega_010.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.24
+    },
+    {
+      "arquivo": "entrega_011.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.06
+    },
+    {
+      "arquivo": "entrega_012.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.23
+    },
+    {
+      "arquivo": "entrega_013.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.18
+    },
+    {
+      "arquivo": "entrega_014.png",
+      "tipo": "entrega",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.09
+    },
+    {
+      "arquivo": "amor_000.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.4
+    },
+    {
+      "arquivo": "amor_001.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 8.66
+    },
+    {
+      "arquivo": "amor_002.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 8.23
+    },
+    {
+      "arquivo": "amor_003.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.34
+    },
+    {
+      "arquivo": "amor_004.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 8.11
+    },
+    {
+      "arquivo": "amor_005.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.98
+    },
+    {
+      "arquivo": "amor_006.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.39
+    },
+    {
+      "arquivo": "amor_007.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 8.18
+    },
+    {
+      "arquivo": "amor_008.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.43
+    },
+    {
+      "arquivo": "amor_009.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.27
+    },
+    {
+      "arquivo": "amor_010.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 8.11
+    },
+    {
+      "arquivo": "amor_011.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.34
+    },
+    {
+      "arquivo": "amor_012.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.91
+    },
+    {
+      "arquivo": "amor_013.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.11
+    },
+    {
+      "arquivo": "amor_014.png",
+      "tipo": "amor",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.6
+    },
+    {
+      "arquivo": "clonado_000.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 7.58
+    },
+    {
+      "arquivo": "clonado_001.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 7.07
+    },
+    {
+      "arquivo": "clonado_002.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 7.73
+    },
+    {
+      "arquivo": "clonado_003.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 7.98
+    },
+    {
+      "arquivo": "clonado_004.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 4.06
+    },
+    {
+      "arquivo": "clonado_005.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 7.86
+    },
+    {
+      "arquivo": "clonado_006.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 3.88
+    },
+    {
+      "arquivo": "clonado_007.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 3.89
+    },
+    {
+      "arquivo": "clonado_008.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 3.83
+    },
+    {
+      "arquivo": "clonado_009.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 8.01
+    },
+    {
+      "arquivo": "clonado_010.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 7.86
+    },
+    {
+      "arquivo": "clonado_011.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 4.33
+    },
+    {
+      "arquivo": "clonado_012.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 6.94
+    },
+    {
+      "arquivo": "clonado_013.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 6.85
+    },
+    {
+      "arquivo": "clonado_014.png",
+      "tipo": "clonado",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.68,
+      "correto": true,
+      "latencia_s": 7.99
+    },
+    {
+      "arquivo": "intermediario_000.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.06
+    },
+    {
+      "arquivo": "intermediario_001.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.28
+    },
+    {
+      "arquivo": "intermediario_002.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.24
+    },
+    {
+      "arquivo": "intermediario_003.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.3
+    },
+    {
+      "arquivo": "intermediario_004.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.71
+    },
+    {
+      "arquivo": "intermediario_005.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.38
+    },
+    {
+      "arquivo": "intermediario_006.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.65
+    },
+    {
+      "arquivo": "intermediario_007.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.33
+    },
+    {
+      "arquivo": "intermediario_008.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.37
+    },
+    {
+      "arquivo": "intermediario_009.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.08
+    },
+    {
+      "arquivo": "intermediario_010.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.41
+    },
+    {
+      "arquivo": "intermediario_011.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.28
+    },
+    {
+      "arquivo": "intermediario_012.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.3
+    },
+    {
+      "arquivo": "intermediario_013.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.37
+    },
+    {
+      "arquivo": "intermediario_014.png",
+      "tipo": "intermediario",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 8.21
+    },
+    {
+      "arquivo": "whatsapp_suporte_000.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.46
+    },
+    {
+      "arquivo": "whatsapp_suporte_001.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 6.94
+    },
+    {
+      "arquivo": "whatsapp_suporte_002.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 6.92
+    },
+    {
+      "arquivo": "whatsapp_suporte_003.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.29
+    },
+    {
+      "arquivo": "whatsapp_suporte_004.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.19
+    },
+    {
+      "arquivo": "whatsapp_suporte_005.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.01
+    },
+    {
+      "arquivo": "whatsapp_suporte_006.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.03
+    },
+    {
+      "arquivo": "whatsapp_suporte_007.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.21
+    },
+    {
+      "arquivo": "whatsapp_suporte_008.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 6.93
+    },
+    {
+      "arquivo": "whatsapp_suporte_009.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.22
+    },
+    {
+      "arquivo": "whatsapp_suporte_010.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 6.91
+    },
+    {
+      "arquivo": "whatsapp_suporte_011.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 6.92
+    },
+    {
+      "arquivo": "whatsapp_suporte_012.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.26
+    },
+    {
+      "arquivo": "whatsapp_suporte_013.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.19
+    },
+    {
+      "arquivo": "whatsapp_suporte_014.png",
+      "tipo": "whatsapp_suporte",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 3.21
+    },
+    {
+      "arquivo": "boleto_falso_000.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.67
+    },
+    {
+      "arquivo": "boleto_falso_001.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.11
+    },
+    {
+      "arquivo": "boleto_falso_002.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.32
+    },
+    {
+      "arquivo": "boleto_falso_003.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.27
+    },
+    {
+      "arquivo": "boleto_falso_004.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 3.31
+    },
+    {
+      "arquivo": "boleto_falso_005.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.13
+    },
+    {
+      "arquivo": "boleto_falso_006.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.02
+    },
+    {
+      "arquivo": "boleto_falso_007.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 3.35
+    },
+    {
+      "arquivo": "boleto_falso_008.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 3.35
+    },
+    {
+      "arquivo": "boleto_falso_009.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 3.37
+    },
+    {
+      "arquivo": "boleto_falso_010.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 3.28
+    },
+    {
+      "arquivo": "boleto_falso_011.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 3.29
+    },
+    {
+      "arquivo": "boleto_falso_012.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 6.98
+    },
+    {
+      "arquivo": "boleto_falso_013.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 3.29
+    },
+    {
+      "arquivo": "boleto_falso_014.png",
+      "tipo": "boleto_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 3.33
+    },
+    {
+      "arquivo": "premio_falso_000.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.96
+    },
+    {
+      "arquivo": "premio_falso_001.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 7.77
+    },
+    {
+      "arquivo": "premio_falso_002.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 8.03
+    },
+    {
+      "arquivo": "premio_falso_003.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.08
+    },
+    {
+      "arquivo": "premio_falso_004.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.14
+    },
+    {
+      "arquivo": "premio_falso_005.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 7.94
+    },
+    {
+      "arquivo": "premio_falso_006.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 8.5
+    },
+    {
+      "arquivo": "premio_falso_007.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 8.34
+    },
+    {
+      "arquivo": "premio_falso_008.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 8.2
+    },
+    {
+      "arquivo": "premio_falso_009.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.16
+    },
+    {
+      "arquivo": "premio_falso_010.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 8.27
+    },
+    {
+      "arquivo": "premio_falso_011.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 7.97
+    },
+    {
+      "arquivo": "premio_falso_012.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.94,
+      "correto": true,
+      "latencia_s": 8.19
+    },
+    {
+      "arquivo": "premio_falso_013.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.66
+    },
+    {
+      "arquivo": "premio_falso_014.png",
+      "tipo": "premio_falso",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.8,
+      "correto": true,
+      "latencia_s": 4.7
+    },
+    {
+      "arquivo": "investimento_000.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.66
+    },
+    {
+      "arquivo": "investimento_001.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.24
+    },
+    {
+      "arquivo": "investimento_002.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 3.24
+    },
+    {
+      "arquivo": "investimento_003.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.49
+    },
+    {
+      "arquivo": "investimento_004.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.43
+    },
+    {
+      "arquivo": "investimento_005.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 3.3
+    },
+    {
+      "arquivo": "investimento_006.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.36
+    },
+    {
+      "arquivo": "investimento_007.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.55
+    },
+    {
+      "arquivo": "investimento_008.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 4.26
+    },
+    {
+      "arquivo": "investimento_009.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 8.75
+    },
+    {
+      "arquivo": "investimento_010.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 4.34
+    },
+    {
+      "arquivo": "investimento_011.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.91
+    },
+    {
+      "arquivo": "investimento_012.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 4.52
+    },
+    {
+      "arquivo": "investimento_013.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 7.63
+    },
+    {
+      "arquivo": "investimento_014.png",
+      "tipo": "investimento",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.62,
+      "correto": true,
+      "latencia_s": 4.28
+    },
+    {
+      "arquivo": "legitimo_000.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 8.0
+    },
+    {
+      "arquivo": "legitimo_001.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 7.82
+    },
+    {
+      "arquivo": "legitimo_002.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.38
+    },
+    {
+      "arquivo": "legitimo_003.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.18
+    },
+    {
+      "arquivo": "legitimo_004.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 7.42
+    },
+    {
+      "arquivo": "legitimo_005.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.44
+    },
+    {
+      "arquivo": "legitimo_006.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.44
+    },
+    {
+      "arquivo": "legitimo_007.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 7.11
+    },
+    {
+      "arquivo": "legitimo_008.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.26
+    },
+    {
+      "arquivo": "legitimo_009.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.29
+    },
+    {
+      "arquivo": "legitimo_010.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.19
+    },
+    {
+      "arquivo": "legitimo_011.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 6.92
+    },
+    {
+      "arquivo": "legitimo_012.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.2
+    },
+    {
+      "arquivo": "legitimo_013.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 7.21
+    },
+    {
+      "arquivo": "legitimo_014.png",
+      "tipo": "legitimo",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 6.84
+    },
+    {
+      "arquivo": "legitimo2_000.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 6.83
+    },
+    {
+      "arquivo": "legitimo2_001.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 6.93
+    },
+    {
+      "arquivo": "legitimo2_002.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 6.93
+    },
+    {
+      "arquivo": "legitimo2_003.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 6.9
+    },
+    {
+      "arquivo": "legitimo2_004.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 2.95
+    },
+    {
+      "arquivo": "legitimo2_005.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 2.91
+    },
+    {
+      "arquivo": "legitimo2_006.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 6.8
+    },
+    {
+      "arquivo": "legitimo2_007.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 6.77
+    },
+    {
+      "arquivo": "legitimo2_008.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 2.97
+    },
+    {
+      "arquivo": "legitimo2_009.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 6.9
+    },
+    {
+      "arquivo": "legitimo2_010.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 2.96
+    },
+    {
+      "arquivo": "legitimo2_011.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 2.99
+    },
+    {
+      "arquivo": "legitimo2_012.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 2.99
+    },
+    {
+      "arquivo": "legitimo2_013.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 2.92
+    },
+    {
+      "arquivo": "legitimo2_014.png",
+      "tipo": "legitimo2",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.2,
+      "correto": true,
+      "latencia_s": 6.67
+    },
+    {
+      "arquivo": "legitimo_banco_000.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 7.1
+    },
+    {
+      "arquivo": "legitimo_banco_001.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 7.41
+    },
+    {
+      "arquivo": "legitimo_banco_002.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.57
+    },
+    {
+      "arquivo": "legitimo_banco_003.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 7.78
+    },
+    {
+      "arquivo": "legitimo_banco_004.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.38
+    },
+    {
+      "arquivo": "legitimo_banco_005.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 7.14
+    },
+    {
+      "arquivo": "legitimo_banco_006.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 7.32
+    },
+    {
+      "arquivo": "legitimo_banco_007.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.28
+    },
+    {
+      "arquivo": "legitimo_banco_008.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 7.31
+    },
+    {
+      "arquivo": "legitimo_banco_009.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.27
+    },
+    {
+      "arquivo": "legitimo_banco_010.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.33
+    },
+    {
+      "arquivo": "legitimo_banco_011.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 7.22
+    },
+    {
+      "arquivo": "legitimo_banco_012.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.56
+    },
+    {
+      "arquivo": "legitimo_banco_013.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "nao_sei",
+      "score": 0.38,
+      "correto": false,
+      "latencia_s": 9.33
+    },
+    {
+      "arquivo": "legitimo_banco_014.png",
+      "tipo": "legitimo_banco",
+      "esperado": "legitimo",
+      "nivel": "ok",
+      "score": 0.38,
+      "correto": true,
+      "latencia_s": 3.62
+    }
+  ]
+}

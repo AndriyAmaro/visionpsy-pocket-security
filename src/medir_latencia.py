@@ -26,7 +26,7 @@ def medir(nome, fn, exemplos, n=3):
 
 def main():
     exemplos_pii = [os.path.join(BASE, "dataset/docs_pii/limpo_001_comprovante.png"),
-                     os.path.join(BASE, "dataset/docs_pii/borrado_001_comprovante.png")]
+                     os.path.join(BASE, "dataset/docs_pii/borrado_002_comprovante.png")]
     exemplos_golpe = [os.path.join(BASE, "dataset/golpes/pix_000.png"),
                       os.path.join(BASE, "dataset/golpes/legitimo_000.png")]
     exemplos_boleto = [os.path.join(BASE, "dataset/docs_pii/limpo_000_boleto.png")]
