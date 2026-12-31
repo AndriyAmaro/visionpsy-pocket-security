@@ -110,12 +110,11 @@ def main():
     ])))
     # 105-120s números + CTA
     slides.append(("08_resultados", 15, slide_texto("08_resultados", "Resultados (results/RESULTS.md)", [
-        ("PII recall 0.843 ± 0.255 (n=60 docs sintéticos BR, seed=42)", 28, FG),
-        ("  limpo 1.00 · borrado 0.64 · confuso 0.89", 26, FG),
-        ("Golpe: recall 1.00 (60/60) · FP 0/15 legítimos (limiar calibrado)", 28, GREEN),
-        ("Ablação: completo 0.843 → sem VLM 0.336 (o modelo faz +0.51!)", 28, AMBER),
-        ("1 comando: ./run.sh — roda local, offline, sem chave", 30, ACCENT),
-        ("github.com/<user>/visionpsy-build — eu usaria hoje.", 30, ACCENT),
+        ("PII: base 0.843 → +LoRA 0.922 ± 0.215 (n=60, seed=42)", 28, FG),
+        ("  borrado 0.64 → 0.87 (critério pré-registrado PASSOU) · golpe 1.00 FP=0 (n=75)", 26, GREEN),
+        ("Ablação: completo+LoRA 0.922 → sem VLM 0.336 (modelo faz +0.59!)", 28, AMBER),
+        ("LoRA treinado na Vast (custo $2.74, máq. destruída) — docs/TREINO_VAST.md", 26, FG),
+        ("1 comando: ./run.sh — local, offline, sem chave · eu usaria hoje.", 30, ACCENT),
     ])))
 
     # montar vídeo com ffmpeg: cada slide com duração, concatena
