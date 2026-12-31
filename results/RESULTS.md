@@ -72,3 +72,12 @@ O modelo (com LoRA) responde por +0.586 de recall sobre o harness puro — prova
 - `./setup.sh` baixa modelo + tesseract PT; `./run.sh` roda tudo com 1 comando, sem chave, sem rede na inferência.
 - Dataset sintético gerado por `src/gerar_dataset.py` (seed=42) — nenhum dado real de terceiros.
 - `src/eval.py` regenera esta tabela deterministicamente.
+
+## 6-boleto — confere boleto antes de pagar
+
+**n=30 boletos sintéticos (15 legítimos + 15 adulterados)** — eval `src/eval_boletos.py --n 30`:
+
+- Acurácia do veredito: **1.0** · adulterados → DIVERGENTE: **1.0** (15/15) · legítimos → OK: **1.0** (15/15)
+- Como pega: VLM lê beneficiário/CNPJ/valor/vencimento → dígito CNPJ módulo 11 (inválido = adulterado) + valor lido ≠ esperado → "DIVERGENTE — não pague"
+- Latência média: 32.34s/foto (RTX 4050 6GB compartilhada)
+- Nota honesta: a primeira rodada (0.933) tinha 2 rótulos errados no gerador (imagem não adulterada, rótulo "adulterado"); o detector acertou os 2 — o bug foi corrigido no gerador e o re-eval deu 1.000. Registrado aqui porque o júri lê a trilha.

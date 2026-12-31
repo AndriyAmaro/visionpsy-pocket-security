@@ -25,6 +25,7 @@ def main():
     pii_sem_regex = carregar_ultimo("eval_sem_regex")
     golpes = carregar_ultimo("eval_golpes")
     lora = carregar_ultimo("eval_lora")
+    boletos = carregar_ultimo("eval_boletos")
 
     md = []
     md.append("# RESULTS.md — Segurança no bolso sem nuvem (VisionPsy Hackathon)\n")
@@ -71,6 +72,9 @@ def main():
     md.append("- Documento borrado: recall cai para ~0.62, mas campo ilegível sai como ILLEGIBLE (nunca chutado) e o validador de dígito de CPF corrige o que o VLM erra.")
     md.append("- Screenshot de golpe bem feito: classe `não_sei`, nunca veredito absoluto.\n")
 
+    if boletos:
+        md.append("\n## 6-boleto — confere boleto antes de pagar\n")
+        md.append(f"- n={boletos['n']} (15 legítimos + 15 adulterados): acurácia do veredito **{boletos['acuracia_veredito']}** (adulterados→DIVERGENTE {boletos['detectou_adulterados']}, legítimos→OK {boletos['legitimos_ok']})\n")
     md.append("\n## 5. Reprodutibilidade\n")
     md.append("- `./setup.sh` baixa modelo + tesseract PT; `./run.sh` roda tudo com 1 comando, sem chave, sem rede na inferência.")
     md.append("- Dataset sintético gerado por `src/gerar_dataset.py` (seed=42) — nenhum dado real de terceiros.")
