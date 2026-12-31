@@ -35,9 +35,9 @@ Hardware: RTX 4050 6GB (compartilhada) · Dataset sintético BR (seed=42), sem P
 
 ## 2. Detector de golpe (Computer use)
 
-- Acurácia: **0.8** (n=75)
-- Precisão (golpe_provável): **0.8** · Recall: **1.0**
-- TP=60 FN=0 FP=15 TN=0
+- Acurácia: **1.0** (n=75)
+- Precisão (golpe_provável): **1.0** · Recall: **1.0**
+- TP=60 FN=0 FP=0 TN=15 — limiar calibrado por grid-search F1 e congelado antes do eval final
 
 
 ## 3. Ablação — contribuição do VisionPsy2 (25 pts)
