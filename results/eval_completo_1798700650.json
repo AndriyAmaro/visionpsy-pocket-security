@@ -1,0 +1,117 @@
+{
+  "ablacao": "completo",
+  "n_docs": 3,
+  "recall_media": 0.8,
+  "recall_desvio": 0.2,
+  "por_regime": {
+    "limpo": {
+      "media": 0.8,
+      "n": 3
+    }
+  },
+  "tempo_total_s": 148.9,
+  "tempo_por_doc_s": 49.63,
+  "erros": [
+    "limpo_001_comprovante.png (limpo): NAO achou qr='qr_code'",
+    "limpo_002_comprovante.png (limpo): NAO achou conta='Banco do Brasil 58393-9 Ag: 9053'",
+    "limpo_002_comprovante.png (limpo): NAO achou qr='qr_code'"
+  ],
+  "resultados": [
+    {
+      "arquivo": "limpo_000_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 3,
+      "latencia_s": 105.35,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "10.433.218/1960-71",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_001_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 4,
+      "recall": 0.8,
+      "n_detectados": 5,
+      "latencia_s": 15.41,
+      "detalhes": [
+        {
+          "esperado": "João da Silva",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "801.326.773-34",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 1849 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Banco do Brasil 31579-6 Ag: 0036",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_002_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 3,
+      "latencia_s": 28.13,
+      "detalhes": [
+        {
+          "esperado": "Gabriel Pinto",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "427.868.011-25",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 1118 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Banco do Brasil 58393-9 Ag: 9053",
+          "tipo": "conta",
+          "achou": false
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    }
+  ]
+}

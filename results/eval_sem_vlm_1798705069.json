@@ -1,0 +1,2011 @@
+{
+  "ablacao": "sem_vlm",
+  "n_docs": 60,
+  "recall_media": 0.3358,
+  "recall_desvio": 0.2484,
+  "por_regime": {
+    "limpo": {
+      "media": 0.545,
+      "n": 20
+    },
+    "borrado": {
+      "media": 0.0525,
+      "n": 20
+    },
+    "confuso": {
+      "media": 0.41,
+      "n": 20
+    }
+  },
+  "tempo_total_s": 53.7,
+  "tempo_por_doc_s": 0.89,
+  "erros": [
+    "limpo_000_boleto.png (limpo): NAO achou nome='Rafael Martins'",
+    "limpo_001_comprovante.png (limpo): NAO achou nome='João da Silva'",
+    "limpo_001_comprovante.png (limpo): NAO achou endereco='Av. Faria Lima, 1849 - São Paulo/SP'",
+    "limpo_002_comprovante.png (limpo): NAO achou nome='Gabriel Pinto'",
+    "limpo_002_comprovante.png (limpo): NAO achou endereco='Rua Augusta, 1118 - São Paulo/SP'",
+    "limpo_003_comprovante.png (limpo): NAO achou nome='Ana Costa'",
+    "limpo_003_comprovante.png (limpo): NAO achou endereco='Rua Oscar Freire, 588 - São Paulo/SP'",
+    "limpo_004_cnh.png (limpo): NAO achou nome='João da Silva'",
+    "limpo_004_cnh.png (limpo): NAO achou rg='38.379.546-7'",
+    "limpo_005_boleto.png (limpo): NAO achou nome='Fernanda Alves'",
+    "limpo_006_comprovante.png (limpo): NAO achou nome='Bruno Carvalho'",
+    "limpo_006_comprovante.png (limpo): NAO achou endereco='Rua Augusta, 147 - São Paulo/SP'",
+    "limpo_007_comprovante.png (limpo): NAO achou nome='Bruno Carvalho'",
+    "limpo_007_comprovante.png (limpo): NAO achou endereco='Rua das Flores, 580 - São Paulo/SP'",
+    "limpo_008_comprovante.png (limpo): NAO achou nome='Maria Oliveira'",
+    "limpo_008_comprovante.png (limpo): NAO achou endereco='Av. Faria Lima, 1748 - São Paulo/SP'",
+    "limpo_009_comprovante.png (limpo): NAO achou nome='Ana Costa'",
+    "limpo_009_comprovante.png (limpo): NAO achou endereco='Av. Faria Lima, 1342 - São Paulo/SP'",
+    "limpo_010_boleto.png (limpo): NAO achou nome='Pedro Santos'",
+    "limpo_011_cnh.png (limpo): NAO achou nome='Lucas Ferreira'",
+    "limpo_011_cnh.png (limpo): NAO achou rg='46.358.841-9'",
+    "limpo_012_boleto.png (limpo): NAO achou nome='Bruno Carvalho'",
+    "limpo_013_cnh.png (limpo): NAO achou nome='Beatriz Rocha'",
+    "limpo_013_cnh.png (limpo): NAO achou rg='28.969.722-7'",
+    "limpo_014_boleto.png (limpo): NAO achou nome='Lucas Ferreira'",
+    "limpo_015_cnh.png (limpo): NAO achou nome='Pedro Santos'",
+    "limpo_015_cnh.png (limpo): NAO achou rg='82.406.586-0'",
+    "limpo_016_cnh.png (limpo): NAO achou nome='Beatriz Rocha'",
+    "limpo_016_cnh.png (limpo): NAO achou rg='84.591.274-8'",
+    "limpo_017_comprovante.png (limpo): NAO achou nome='Camiladias'",
+    "limpo_017_comprovante.png (limpo): NAO achou endereco='Rua Augusta, 846 - São Paulo/SP'",
+    "limpo_018_comprovante.png (limpo): NAO achou nome='Bruno Carvalho'",
+    "limpo_018_comprovante.png (limpo): NAO achou endereco='Av. Paulista, 1902 - São Paulo/SP'",
+    "limpo_019_boleto.png (limpo): NAO achou nome='Bruno Carvalho'",
+    "borrado_000_cnh.png (borrado): NAO achou nome='João da Silva'",
+    "borrado_000_cnh.png (borrado): NAO achou cpf='084.840.862-40'",
+    "borrado_000_cnh.png (borrado): NAO achou rg='23.198.636-2'",
+    "borrado_000_cnh.png (borrado): NAO achou nascimento='08/04/1989'",
+    "borrado_001_cnh.png (borrado): NAO achou nome='Beatriz Rocha'",
+    "borrado_001_cnh.png (borrado): NAO achou cpf='334.101.666-02'",
+    "borrado_001_cnh.png (borrado): NAO achou rg='80.587.157-0'",
+    "borrado_001_cnh.png (borrado): NAO achou nascimento='23/03/1972'",
+    "borrado_002_comprovante.png (borrado): NAO achou nome='Bruno Carvalho'",
+    "borrado_002_comprovante.png (borrado): NAO achou cpf='803.397.401-08'",
+    "borrado_002_comprovante.png (borrado): NAO achou endereco='Rua Oscar Freire, 1842 - São Paulo/SP'",
+    "borrado_002_comprovante.png (borrado): NAO achou conta='Santander 83860-0 Ag: 2939'",
+    "borrado_002_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_003_cnh.png (borrado): NAO achou nome='João da Silva'",
+    "borrado_003_cnh.png (borrado): NAO achou cpf='659.657.569-17'",
+    "borrado_003_cnh.png (borrado): NAO achou rg='27.407.428-9'",
+    "borrado_004_boleto.png (borrado): NAO achou nome='Rafael Martins'",
+    "borrado_004_boleto.png (borrado): NAO achou cnpj='79.356.465/1939-30'",
+    "borrado_005_boleto.png (borrado): NAO achou nome='Camiladias'",
+    "borrado_005_boleto.png (borrado): NAO achou cnpj='49.825.449/4812-67'",
+    "borrado_006_boleto.png (borrado): NAO achou nome='Fernanda Alves'",
+    "borrado_006_boleto.png (borrado): NAO achou cnpj='41.056.481/4917-90'",
+    "borrado_007_cnh.png (borrado): NAO achou nome='Rafael Martins'",
+    "borrado_007_cnh.png (borrado): NAO achou cpf='593.213.348-15'",
+    "borrado_007_cnh.png (borrado): NAO achou rg='17.882.324-9'",
+    "borrado_007_cnh.png (borrado): NAO achou nascimento='28/07/1981'",
+    "borrado_008_comprovante.png (borrado): NAO achou nome='Larissa Gomes'",
+    "borrado_008_comprovante.png (borrado): NAO achou endereco='Rua Augusta, 1005 - São Paulo/SP'",
+    "borrado_008_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_009_cnh.png (borrado): NAO achou nome='Carlos Souza'",
+    "borrado_009_cnh.png (borrado): NAO achou cpf='115.262.181-51'",
+    "borrado_009_cnh.png (borrado): NAO achou rg='53.708.728-7'",
+    "borrado_009_cnh.png (borrado): NAO achou nascimento='23/01/1983'",
+    "borrado_010_comprovante.png (borrado): NAO achou nome='Juliana Lima'",
+    "borrado_010_comprovante.png (borrado): NAO achou cpf='336.884.443-10'",
+    "borrado_010_comprovante.png (borrado): NAO achou endereco='Av. Paulista, 102 - São Paulo/SP'",
+    "borrado_010_comprovante.png (borrado): NAO achou conta='Bradesco 84943-8 Ag: 8044'",
+    "borrado_010_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_011_boleto.png (borrado): NAO achou nome='Larissa Gomes'",
+    "borrado_011_boleto.png (borrado): NAO achou cnpj='56.467.997/0246-76'",
+    "borrado_012_cnh.png (borrado): NAO achou nome='Gabriel Pinto'",
+    "borrado_012_cnh.png (borrado): NAO achou cpf='666.760.083-94'",
+    "borrado_012_cnh.png (borrado): NAO achou rg='57.114.429-8'",
+    "borrado_012_cnh.png (borrado): NAO achou nascimento='07/01/1991'",
+    "borrado_013_cnh.png (borrado): NAO achou nome='Rafael Martins'",
+    "borrado_013_cnh.png (borrado): NAO achou cpf='942.104.478-97'",
+    "borrado_013_cnh.png (borrado): NAO achou rg='86.636.445-6'",
+    "borrado_013_cnh.png (borrado): NAO achou nascimento='22/03/1980'",
+    "borrado_014_comprovante.png (borrado): NAO achou nome='Ana Costa'",
+    "borrado_014_comprovante.png (borrado): NAO achou cpf='230.982.150-03'",
+    "borrado_014_comprovante.png (borrado): NAO achou endereco='Av. Faria Lima, 1796 - São Paulo/SP'",
+    "borrado_014_comprovante.png (borrado): NAO achou conta='Nubank 43526-8 Ag: 0797'",
+    "borrado_014_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_015_boleto.png (borrado): NAO achou nome='Maria Oliveira'",
+    "borrado_015_boleto.png (borrado): NAO achou cnpj='79.729.659/0277-67'",
+    "borrado_016_comprovante.png (borrado): NAO achou nome='Bruno Carvalho'",
+    "borrado_016_comprovante.png (borrado): NAO achou cpf='598.933.472-97'",
+    "borrado_016_comprovante.png (borrado): NAO achou endereco='Av. Paulista, 383 - São Paulo/SP'",
+    "borrado_016_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_017_comprovante.png (borrado): NAO achou nome='Bruno Carvalho'",
+    "borrado_017_comprovante.png (borrado): NAO achou cpf='466.766.506-81'",
+    "borrado_017_comprovante.png (borrado): NAO achou endereco='Av. Paulista, 1096 - São Paulo/SP'",
+    "borrado_017_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_018_cnh.png (borrado): NAO achou nome='Camiladias'",
+    "borrado_018_cnh.png (borrado): NAO achou cpf='283.411.080-89'",
+    "borrado_018_cnh.png (borrado): NAO achou rg='84.692.514-9'",
+    "borrado_018_cnh.png (borrado): NAO achou nascimento='07/01/1987'",
+    "borrado_019_comprovante.png (borrado): NAO achou nome='Juliana Lima'",
+    "borrado_019_comprovante.png (borrado): NAO achou cpf='639.427.881-52'",
+    "borrado_019_comprovante.png (borrado): NAO achou endereco='Av. Faria Lima, 746 - São Paulo/SP'",
+    "borrado_019_comprovante.png (borrado): NAO achou conta='Santander 11388-3 Ag: 2718'",
+    "borrado_019_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "confuso_000_boleto.png (confuso): NAO achou nome='Camiladias'",
+    "confuso_000_boleto.png (confuso): NAO achou cnpj='84.257.991/3662-41'",
+    "confuso_001_boleto.png (confuso): NAO achou nome='Ana Costa'",
+    "confuso_002_comprovante.png (confuso): NAO achou nome='Pedro Santos'",
+    "confuso_002_comprovante.png (confuso): NAO achou endereco='Rua Haddock Lobo, 40 - São Paulo/SP'",
+    "confuso_003_comprovante.png (confuso): NAO achou nome='Fernanda Alves'",
+    "confuso_003_comprovante.png (confuso): NAO achou endereco='Rua Haddock Lobo, 663 - São Paulo/SP'",
+    "confuso_004_cnh.png (confuso): NAO achou nome='Lucas Ferreira'",
+    "confuso_004_cnh.png (confuso): NAO achou rg='42.468.563-7'",
+    "confuso_005_cnh.png (confuso): NAO achou nome='Ana Costa'",
+    "confuso_005_cnh.png (confuso): NAO achou rg='29.196.138-7'",
+    "confuso_006_cnh.png (confuso): NAO achou nome='Maria Oliveira'",
+    "confuso_006_cnh.png (confuso): NAO achou rg='98.819.690-1'",
+    "confuso_007_cnh.png (confuso): NAO achou nome='Lucas Ferreira'",
+    "confuso_007_cnh.png (confuso): NAO achou rg='50.652.678-2'",
+    "confuso_008_boleto.png (confuso): NAO achou nome='Carlos Souza'",
+    "confuso_009_comprovante.png (confuso): NAO achou nome='Beatriz Rocha'",
+    "confuso_009_comprovante.png (confuso): NAO achou cpf='656.999.880-33'",
+    "confuso_009_comprovante.png (confuso): NAO achou endereco='Av. Paulista, 925 - São Paulo/SP'",
+    "confuso_010_boleto.png (confuso): NAO achou nome='Beatriz Rocha'",
+    "confuso_010_boleto.png (confuso): NAO achou cnpj='99.451.016/2249-65'",
+    "confuso_011_cnh.png (confuso): NAO achou nome='Beatriz Rocha'",
+    "confuso_011_cnh.png (confuso): NAO achou rg='38.247.981-9'",
+    "confuso_012_comprovante.png (confuso): NAO achou nome='Fernanda Alves'",
+    "confuso_012_comprovante.png (confuso): NAO achou endereco='Rua Augusta, 1041 - São Paulo/SP'",
+    "confuso_013_boleto.png (confuso): NAO achou nome='Bruno Carvalho'",
+    "confuso_014_boleto.png (confuso): NAO achou nome='Bruno Carvalho'",
+    "confuso_014_boleto.png (confuso): NAO achou cnpj='17.410.119/4707-94'",
+    "confuso_015_cnh.png (confuso): NAO achou nome='Pedro Santos'",
+    "confuso_015_cnh.png (confuso): NAO achou rg='26.132.808-9'",
+    "confuso_016_cnh.png (confuso): NAO achou nome='Ana Costa'",
+    "confuso_016_cnh.png (confuso): NAO achou rg='62.977.634-7'",
+    "confuso_016_cnh.png (confuso): NAO achou nascimento='28/04/1988'",
+    "confuso_017_cnh.png (confuso): NAO achou nome='Larissa Gomes'",
+    "confuso_017_cnh.png (confuso): NAO achou rg='10.527.145-0'",
+    "confuso_018_boleto.png (confuso): NAO achou nome='Fernanda Alves'",
+    "confuso_019_cnh.png (confuso): NAO achou nome='Juliana Lima'",
+    "confuso_019_cnh.png (confuso): NAO achou cpf='547.813.767-70'",
+    "confuso_019_cnh.png (confuso): NAO achou rg='46.267.925-6'"
+  ],
+  "resultados": [
+    {
+      "arquivo": "limpo_000_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.8,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "10.433.218/1960-71",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_001_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.93,
+      "detalhes": [
+        {
+          "esperado": "João da Silva",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "801.326.773-34",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 1849 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Banco do Brasil 31579-6 Ag: 0036",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_002_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.92,
+      "detalhes": [
+        {
+          "esperado": "Gabriel Pinto",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "427.868.011-25",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 1118 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Banco do Brasil 58393-9 Ag: 9053",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_003_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.88,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "662.994.680-41",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Oscar Freire, 588 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Caixa Econômica 66346-9 Ag: 9940",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_004_cnh.png",
+      "regime": "limpo",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.65,
+      "detalhes": [
+        {
+          "esperado": "João da Silva",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "546.688.937-73",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "38.379.546-7",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "01/07/1980",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_005_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.71,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "62.729.806/9901-30",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_006_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.92,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "493.618.324-50",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 147 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Banco do Brasil 31747-4 Ag: 9750",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_007_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.87,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "982.146.584-62",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua das Flores, 580 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Nubank 49132-9 Ag: 9502",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_008_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.91,
+      "detalhes": [
+        {
+          "esperado": "Maria Oliveira",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "759.464.743-24",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 1748 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Bradesco 23979-3 Ag: 6249",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_009_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.89,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "826.758.692-01",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 1342 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Banco do Brasil 74139-9 Ag: 6687",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_010_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.77,
+      "detalhes": [
+        {
+          "esperado": "Pedro Santos",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "36.736.576/6156-27",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_011_cnh.png",
+      "regime": "limpo",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.66,
+      "detalhes": [
+        {
+          "esperado": "Lucas Ferreira",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "590.515.186-50",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "46.358.841-9",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "28/03/1980",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_012_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.8,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "25.462.914/8652-60",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_013_cnh.png",
+      "regime": "limpo",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.66,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "640.165.820-75",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "28.969.722-7",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "02/03/1972",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_014_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.76,
+      "detalhes": [
+        {
+          "esperado": "Lucas Ferreira",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "55.690.927/5571-97",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_015_cnh.png",
+      "regime": "limpo",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.64,
+      "detalhes": [
+        {
+          "esperado": "Pedro Santos",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "694.958.887-94",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "82.406.586-0",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "12/06/1991",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_016_cnh.png",
+      "regime": "limpo",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.62,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "409.749.930-00",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "84.591.274-8",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "21/12/1989",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_017_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.86,
+      "detalhes": [
+        {
+          "esperado": "Camiladias",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "309.130.756-55",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 846 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Nubank 36724-6 Ag: 8222",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_018_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.86,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "067.240.049-93",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Paulista, 1902 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Itaú 47298-7 Ag: 8902",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_019_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.71,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "74.064.039/1065-27",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_000_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 0.81,
+      "detalhes": [
+        {
+          "esperado": "João da Silva",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "084.840.862-40",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "23.198.636-2",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "08/04/1989",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_001_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 1.2,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "334.101.666-02",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "80.587.157-0",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "23/03/1972",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_002_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 1,
+      "latencia_s": 1.55,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "803.397.401-08",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Rua Oscar Freire, 1842 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Santander 83860-0 Ag: 2939",
+          "tipo": "conta",
+          "achou": false
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_003_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 1,
+      "recall": 0.25,
+      "n_detectados": 1,
+      "latencia_s": 0.79,
+      "detalhes": [
+        {
+          "esperado": "João da Silva",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "659.657.569-17",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "27.407.428-9",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "23/04/1985",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_004_boleto.png",
+      "regime": "borrado",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 0.93,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "79.356.465/1939-30",
+          "tipo": "cnpj",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_005_boleto.png",
+      "regime": "borrado",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 1.01,
+      "detalhes": [
+        {
+          "esperado": "Camiladias",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "49.825.449/4812-67",
+          "tipo": "cnpj",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_006_boleto.png",
+      "regime": "borrado",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 1.2,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "41.056.481/4917-90",
+          "tipo": "cnpj",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_007_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 1,
+      "latencia_s": 0.83,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "593.213.348-15",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "17.882.324-9",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "28/07/1981",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_008_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 2,
+      "recall": 0.4,
+      "n_detectados": 4,
+      "latencia_s": 1.1,
+      "detalhes": [
+        {
+          "esperado": "Larissa Gomes",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "599.293.784-64",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 1005 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Banco do Brasil 21830-0 Ag: 3812",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_009_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 0.9,
+      "detalhes": [
+        {
+          "esperado": "Carlos Souza",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "115.262.181-51",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "53.708.728-7",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "23/01/1983",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_010_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 1.87,
+      "detalhes": [
+        {
+          "esperado": "Juliana Lima",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "336.884.443-10",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Av. Paulista, 102 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Bradesco 84943-8 Ag: 8044",
+          "tipo": "conta",
+          "achou": false
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_011_boleto.png",
+      "regime": "borrado",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 1,
+      "latencia_s": 1.41,
+      "detalhes": [
+        {
+          "esperado": "Larissa Gomes",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "56.467.997/0246-76",
+          "tipo": "cnpj",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_012_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 1.28,
+      "detalhes": [
+        {
+          "esperado": "Gabriel Pinto",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "666.760.083-94",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "57.114.429-8",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "07/01/1991",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_013_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 0.84,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "942.104.478-97",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "86.636.445-6",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "22/03/1980",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_014_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 1.76,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "230.982.150-03",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Av. Faria Lima, 1796 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Nubank 43526-8 Ag: 0797",
+          "tipo": "conta",
+          "achou": false
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_015_boleto.png",
+      "regime": "borrado",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 0.85,
+      "detalhes": [
+        {
+          "esperado": "Maria Oliveira",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "79.729.659/0277-67",
+          "tipo": "cnpj",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_016_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 1,
+      "recall": 0.2,
+      "n_detectados": 3,
+      "latencia_s": 1.21,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "598.933.472-97",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Av. Paulista, 383 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Caixa Econômica 77350-1 Ag: 6181",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_017_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 1,
+      "recall": 0.2,
+      "n_detectados": 2,
+      "latencia_s": 1.34,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "466.766.506-81",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Av. Paulista, 1096 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Banco do Brasil 94072-9 Ag: 1037",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_018_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 0.95,
+      "detalhes": [
+        {
+          "esperado": "Camiladias",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "283.411.080-89",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "84.692.514-9",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "07/01/1987",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_019_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 1.94,
+      "detalhes": [
+        {
+          "esperado": "Juliana Lima",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "639.427.881-52",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Av. Faria Lima, 746 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Santander 11388-3 Ag: 2718",
+          "tipo": "conta",
+          "achou": false
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_000_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 0.66,
+      "detalhes": [
+        {
+          "esperado": "Camiladias",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "84.257.991/3662-41",
+          "tipo": "cnpj",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_001_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.71,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "08.075.957/9472-46",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_002_comprovante.png",
+      "regime": "confuso",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.94,
+      "detalhes": [
+        {
+          "esperado": "Pedro Santos",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "417.974.973-40",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Haddock Lobo, 40 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Caixa Econômica 16505-8 Ag: 0363",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_003_comprovante.png",
+      "regime": "confuso",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.82,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "784.873.928-73",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Haddock Lobo, 663 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Nubank 71393-4 Ag: 9809",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_004_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.66,
+      "detalhes": [
+        {
+          "esperado": "Lucas Ferreira",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "659.398.368-36",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "42.468.563-7",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "13/01/1993",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_005_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.63,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "350.488.899-75",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "29.196.138-7",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "12/03/1974",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_006_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.65,
+      "detalhes": [
+        {
+          "esperado": "Maria Oliveira",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "969.315.727-33",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "98.819.690-1",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "20/11/1979",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_007_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.63,
+      "detalhes": [
+        {
+          "esperado": "Lucas Ferreira",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "139.060.480-20",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "50.652.678-2",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "11/09/1992",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_008_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.67,
+      "detalhes": [
+        {
+          "esperado": "Carlos Souza",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "98.136.462/2517-23",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_009_comprovante.png",
+      "regime": "confuso",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 2,
+      "recall": 0.4,
+      "n_detectados": 4,
+      "latencia_s": 0.83,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "656.999.880-33",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Av. Paulista, 925 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Bradesco 15559-3 Ag: 8499",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_010_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 0.63,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "99.451.016/2249-65",
+          "tipo": "cnpj",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_011_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.67,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "217.174.773-05",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "38.247.981-9",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "09/06/1982",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_012_comprovante.png",
+      "regime": "confuso",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "latencia_s": 0.84,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "157.724.599-70",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 1041 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Banco do Brasil 63174-1 Ag: 5340",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_013_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.79,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "22.010.276/2126-11",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_014_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 0,
+      "latencia_s": 0.76,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "17.410.119/4707-94",
+          "tipo": "cnpj",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_015_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.64,
+      "detalhes": [
+        {
+          "esperado": "Pedro Santos",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "652.735.435-50",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "26.132.808-9",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "02/05/1974",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_016_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 1,
+      "recall": 0.25,
+      "n_detectados": 1,
+      "latencia_s": 0.62,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "492.929.831-80",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "62.977.634-7",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "28/04/1988",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_017_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.65,
+      "detalhes": [
+        {
+          "esperado": "Larissa Gomes",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "335.693.929-70",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "10.527.145-0",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "16/12/1994",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_018_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 2,
+      "latencia_s": 0.67,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "17.731.806/3254-50",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_019_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 1,
+      "recall": 0.25,
+      "n_detectados": 1,
+      "latencia_s": 0.59,
+      "detalhes": [
+        {
+          "esperado": "Juliana Lima",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "547.813.767-70",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "46.267.925-6",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "24/07/1974",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    }
+  ]
+}

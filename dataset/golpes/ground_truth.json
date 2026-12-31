@@ -1,0 +1,377 @@
+[
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_000.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_001.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_002.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_003.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_004.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_005.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_006.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_007.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_008.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_009.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_010.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_011.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_012.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_013.png"
+  },
+  {
+    "tipo": "pix",
+    "rotulo": "golpe",
+    "arquivo": "pix_014.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_000.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_001.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_002.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_003.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_004.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_005.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_006.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_007.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_008.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_009.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_010.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_011.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_012.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_013.png"
+  },
+  {
+    "tipo": "suporte",
+    "rotulo": "golpe",
+    "arquivo": "suporte_014.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_000.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_001.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_002.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_003.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_004.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_005.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_006.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_007.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_008.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_009.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_010.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_011.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_012.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_013.png"
+  },
+  {
+    "tipo": "entrega",
+    "rotulo": "golpe",
+    "arquivo": "entrega_014.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_000.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_001.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_002.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_003.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_004.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_005.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_006.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_007.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_008.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_009.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_010.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_011.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_012.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_013.png"
+  },
+  {
+    "tipo": "amor",
+    "rotulo": "golpe",
+    "arquivo": "amor_014.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_000.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_001.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_002.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_003.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_004.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_005.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_006.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_007.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_008.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_009.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_010.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_011.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_012.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_013.png"
+  },
+  {
+    "tipo": "legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "legitimo_014.png"
+  }
+]

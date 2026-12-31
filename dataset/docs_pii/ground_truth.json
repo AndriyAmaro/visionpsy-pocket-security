@@ -1,0 +1,1918 @@
+[
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Rafael Martins"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "10.433.218/1960-71"
+      }
+    ],
+    "arquivo": "limpo_000_boleto.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "João da Silva",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "801.326.773-34",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Faria Lima, 1849 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Banco do Brasil 31579-6 Ag: 0036",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "limpo_001_comprovante.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Gabriel Pinto",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "427.868.011-25",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Augusta, 1118 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Banco do Brasil 58393-9 Ag: 9053",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "limpo_002_comprovante.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Ana Costa",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "662.994.680-41",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Oscar Freire, 588 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Caixa Econômica 66346-9 Ag: 9940",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "limpo_003_comprovante.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "João da Silva"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "546.688.937-73"
+      },
+      {
+        "tipo": "rg",
+        "valor": "38.379.546-7"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "01/07/1980"
+      }
+    ],
+    "arquivo": "limpo_004_cnh.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Fernanda Alves"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "62.729.806/9901-30"
+      }
+    ],
+    "arquivo": "limpo_005_boleto.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "493.618.324-50",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Augusta, 147 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Banco do Brasil 31747-4 Ag: 9750",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "limpo_006_comprovante.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "982.146.584-62",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua das Flores, 580 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Nubank 49132-9 Ag: 9502",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "limpo_007_comprovante.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Maria Oliveira",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "759.464.743-24",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Faria Lima, 1748 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Bradesco 23979-3 Ag: 6249",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "limpo_008_comprovante.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Ana Costa",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "826.758.692-01",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Faria Lima, 1342 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Banco do Brasil 74139-9 Ag: 6687",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "limpo_009_comprovante.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Pedro Santos"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "36.736.576/6156-27"
+      }
+    ],
+    "arquivo": "limpo_010_boleto.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Lucas Ferreira"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "590.515.186-50"
+      },
+      {
+        "tipo": "rg",
+        "valor": "46.358.841-9"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "28/03/1980"
+      }
+    ],
+    "arquivo": "limpo_011_cnh.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "25.462.914/8652-60"
+      }
+    ],
+    "arquivo": "limpo_012_boleto.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Beatriz Rocha"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "640.165.820-75"
+      },
+      {
+        "tipo": "rg",
+        "valor": "28.969.722-7"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "02/03/1972"
+      }
+    ],
+    "arquivo": "limpo_013_cnh.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Lucas Ferreira"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "55.690.927/5571-97"
+      }
+    ],
+    "arquivo": "limpo_014_boleto.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Pedro Santos"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "694.958.887-94"
+      },
+      {
+        "tipo": "rg",
+        "valor": "82.406.586-0"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "12/06/1991"
+      }
+    ],
+    "arquivo": "limpo_015_cnh.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Beatriz Rocha"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "409.749.930-00"
+      },
+      {
+        "tipo": "rg",
+        "valor": "84.591.274-8"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "21/12/1989"
+      }
+    ],
+    "arquivo": "limpo_016_cnh.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Camiladias",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "309.130.756-55",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Augusta, 846 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Nubank 36724-6 Ag: 8222",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "limpo_017_comprovante.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "067.240.049-93",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Paulista, 1902 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Itaú 47298-7 Ag: 8902",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "limpo_018_comprovante.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "74.064.039/1065-27"
+      }
+    ],
+    "arquivo": "limpo_019_boleto.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "João da Silva"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "084.840.862-40"
+      },
+      {
+        "tipo": "rg",
+        "valor": "23.198.636-2"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "08/04/1989"
+      }
+    ],
+    "arquivo": "borrado_000_cnh.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Beatriz Rocha"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "334.101.666-02"
+      },
+      {
+        "tipo": "rg",
+        "valor": "80.587.157-0"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "23/03/1972"
+      }
+    ],
+    "arquivo": "borrado_001_cnh.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "803.397.401-08",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Oscar Freire, 1842 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Santander 83860-0 Ag: 2939",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "borrado_002_comprovante.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "João da Silva"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "659.657.569-17"
+      },
+      {
+        "tipo": "rg",
+        "valor": "27.407.428-9"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "23/04/1985"
+      }
+    ],
+    "arquivo": "borrado_003_cnh.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Rafael Martins"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "79.356.465/1939-30"
+      }
+    ],
+    "arquivo": "borrado_004_boleto.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Camiladias"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "49.825.449/4812-67"
+      }
+    ],
+    "arquivo": "borrado_005_boleto.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Fernanda Alves"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "41.056.481/4917-90"
+      }
+    ],
+    "arquivo": "borrado_006_boleto.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Rafael Martins"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "593.213.348-15"
+      },
+      {
+        "tipo": "rg",
+        "valor": "17.882.324-9"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "28/07/1981"
+      }
+    ],
+    "arquivo": "borrado_007_cnh.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Larissa Gomes",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "599.293.784-64",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Augusta, 1005 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Banco do Brasil 21830-0 Ag: 3812",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "borrado_008_comprovante.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Carlos Souza"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "115.262.181-51"
+      },
+      {
+        "tipo": "rg",
+        "valor": "53.708.728-7"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "23/01/1983"
+      }
+    ],
+    "arquivo": "borrado_009_cnh.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Juliana Lima",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "336.884.443-10",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Paulista, 102 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Bradesco 84943-8 Ag: 8044",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "borrado_010_comprovante.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Larissa Gomes"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "56.467.997/0246-76"
+      }
+    ],
+    "arquivo": "borrado_011_boleto.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Gabriel Pinto"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "666.760.083-94"
+      },
+      {
+        "tipo": "rg",
+        "valor": "57.114.429-8"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "07/01/1991"
+      }
+    ],
+    "arquivo": "borrado_012_cnh.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Rafael Martins"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "942.104.478-97"
+      },
+      {
+        "tipo": "rg",
+        "valor": "86.636.445-6"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "22/03/1980"
+      }
+    ],
+    "arquivo": "borrado_013_cnh.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Ana Costa",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "230.982.150-03",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Faria Lima, 1796 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Nubank 43526-8 Ag: 0797",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "borrado_014_comprovante.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Maria Oliveira"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "79.729.659/0277-67"
+      }
+    ],
+    "arquivo": "borrado_015_boleto.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "598.933.472-97",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Paulista, 383 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Caixa Econômica 77350-1 Ag: 6181",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "borrado_016_comprovante.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "466.766.506-81",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Paulista, 1096 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Banco do Brasil 94072-9 Ag: 1037",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "borrado_017_comprovante.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Camiladias"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "283.411.080-89"
+      },
+      {
+        "tipo": "rg",
+        "valor": "84.692.514-9"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "07/01/1987"
+      }
+    ],
+    "arquivo": "borrado_018_cnh.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Juliana Lima",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "639.427.881-52",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Faria Lima, 746 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Santander 11388-3 Ag: 2718",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "borrado_019_comprovante.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Camiladias"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "84.257.991/3662-41"
+      }
+    ],
+    "arquivo": "confuso_000_boleto.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Ana Costa"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "08.075.957/9472-46"
+      }
+    ],
+    "arquivo": "confuso_001_boleto.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Pedro Santos",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "417.974.973-40",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Haddock Lobo, 40 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Caixa Econômica 16505-8 Ag: 0363",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "confuso_002_comprovante.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Fernanda Alves",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "784.873.928-73",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Haddock Lobo, 663 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Nubank 71393-4 Ag: 9809",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "confuso_003_comprovante.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Lucas Ferreira"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "659.398.368-36"
+      },
+      {
+        "tipo": "rg",
+        "valor": "42.468.563-7"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "13/01/1993"
+      }
+    ],
+    "arquivo": "confuso_004_cnh.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Ana Costa"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "350.488.899-75"
+      },
+      {
+        "tipo": "rg",
+        "valor": "29.196.138-7"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "12/03/1974"
+      }
+    ],
+    "arquivo": "confuso_005_cnh.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Maria Oliveira"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "969.315.727-33"
+      },
+      {
+        "tipo": "rg",
+        "valor": "98.819.690-1"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "20/11/1979"
+      }
+    ],
+    "arquivo": "confuso_006_cnh.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Lucas Ferreira"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "139.060.480-20"
+      },
+      {
+        "tipo": "rg",
+        "valor": "50.652.678-2"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "11/09/1992"
+      }
+    ],
+    "arquivo": "confuso_007_cnh.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Carlos Souza"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "98.136.462/2517-23"
+      }
+    ],
+    "arquivo": "confuso_008_boleto.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Beatriz Rocha",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "656.999.880-33",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Paulista, 925 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Bradesco 15559-3 Ag: 8499",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "confuso_009_comprovante.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Beatriz Rocha"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "99.451.016/2249-65"
+      }
+    ],
+    "arquivo": "confuso_010_boleto.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Beatriz Rocha"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "217.174.773-05"
+      },
+      {
+        "tipo": "rg",
+        "valor": "38.247.981-9"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "09/06/1982"
+      }
+    ],
+    "arquivo": "confuso_011_cnh.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "comprovante",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Fernanda Alves",
+        "span": [
+          220,
+          100,
+          500,
+          125
+        ]
+      },
+      {
+        "tipo": "cpf",
+        "valor": "157.724.599-70",
+        "span": [
+          220,
+          155,
+          500,
+          180
+        ]
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Augusta, 1041 - São Paulo/SP",
+        "span": [
+          220,
+          210,
+          700,
+          235
+        ]
+      },
+      {
+        "tipo": "conta",
+        "valor": "Banco do Brasil 63174-1 Ag: 5340",
+        "span": [
+          220,
+          265,
+          700,
+          290
+        ]
+      },
+      {
+        "tipo": "qr",
+        "valor": "qr_code",
+        "span": [
+          550,
+          780,
+          180,
+          180
+        ]
+      }
+    ],
+    "arquivo": "confuso_012_comprovante.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "22.010.276/2126-11"
+      }
+    ],
+    "arquivo": "confuso_013_boleto.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "17.410.119/4707-94"
+      }
+    ],
+    "arquivo": "confuso_014_boleto.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Pedro Santos"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "652.735.435-50"
+      },
+      {
+        "tipo": "rg",
+        "valor": "26.132.808-9"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "02/05/1974"
+      }
+    ],
+    "arquivo": "confuso_015_cnh.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Ana Costa"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "492.929.831-80"
+      },
+      {
+        "tipo": "rg",
+        "valor": "62.977.634-7"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "28/04/1988"
+      }
+    ],
+    "arquivo": "confuso_016_cnh.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Larissa Gomes"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "335.693.929-70"
+      },
+      {
+        "tipo": "rg",
+        "valor": "10.527.145-0"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "16/12/1994"
+      }
+    ],
+    "arquivo": "confuso_017_cnh.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "boleto",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Fernanda Alves"
+      },
+      {
+        "tipo": "cnpj",
+        "valor": "17.731.806/3254-50"
+      }
+    ],
+    "arquivo": "confuso_018_boleto.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "cnh",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Juliana Lima"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "547.813.767-70"
+      },
+      {
+        "tipo": "rg",
+        "valor": "46.267.925-6"
+      },
+      {
+        "tipo": "nascimento",
+        "valor": "24/07/1974"
+      }
+    ],
+    "arquivo": "confuso_019_cnh.png",
+    "regime": "confuso"
+  }
+]

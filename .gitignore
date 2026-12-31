@@ -1,0 +1,7 @@
+models/
+*.mp4
+video_slides/
+outputs/
+__pycache__/
+*.pyc
+logs/

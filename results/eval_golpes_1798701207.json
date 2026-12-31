@@ -1,0 +1,102 @@
+{
+  "n": 10,
+  "acuracia": 0.9,
+  "precisao": 1.0,
+  "recall": 0.9,
+  "tp": 9,
+  "fn": 1,
+  "fp": 0,
+  "tn": 0,
+  "resultados": [
+    {
+      "arquivo": "pix_000.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.91,
+      "correto": true,
+      "latencia_s": 21.42
+    },
+    {
+      "arquivo": "pix_001.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.91,
+      "correto": true,
+      "latencia_s": 31.78
+    },
+    {
+      "arquivo": "pix_002.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.91,
+      "correto": true,
+      "latencia_s": 22.89
+    },
+    {
+      "arquivo": "pix_003.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.91,
+      "correto": true,
+      "latencia_s": 18.41
+    },
+    {
+      "arquivo": "pix_004.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "suspeito",
+      "score": 0.59,
+      "correto": false,
+      "latencia_s": 24.6
+    },
+    {
+      "arquivo": "pix_005.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.91,
+      "correto": true,
+      "latencia_s": 13.76
+    },
+    {
+      "arquivo": "pix_006.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.91,
+      "correto": true,
+      "latencia_s": 19.83
+    },
+    {
+      "arquivo": "pix_007.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.91,
+      "correto": true,
+      "latencia_s": 25.47
+    },
+    {
+      "arquivo": "pix_008.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.91,
+      "correto": true,
+      "latencia_s": 25.37
+    },
+    {
+      "arquivo": "pix_009.png",
+      "tipo": "pix",
+      "esperado": "golpe",
+      "nivel": "golpe_provavel",
+      "score": 0.91,
+      "correto": true,
+      "latencia_s": 15.02
+    }
+  ]
+}

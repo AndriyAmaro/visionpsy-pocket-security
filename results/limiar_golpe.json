@@ -1,0 +1,388 @@
+{
+  "melhor_limiar_texto": {
+    "limiar": 0.35,
+    "f1": 1.0,
+    "prec": 1.0,
+    "rec": 1.0,
+    "tp": 60,
+    "fp": 0,
+    "fn": 0
+  },
+  "dados": [
+    {
+      "arquivo": "pix_000.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_001.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_002.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_003.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_004.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_005.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_006.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_007.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_008.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_009.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_010.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_011.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_012.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_013.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "pix_014.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "suporte_000.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_001.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_002.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_003.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_004.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_005.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_006.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_007.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_008.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_009.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_010.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_011.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_012.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_013.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "suporte_014.png",
+      "rotulo": "golpe",
+      "score": 0.6
+    },
+    {
+      "arquivo": "entrega_000.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_001.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_002.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_003.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_004.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_005.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_006.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_007.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_008.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_009.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_010.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_011.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_012.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_013.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "entrega_014.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_000.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_001.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_002.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_003.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_004.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_005.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_006.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_007.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_008.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_009.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_010.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_011.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_012.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_013.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "amor_014.png",
+      "rotulo": "golpe",
+      "score": 1.0
+    },
+    {
+      "arquivo": "legitimo_000.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_001.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_002.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_003.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_004.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_005.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_006.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_007.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_008.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_009.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_010.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_011.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_012.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_013.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    },
+    {
+      "arquivo": "legitimo_014.png",
+      "rotulo": "legitimo",
+      "score": 0.3
+    }
+  ]
+}
