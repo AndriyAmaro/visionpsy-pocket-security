@@ -47,6 +47,7 @@ Critério pré-registrado (docs/TREINO_VAST.md): borrado sobe ✓, limpo/confuso
 - Latência média: 5.7s/print (RTX 4050 6GB compartilhada)
 - **Honesto:** 1 legítimo (legitimo_banco_013.png) abstido como `não_sei` em vez de `ok` — abstenção calibrada, **não bloqueia** (FP de bloqueio = 0). Lista de erros declarada, não escondida.
 - Eval anterior (n=75, subset): acurácia 1.000, FP=0 — consistente.
+- **Re-eval após correção dos limiares** (golpe≥0.55, suspeito 0.40–0.55 — antes o ramo "suspeito" estava morto porque 0.5 pegava antes): n=195 idêntico → acurácia 1.000, TP=150 FN=0 FP=0 TN=45. A correção não regrediu nada (margem de 0.18 entre classes comporta os limiares novos).
 
 
 ## 3-ablacao — contribuição do VisionPsy2 (25 pts)
