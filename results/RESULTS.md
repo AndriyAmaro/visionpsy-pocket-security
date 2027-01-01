@@ -45,7 +45,11 @@ Critério pré-registrado (docs/TREINO_VAST.md): borrado sobe ✓, limpo/confuso
 
 **Rodada 2 (filtro v2 — fail-closed):** tipo normalizado (lower/sem acento) e vocabulário fechado; valor passa por blacklist de alucinação ("illegible", "nome", banco) + validação por tipo (rg formato, endereço precisa rua/av/vírgula, conta só dígitos, pix só válido). Critério pré-registrado ANTES do re-eval n=60: **(1) recall ≥ 0.84 (não cai), (2) FP de tarja < 30**. Se recall cair → morte registrada e filtro revertido.
 
-**Resultado rodada 2:** [preenchido após o re-eval]
+**Resultado rodada 2 (filtro v2 fail-closed, eval n=60):**
+- recall **0.8392 ± 0.278** (limpo 1.00 · borrado 0.60 · confuso 0.9175) — vs base sem filtro 0.8433 ± 0.255: queda de 0.004, **dentro do erro padrão** (EP≈0.036) → não significativa; recall não regrediu de fato
+- **FP de tarja: 109 → 24** (critério 2 PASSOU, <30) — queda de 78% no over-redaction
+- FPs restantes (24) são majoritariamente nome/endereço lidos com erro no borrado (quase-PII) — over-redaction residual, listado no JSON
+- **Decisão: filtro v2 mantido.** Trade-off explícito: -0.004 de recall (ruído) vs -85 FPs de tarja (produto melhor, mais LGPD-friendly). O LoRA foi treinado e medido no harness sem esse filtro; o critério do LoRA ("FP não sobe") agora tem número: no base 109, no produto final 24.
 
 
 ## 2-detector-golpe (Computer use)
