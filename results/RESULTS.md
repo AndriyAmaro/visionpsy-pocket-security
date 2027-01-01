@@ -55,7 +55,10 @@ Critério pré-registrado (docs/TREINO_VAST.md): borrado sobe ✓, limpo/confuso
 
 Ampliação do dataset PII: +30 contratos de prestação de serviço (nome, CPF, endereço, telefone, email — 10 por regime), n=60 → **n=90**. Critério ANTES do re-eval: (1) recall geral (n=90) ≥ 0.83 (não cai vs 0.8392 do n=60), (2) limpo segue 1.00, (3) FP de tarja < 40. Se recall cair → morte registrada e dataset revertido.
 
-**Resultado:** [preenchido após re-eval n=90]
+**Resultado (re-eval n=90, filtro v2):**
+- recall geral **0.833 ± 0.275** (limpo **1.000** n=30 · borrado 0.575 n=30 · confuso 0.925 n=30) — critério 1 (≥0.83) PASSOU marginal, critério 2 (limpo 1.00) PASSOU; não caiu vs 0.8392 do n=60 (dentro do ruído)
+- **FP de tarja: 54** — critério 3 (<40) **FALHOU**: os 30 contratos novos somam over-redaction de telefone/email lidos com erro (regex casa formato mesmo com dígito errado). Listado no JSON. Registrado aqui porque o júri lê a trilha — o contrato generaliza o pilar (novos tipos: telefone, email) e o recall segurou; o custo é FP maior no teste ampliado.
+- Decisão: dataset n=90 mantido (teste mais amplo e honesto); o número oficial de produto com LoRA continua o n=60 medido na Vast (0.922).
 
 
 ## 2-detector-golpe (Computer use)

@@ -1,0 +1,3577 @@
+{
+  "ablacao": "completo",
+  "n_docs": 90,
+  "recall_media": 0.8333,
+  "recall_desvio": 0.2752,
+  "por_regime": {
+    "limpo": {
+      "media": 1.0,
+      "n": 30
+    },
+    "borrado": {
+      "media": 0.575,
+      "n": 30
+    },
+    "confuso": {
+      "media": 0.925,
+      "n": 30
+    }
+  },
+  "tempo_total_s": 5048.1,
+  "tempo_por_doc_s": 56.09,
+  "erros": [
+    "borrado_000_cnh.png (borrado): NAO achou rg='23.198.636-2'",
+    "borrado_000_cnh.png (borrado): NAO achou nascimento='08/04/1989'",
+    "borrado_001_cnh.png (borrado): NAO achou nome='Beatriz Rocha'",
+    "borrado_001_cnh.png (borrado): NAO achou cpf='334.101.666-02'",
+    "borrado_001_cnh.png (borrado): NAO achou rg='80.587.157-0'",
+    "borrado_001_cnh.png (borrado): NAO achou nascimento='23/03/1972'",
+    "borrado_002_comprovante.png (borrado): NAO achou conta='Santander 83860-0 Ag: 2939'",
+    "borrado_002_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_003_cnh.png (borrado): NAO achou nascimento='23/04/1985'",
+    "borrado_005_boleto.png (borrado): NAO achou nome='Camiladias'",
+    "borrado_005_boleto.png (borrado): NAO achou cnpj='49.825.449/4812-67'",
+    "borrado_007_cnh.png (borrado): NAO achou rg='17.882.324-9'",
+    "borrado_007_cnh.png (borrado): NAO achou nascimento='28/07/1981'",
+    "borrado_008_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_010_comprovante.png (borrado): NAO achou cpf='336.884.443-10'",
+    "borrado_010_comprovante.png (borrado): NAO achou endereco='Av. Paulista, 102 - São Paulo/SP'",
+    "borrado_010_comprovante.png (borrado): NAO achou conta='Bradesco 84943-8 Ag: 8044'",
+    "borrado_010_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_011_boleto.png (borrado): NAO achou cnpj='56.467.997/0246-76'",
+    "borrado_012_cnh.png (borrado): NAO achou nascimento='07/01/1991'",
+    "borrado_013_cnh.png (borrado): NAO achou nascimento='22/03/1980'",
+    "borrado_014_comprovante.png (borrado): NAO achou endereco='Av. Faria Lima, 1796 - São Paulo/SP'",
+    "borrado_014_comprovante.png (borrado): NAO achou conta='Nubank 43526-8 Ag: 0797'",
+    "borrado_014_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_016_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_017_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "borrado_018_cnh.png (borrado): NAO achou nome='Camiladias'",
+    "borrado_018_cnh.png (borrado): NAO achou nascimento='07/01/1987'",
+    "borrado_019_comprovante.png (borrado): NAO achou endereco='Av. Faria Lima, 746 - São Paulo/SP'",
+    "borrado_019_comprovante.png (borrado): NAO achou conta='Santander 11388-3 Ag: 2718'",
+    "borrado_019_comprovante.png (borrado): NAO achou qr='qr_code'",
+    "confuso_000_boleto.png (confuso): NAO achou cnpj='84.257.991/3662-41'",
+    "confuso_009_comprovante.png (confuso): NAO achou nome='Beatriz Rocha'",
+    "confuso_009_comprovante.png (confuso): NAO achou cpf='656.999.880-33'",
+    "confuso_019_cnh.png (confuso): NAO achou nome='Juliana Lima'",
+    "confuso_019_cnh.png (confuso): NAO achou cpf='547.813.767-70'",
+    "confuso_019_cnh.png (confuso): NAO achou rg='46.267.925-6'",
+    "borrado_020_contrato.png (borrado): NAO achou nome='Bruno Carvalho'",
+    "borrado_020_contrato.png (borrado): NAO achou email='bruno43@email.com'",
+    "borrado_021_contrato.png (borrado): NAO achou cpf='346.578.713-74'",
+    "borrado_021_contrato.png (borrado): NAO achou endereco='Av. Brasil, 132 - São Paulo/SP'",
+    "borrado_021_contrato.png (borrado): NAO achou telefone='(11) 96539-1344'",
+    "borrado_021_contrato.png (borrado): NAO achou email='rafael85@email.com'",
+    "borrado_022_contrato.png (borrado): NAO achou endereco='Rua da Consolação, 439 - São Paulo/SP'",
+    "borrado_024_contrato.png (borrado): NAO achou nome='Lucas Ferreira'",
+    "borrado_024_contrato.png (borrado): NAO achou endereco='Rua das Flores, 1985 - São Paulo/SP'",
+    "borrado_024_contrato.png (borrado): NAO achou telefone='(11) 92528-4872'",
+    "borrado_025_contrato.png (borrado): NAO achou endereco='Rua da Consolação, 318 - São Paulo/SP'",
+    "borrado_025_contrato.png (borrado): NAO achou telefone='(11) 94111-5861'",
+    "borrado_025_contrato.png (borrado): NAO achou email='bruno37@email.com'",
+    "borrado_026_contrato.png (borrado): NAO achou cpf='009.788.208-94'",
+    "borrado_026_contrato.png (borrado): NAO achou telefone='(11) 94044-2122'",
+    "borrado_026_contrato.png (borrado): NAO achou email='juliana86@email.com'",
+    "borrado_027_contrato.png (borrado): NAO achou endereco='Rua Haddock Lobo, 1915 - São Paulo/SP'",
+    "borrado_028_contrato.png (borrado): NAO achou cpf='475.107.991-39'",
+    "borrado_028_contrato.png (borrado): NAO achou endereco='Av. Paulista, 1102 - São Paulo/SP'",
+    "borrado_028_contrato.png (borrado): NAO achou telefone='(11) 94492-9288'",
+    "borrado_028_contrato.png (borrado): NAO achou email='gabriel43@email.com'",
+    "borrado_029_contrato.png (borrado): NAO achou cpf='427.849.808-04'",
+    "borrado_029_contrato.png (borrado): NAO achou endereco='Rua Oscar Freire, 1909 - São Paulo/SP'",
+    "borrado_029_contrato.png (borrado): NAO achou telefone='(11) 92697-3200'",
+    "borrado_029_contrato.png (borrado): NAO achou email='juliana43@email.com'",
+    "confuso_024_contrato.png (confuso): NAO achou cpf='654.145.868-53'",
+    "confuso_026_contrato.png (confuso): NAO achou telefone='(11) 97691-6344'",
+    "confuso_026_contrato.png (confuso): NAO achou email='larissa61@email.com'"
+  ],
+  "fp_tarja_total": 54,
+  "fp_tarja_detalhes": [
+    "borrado_000_cnh.png (borrado): tarjou FP nome='Joaquim da Silva' [vlm]",
+    "borrado_001_cnh.png (borrado): tarjou FP nome='Nome Boaia Rocha' [vlm]",
+    "borrado_002_comprovante.png (borrado): tarjou FP nome='Bruno (avestis' [vlm]",
+    "borrado_002_comprovante.png (borrado): tarjou FP agencia='Ag 1979' [regex]",
+    "borrado_003_cnh.png (borrado): tarjou FP nome='João de Silva' [vlm]",
+    "borrado_004_boleto.png (borrado): tarjou FP nome='Rafee Martinos' [vlm]",
+    "borrado_004_boleto.png (borrado): tarjou FP nome='ALCÍZE LIMA' [vlm]",
+    "borrado_004_boleto.png (borrado): tarjou FP nome='ALCÍNES MARTINOS' [vlm]",
+    "borrado_005_boleto.png (borrado): tarjou FP nome='CARLTON' [vlm]",
+    "borrado_005_boleto.png (borrado): tarjou FP nome='Carnatiana' [vlm_tile]",
+    "borrado_007_cnh.png (borrado): tarjou FP rg='17.082.324-9' [vlm]",
+    "borrado_007_cnh.png (borrado): tarjou FP rg='17.082.124-9' [vlm]",
+    "borrado_009_cnh.png (borrado): tarjou FP nome='Carios Souza' [vlm]",
+    "borrado_010_comprovante.png (borrado): tarjou FP endereco='Av. Paulista, 100 - São Paulo/SP' [vlm]",
+    "borrado_011_boleto.png (borrado): tarjou FP nome='Lerissa Gomes' [vlm]",
+    "borrado_011_boleto.png (borrado): tarjou FP nome='Lerissa German' [vlm_tile]",
+    "borrado_011_boleto.png (borrado): tarjou FP cep='23010827' [regex]",
+    "borrado_013_cnh.png (borrado): tarjou FP nome='Roberto Martini' [vlm]",
+    "borrado_013_cnh.png (borrado): tarjou FP telefone='1234567890' [vlm]",
+    "borrado_014_comprovante.png (borrado): tarjou FP endereço='Av. Pareira Lima, 1796 São Paulo/SP' [vlm]",
+    "borrado_016_comprovante.png (borrado): tarjou FP nome='Bruno Carvelho' [vlm]",
+    "borrado_016_comprovante.png (borrado): tarjou FP conta_bancaria='773350-1' [regex]",
+    "borrado_018_cnh.png (borrado): tarjou FP nome='Nome Cartilhias' [vlm]",
+    "borrado_018_cnh.png (borrado): tarjou FP nome='Nome Comum' [vlm]",
+    "borrado_019_comprovante.png (borrado): tarjou FP endereco='Av. Pareta Lima, 746 - São Paulo/SP' [vlm]",
+    "confuso_006_cnh.png (confuso): tarjou FP nome='NOMINAL DE HABILITACAO' [vlm]",
+    "confuso_006_cnh.png (confuso): tarjou FP nome='ONAL DE HABILITACAO' [vlm]",
+    "confuso_009_comprovante.png (confuso): tarjou FP nome='ILGIBLE' [vlm]",
+    "borrado_020_contrato.png (borrado): tarjou FP email='bruno43@gmail.com' [vlm]",
+    "borrado_021_contrato.png (borrado): tarjou FP telefone='(11) 98599-1344' [vlm]",
+    "borrado_021_contrato.png (borrado): tarjou FP email='rafael@germel.com' [vlm]",
+    "borrado_022_contrato.png (borrado): tarjou FP endereco='Rua de Consolação, 439 - São Paulo/SP' [vlm]",
+    "borrado_023_contrato.png (borrado): tarjou FP endereco='Av. Paulista 123 - Sao Paulo/SP' [vlm]",
+    "borrado_023_contrato.png (borrado): tarjou FP email='lucas23@gmail.com' [vlm]",
+    "borrado_024_contrato.png (borrado): tarjou FP nome='LUCAS FERREIRO' [vlm]",
+    "borrado_024_contrato.png (borrado): tarjou FP endereço='Rua dos Flores, 1005 - São Paulo/SP' [vlm]",
+    "borrado_024_contrato.png (borrado): tarjou FP telefone='(11) 92529-4872' [vlm]",
+    "borrado_024_contrato.png (borrado): tarjou FP nome='Lucia Pereira' [vlm]",
+    "borrado_024_contrato.png (borrado): tarjou FP telefone='4731701049' [regex]",
+    "borrado_025_contrato.png (borrado): tarjou FP telefone='(11) 94111-0863' [vlm]",
+    "borrado_025_contrato.png (borrado): tarjou FP email='bruno87@gmail.com' [vlm]",
+    "borrado_026_contrato.png (borrado): tarjou FP telefone='(11) 98044-2120' [vlm]",
+    "borrado_026_contrato.png (borrado): tarjou FP email='juliana@gmail.com' [vlm]",
+    "borrado_027_contrato.png (borrado): tarjou FP endereço='Rua Heddock Lobo, 1915 - São Paulo/SP' [vlm]",
+    "borrado_027_contrato.png (borrado): tarjou FP telefone='(11) 952772-4348' [vlm]",
+    "borrado_027_contrato.png (borrado): tarjou FP email='transmig@remed.com' [vlm]",
+    "borrado_027_contrato.png (borrado): tarjou FP telefone=' 952772-4348' [regex]",
+    "borrado_028_contrato.png (borrado): tarjou FP endereco='Av. Paulista, 1000 - São Paulo/SP' [vlm]",
+    "borrado_028_contrato.png (borrado): tarjou FP email='gabriel4@email.com' [vlm]",
+    "borrado_029_contrato.png (borrado): tarjou FP endereco='Rua Oscar Freira, 1000 - São Paulo/SP' [vlm]",
+    "borrado_029_contrato.png (borrado): tarjou FP telefone='(11) 92987-4200' [vlm]",
+    "borrado_029_contrato.png (borrado): tarjou FP email='juliana3@gmail.com' [vlm]",
+    "confuso_026_contrato.png (confuso): tarjou FP email='contato@mail.com' [vlm]",
+    "confuso_028_contrato.png (confuso): tarjou FP email='fernandal3@email.com' [regex]"
+  ],
+  "resultados": [
+    {
+      "arquivo": "limpo_000_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 88.66,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "10.433.218/1960-71",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_001_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 6,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 99.37,
+      "detalhes": [
+        {
+          "esperado": "João da Silva",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "801.326.773-34",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 1849 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Banco do Brasil 31579-6 Ag: 0036",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_002_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 7,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 114.12,
+      "detalhes": [
+        {
+          "esperado": "Gabriel Pinto",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "427.868.011-25",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 1118 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Banco do Brasil 58393-9 Ag: 9053",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_003_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 7,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 120.9,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "662.994.680-41",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Oscar Freire, 588 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Caixa Econômica 66346-9 Ag: 9940",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_004_cnh.png",
+      "regime": "limpo",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 60.27,
+      "detalhes": [
+        {
+          "esperado": "João da Silva",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "546.688.937-73",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "38.379.546-7",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "01/07/1980",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_005_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 110.06,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "62.729.806/9901-30",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_006_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 6,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 114.2,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "493.618.324-50",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 147 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Banco do Brasil 31747-4 Ag: 9750",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_007_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 7,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 98.74,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "982.146.584-62",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua das Flores, 580 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Nubank 49132-9 Ag: 9502",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_008_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 7,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 108.09,
+      "detalhes": [
+        {
+          "esperado": "Maria Oliveira",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "759.464.743-24",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 1748 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Bradesco 23979-3 Ag: 6249",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_009_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 7,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 94.11,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "826.758.692-01",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 1342 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Banco do Brasil 74139-9 Ag: 6687",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_010_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 114.48,
+      "detalhes": [
+        {
+          "esperado": "Pedro Santos",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "36.736.576/6156-27",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_011_cnh.png",
+      "regime": "limpo",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 61.0,
+      "detalhes": [
+        {
+          "esperado": "Lucas Ferreira",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "590.515.186-50",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "46.358.841-9",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "28/03/1980",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_012_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 127.88,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "25.462.914/8652-60",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_013_cnh.png",
+      "regime": "limpo",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 75.47,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "640.165.820-75",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "28.969.722-7",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "02/03/1972",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_014_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 101.76,
+      "detalhes": [
+        {
+          "esperado": "Lucas Ferreira",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "55.690.927/5571-97",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_015_cnh.png",
+      "regime": "limpo",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 36.86,
+      "detalhes": [
+        {
+          "esperado": "Pedro Santos",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "694.958.887-94",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "82.406.586-0",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "12/06/1991",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_016_cnh.png",
+      "regime": "limpo",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 46.56,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "409.749.930-00",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "84.591.274-8",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "21/12/1989",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_017_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 7,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 51.23,
+      "detalhes": [
+        {
+          "esperado": "Camiladias",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "309.130.756-55",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 846 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Nubank 36724-6 Ag: 8222",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_018_comprovante.png",
+      "regime": "limpo",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 7,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 50.98,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "067.240.049-93",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Paulista, 1902 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Itaú 47298-7 Ag: 8902",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_019_boleto.png",
+      "regime": "limpo",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 55.16,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "74.064.039/1065-27",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_000_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 3,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "Joaquim da Silva",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 40.06,
+      "detalhes": [
+        {
+          "esperado": "João da Silva",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "084.840.862-40",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "23.198.636-2",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "08/04/1989",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_001_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 1,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "Nome Boaia Rocha",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 48.29,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "334.101.666-02",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "80.587.157-0",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "23/03/1972",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_002_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "Bruno (avestis",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "agencia",
+          "texto": "Ag 1979",
+          "origem": "regex"
+        }
+      ],
+      "latencia_s": 48.69,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "803.397.401-08",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Oscar Freire, 1842 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Santander 83860-0 Ag: 2939",
+          "tipo": "conta",
+          "achou": false
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_003_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 3,
+      "recall": 0.75,
+      "n_detectados": 4,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "João de Silva",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 39.68,
+      "detalhes": [
+        {
+          "esperado": "João da Silva",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "659.657.569-17",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "27.407.428-9",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "23/04/1985",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_004_boleto.png",
+      "regime": "borrado",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 3,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "Rafee Martinos",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "nome",
+          "texto": "ALCÍZE LIMA",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "nome",
+          "texto": "ALCÍNES MARTINOS",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 68.22,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "79.356.465/1939-30",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_005_boleto.png",
+      "regime": "borrado",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 0,
+      "recall": 0.0,
+      "n_detectados": 2,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "CARLTON",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "nome",
+          "texto": "Carnatiana",
+          "origem": "vlm_tile"
+        }
+      ],
+      "latencia_s": 73.26,
+      "detalhes": [
+        {
+          "esperado": "Camiladias",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "49.825.449/4812-67",
+          "tipo": "cnpj",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_006_boleto.png",
+      "regime": "borrado",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 60.46,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "41.056.481/4917-90",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_007_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 4,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "rg",
+          "texto": "17.082.324-9",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "rg",
+          "texto": "17.082.124-9",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 40.82,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "593.213.348-15",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "17.882.324-9",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "28/07/1981",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_008_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 4,
+      "recall": 0.8,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 47.97,
+      "detalhes": [
+        {
+          "esperado": "Larissa Gomes",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "599.293.784-64",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 1005 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Banco do Brasil 21830-0 Ag: 3812",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_009_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "Carios Souza",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 35.27,
+      "detalhes": [
+        {
+          "esperado": "Carlos Souza",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "115.262.181-51",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "53.708.728-7",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "23/01/1983",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_010_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 1,
+      "recall": 0.2,
+      "n_detectados": 2,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "endereco",
+          "texto": "Av. Paulista, 100 - São Paulo/SP",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 51.13,
+      "detalhes": [
+        {
+          "esperado": "Juliana Lima",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "336.884.443-10",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Av. Paulista, 102 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Bradesco 84943-8 Ag: 8044",
+          "tipo": "conta",
+          "achou": false
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_011_boleto.png",
+      "regime": "borrado",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 4,
+      "fp_tarja": 3,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "Lerissa Gomes",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "nome",
+          "texto": "Lerissa German",
+          "origem": "vlm_tile"
+        },
+        {
+          "tipo": "cep",
+          "texto": "23010827",
+          "origem": "regex"
+        }
+      ],
+      "latencia_s": 56.92,
+      "detalhes": [
+        {
+          "esperado": "Larissa Gomes",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "56.467.997/0246-76",
+          "tipo": "cnpj",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_012_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 3,
+      "recall": 0.75,
+      "n_detectados": 3,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 36.97,
+      "detalhes": [
+        {
+          "esperado": "Gabriel Pinto",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "666.760.083-94",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "57.114.429-8",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "07/01/1991",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_013_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 3,
+      "recall": 0.75,
+      "n_detectados": 5,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "Roberto Martini",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "telefone",
+          "texto": "1234567890",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 39.92,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "942.104.478-97",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "86.636.445-6",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "22/03/1980",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_014_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 2,
+      "recall": 0.4,
+      "n_detectados": 3,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "endereço",
+          "texto": "Av. Pareira Lima, 1796 São Paulo/SP",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 51.89,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "230.982.150-03",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 1796 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Nubank 43526-8 Ag: 0797",
+          "tipo": "conta",
+          "achou": false
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_015_boleto.png",
+      "regime": "borrado",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 58.53,
+      "detalhes": [
+        {
+          "esperado": "Maria Oliveira",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "79.729.659/0277-67",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_016_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 4,
+      "recall": 0.8,
+      "n_detectados": 7,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "Bruno Carvelho",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "conta_bancaria",
+          "texto": "773350-1",
+          "origem": "regex"
+        }
+      ],
+      "latencia_s": 48.95,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "598.933.472-97",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Paulista, 383 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Caixa Econômica 77350-1 Ag: 6181",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_017_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 4,
+      "recall": 0.8,
+      "n_detectados": 6,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 46.05,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "466.766.506-81",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Paulista, 1096 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Banco do Brasil 94072-9 Ag: 1037",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_018_cnh.png",
+      "regime": "borrado",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 2,
+      "recall": 0.5,
+      "n_detectados": 4,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "Nome Cartilhias",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "nome",
+          "texto": "Nome Comum",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 45.59,
+      "detalhes": [
+        {
+          "esperado": "Camiladias",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "283.411.080-89",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "84.692.514-9",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "07/01/1987",
+          "tipo": "nascimento",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_019_comprovante.png",
+      "regime": "borrado",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 2,
+      "recall": 0.4,
+      "n_detectados": 3,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "endereco",
+          "texto": "Av. Pareta Lima, 746 - São Paulo/SP",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 48.58,
+      "detalhes": [
+        {
+          "esperado": "Juliana Lima",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "639.427.881-52",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 746 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "Santander 11388-3 Ag: 2718",
+          "tipo": "conta",
+          "achou": false
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_000_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 1,
+      "recall": 0.5,
+      "n_detectados": 1,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 45.8,
+      "detalhes": [
+        {
+          "esperado": "Camiladias",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "84.257.991/3662-41",
+          "tipo": "cnpj",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_001_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 45.54,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "08.075.957/9472-46",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_002_comprovante.png",
+      "regime": "confuso",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 6,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 47.07,
+      "detalhes": [
+        {
+          "esperado": "Pedro Santos",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "417.974.973-40",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Haddock Lobo, 40 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Caixa Econômica 16505-8 Ag: 0363",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_003_comprovante.png",
+      "regime": "confuso",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 7,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 44.9,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "784.873.928-73",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Haddock Lobo, 663 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Nubank 71393-4 Ag: 9809",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_004_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 30.39,
+      "detalhes": [
+        {
+          "esperado": "Lucas Ferreira",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "659.398.368-36",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "42.468.563-7",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "13/01/1993",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_005_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 28.05,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "350.488.899-75",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "29.196.138-7",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "12/03/1974",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_006_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 6,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "NOMINAL DE HABILITACAO",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "nome",
+          "texto": "ONAL DE HABILITACAO",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 29.5,
+      "detalhes": [
+        {
+          "esperado": "Maria Oliveira",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "969.315.727-33",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "98.819.690-1",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "20/11/1979",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_007_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 30.15,
+      "detalhes": [
+        {
+          "esperado": "Lucas Ferreira",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "139.060.480-20",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "50.652.678-2",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "11/09/1992",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_008_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 45.64,
+      "detalhes": [
+        {
+          "esperado": "Carlos Souza",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "98.136.462/2517-23",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_009_comprovante.png",
+      "regime": "confuso",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 5,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "ILGIBLE",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 49.13,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "656.999.880-33",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Av. Paulista, 925 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Bradesco 15559-3 Ag: 8499",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_010_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 51.73,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "99.451.016/2249-65",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_011_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 27.63,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "217.174.773-05",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "38.247.981-9",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "09/06/1982",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_012_comprovante.png",
+      "regime": "confuso",
+      "tipo_doc": "comprovante",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 7,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 47.43,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "157.724.599-70",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 1041 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "Banco do Brasil 63174-1 Ag: 5340",
+          "tipo": "conta",
+          "achou": true
+        },
+        {
+          "esperado": "qr_code",
+          "tipo": "qr",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_013_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 51.61,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "22.010.276/2126-11",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_014_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 50.36,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "17.410.119/4707-94",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_015_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 25.82,
+      "detalhes": [
+        {
+          "esperado": "Pedro Santos",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "652.735.435-50",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "26.132.808-9",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "02/05/1974",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_016_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 24.7,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "492.929.831-80",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "62.977.634-7",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "28/04/1988",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_017_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 4,
+      "recall": 1.0,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 34.13,
+      "detalhes": [
+        {
+          "esperado": "Larissa Gomes",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "335.693.929-70",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "10.527.145-0",
+          "tipo": "rg",
+          "achou": true
+        },
+        {
+          "esperado": "16/12/1994",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_018_boleto.png",
+      "regime": "confuso",
+      "tipo_doc": "boleto",
+      "total_pii": 2,
+      "acertos": 2,
+      "recall": 1.0,
+      "n_detectados": 2,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 42.39,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "17.731.806/3254-50",
+          "tipo": "cnpj",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_019_cnh.png",
+      "regime": "confuso",
+      "tipo_doc": "cnh",
+      "total_pii": 4,
+      "acertos": 1,
+      "recall": 0.25,
+      "n_detectados": 1,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 25.31,
+      "detalhes": [
+        {
+          "esperado": "Juliana Lima",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "547.813.767-70",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "46.267.925-6",
+          "tipo": "rg",
+          "achou": false
+        },
+        {
+          "esperado": "24/07/1974",
+          "tipo": "nascimento",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_020_contrato.png",
+      "regime": "limpo",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 40.1,
+      "detalhes": [
+        {
+          "esperado": "Gabriel Pinto",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "104.332.181-00",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 66 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 91488-2535",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "gabriel37@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_021_contrato.png",
+      "regime": "limpo",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 44.04,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "083.863.794-99",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua das Flores, 1555 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 93615-7924",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "beatriz53@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_022_contrato.png",
+      "regime": "limpo",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 57.02,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "511.615.594-34",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua das Flores, 1495 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 98527-9785",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "ana25@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_023_contrato.png",
+      "regime": "limpo",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 80.61,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "495.931.034-06",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Paulista, 1752 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 94814-2654",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "rafael58@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_024_contrato.png",
+      "regime": "limpo",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 89.28,
+      "detalhes": [
+        {
+          "esperado": "Gabriel Pinto",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "525.534.192-44",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Brasil, 335 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 98573-7216",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "gabriel44@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_025_contrato.png",
+      "regime": "limpo",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 86.69,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "350.305.641-60",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Brasil, 1871 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 96155-4483",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "rafael93@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_026_contrato.png",
+      "regime": "limpo",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 84.9,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "724.238.849-07",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 1839 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 97543-6930",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "bruno38@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_027_contrato.png",
+      "regime": "limpo",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 73.63,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "101.226.916-79",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Faria Lima, 1221 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 98668-9669",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "fernanda42@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_028_contrato.png",
+      "regime": "limpo",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 46.65,
+      "detalhes": [
+        {
+          "esperado": "Gabriel Pinto",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "184.514.627-15",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua das Flores, 1954 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 95315-9201",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "gabriel32@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "limpo_029_contrato.png",
+      "regime": "limpo",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 44.46,
+      "detalhes": [
+        {
+          "esperado": "Camiladias",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "489.325.288-70",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua das Flores, 1227 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 96310-9005",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "camiladias12@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_020_contrato.png",
+      "regime": "borrado",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 4,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "email",
+          "texto": "bruno43@gmail.com",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 46.54,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "430.391.171-22",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 263 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 98787-3705",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "bruno43@email.com",
+          "tipo": "email",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_021_contrato.png",
+      "regime": "borrado",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 1,
+      "recall": 0.2,
+      "n_detectados": 3,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "telefone",
+          "texto": "(11) 98599-1344",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "email",
+          "texto": "rafael@germel.com",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 46.18,
+      "detalhes": [
+        {
+          "esperado": "Rafael Martins",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "346.578.713-74",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Av. Brasil, 132 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "(11) 96539-1344",
+          "tipo": "telefone",
+          "achou": false
+        },
+        {
+          "esperado": "rafael85@email.com",
+          "tipo": "email",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_022_contrato.png",
+      "regime": "borrado",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 4,
+      "recall": 0.8,
+      "n_detectados": 5,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "endereco",
+          "texto": "Rua de Consolação, 439 - São Paulo/SP",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 44.77,
+      "detalhes": [
+        {
+          "esperado": "Larissa Gomes",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "031.051.834-26",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua da Consolação, 439 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "(11) 99834-3167",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "larissa83@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_023_contrato.png",
+      "regime": "borrado",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 7,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "endereco",
+          "texto": "Av. Paulista 123 - Sao Paulo/SP",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "email",
+          "texto": "lucas23@gmail.com",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 44.4,
+      "detalhes": [
+        {
+          "esperado": "Lucas Ferreira",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "311.656.670-45",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Paulista, 125 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 97596-6559",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "lucas23@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_024_contrato.png",
+      "regime": "borrado",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 2,
+      "recall": 0.4,
+      "n_detectados": 7,
+      "fp_tarja": 5,
+      "fp_detalhes": [
+        {
+          "tipo": "nome",
+          "texto": "LUCAS FERREIRO",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "endereço",
+          "texto": "Rua dos Flores, 1005 - São Paulo/SP",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "telefone",
+          "texto": "(11) 92529-4872",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "nome",
+          "texto": "Lucia Pereira",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "telefone",
+          "texto": "4731701049",
+          "origem": "regex"
+        }
+      ],
+      "latencia_s": 49.16,
+      "detalhes": [
+        {
+          "esperado": "Lucas Ferreira",
+          "tipo": "nome",
+          "achou": false
+        },
+        {
+          "esperado": "247.317.810-00",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua das Flores, 1985 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "(11) 92528-4872",
+          "tipo": "telefone",
+          "achou": false
+        },
+        {
+          "esperado": "lucas31@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_025_contrato.png",
+      "regime": "borrado",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 2,
+      "recall": 0.4,
+      "n_detectados": 4,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "telefone",
+          "texto": "(11) 94111-0863",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "email",
+          "texto": "bruno87@gmail.com",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 46.53,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "026.064.746-27",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua da Consolação, 318 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "(11) 94111-5861",
+          "tipo": "telefone",
+          "achou": false
+        },
+        {
+          "esperado": "bruno37@email.com",
+          "tipo": "email",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_026_contrato.png",
+      "regime": "borrado",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 2,
+      "recall": 0.4,
+      "n_detectados": 4,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "telefone",
+          "texto": "(11) 98044-2120",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "email",
+          "texto": "juliana@gmail.com",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 47.07,
+      "detalhes": [
+        {
+          "esperado": "Juliana Lima",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "009.788.208-94",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Av. Paulista, 1744 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 94044-2122",
+          "tipo": "telefone",
+          "achou": false
+        },
+        {
+          "esperado": "juliana86@email.com",
+          "tipo": "email",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_027_contrato.png",
+      "regime": "borrado",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 4,
+      "recall": 0.8,
+      "n_detectados": 8,
+      "fp_tarja": 4,
+      "fp_detalhes": [
+        {
+          "tipo": "endereço",
+          "texto": "Rua Heddock Lobo, 1915 - São Paulo/SP",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "telefone",
+          "texto": "(11) 952772-4348",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "email",
+          "texto": "transmig@remed.com",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "telefone",
+          "texto": " 952772-4348",
+          "origem": "regex"
+        }
+      ],
+      "latencia_s": 45.73,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "939.909.169-47",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Haddock Lobo, 1915 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "(11) 95272-4346",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "bruno95@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_028_contrato.png",
+      "regime": "borrado",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 1,
+      "recall": 0.2,
+      "n_detectados": 3,
+      "fp_tarja": 2,
+      "fp_detalhes": [
+        {
+          "tipo": "endereco",
+          "texto": "Av. Paulista, 1000 - São Paulo/SP",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "email",
+          "texto": "gabriel4@email.com",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 48.17,
+      "detalhes": [
+        {
+          "esperado": "Gabriel Pinto",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "475.107.991-39",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Av. Paulista, 1102 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "(11) 94492-9288",
+          "tipo": "telefone",
+          "achou": false
+        },
+        {
+          "esperado": "gabriel43@email.com",
+          "tipo": "email",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "borrado_029_contrato.png",
+      "regime": "borrado",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 1,
+      "recall": 0.2,
+      "n_detectados": 4,
+      "fp_tarja": 3,
+      "fp_detalhes": [
+        {
+          "tipo": "endereco",
+          "texto": "Rua Oscar Freira, 1000 - São Paulo/SP",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "telefone",
+          "texto": "(11) 92987-4200",
+          "origem": "vlm"
+        },
+        {
+          "tipo": "email",
+          "texto": "juliana3@gmail.com",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 49.38,
+      "detalhes": [
+        {
+          "esperado": "Juliana Lima",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "427.849.808-04",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Rua Oscar Freire, 1909 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": false
+        },
+        {
+          "esperado": "(11) 92697-3200",
+          "tipo": "telefone",
+          "achou": false
+        },
+        {
+          "esperado": "juliana43@email.com",
+          "tipo": "email",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_020_contrato.png",
+      "regime": "confuso",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 45.02,
+      "detalhes": [
+        {
+          "esperado": "Carlos Souza",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "935.348.740-48",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Paulista, 1300 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 97939-5533",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "carlos15@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_021_contrato.png",
+      "regime": "confuso",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 42.26,
+      "detalhes": [
+        {
+          "esperado": "Carlos Souza",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "278.680.112-54",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua das Flores, 1710 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 97049-3426",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "carlos65@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_022_contrato.png",
+      "regime": "confuso",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 41.98,
+      "detalhes": [
+        {
+          "esperado": "Camiladias",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "053.315.869-96",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Augusta, 1896 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 94878-3662",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "camiladias32@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_023_contrato.png",
+      "regime": "confuso",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 45.46,
+      "detalhes": [
+        {
+          "esperado": "Bruno Carvalho",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "563.421.607-91",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Brasil, 409 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 98541-6728",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "bruno49@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_024_contrato.png",
+      "regime": "confuso",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 4,
+      "recall": 0.8,
+      "n_detectados": 4,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 38.78,
+      "detalhes": [
+        {
+          "esperado": "Ana Costa",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "654.145.868-53",
+          "tipo": "cpf",
+          "achou": false
+        },
+        {
+          "esperado": "Rua Haddock Lobo, 1924 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 91452-2889",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "ana43@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_025_contrato.png",
+      "regime": "confuso",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 45.46,
+      "detalhes": [
+        {
+          "esperado": "Beatriz Rocha",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "655.698.169-92",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Brasil, 522 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 91727-8144",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "beatriz10@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_026_contrato.png",
+      "regime": "confuso",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 3,
+      "recall": 0.6,
+      "n_detectados": 4,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "email",
+          "texto": "contato@mail.com",
+          "origem": "vlm"
+        }
+      ],
+      "latencia_s": 40.52,
+      "detalhes": [
+        {
+          "esperado": "Larissa Gomes",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "356.159.514-60",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Oscar Freire, 1366 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 97691-6344",
+          "tipo": "telefone",
+          "achou": false
+        },
+        {
+          "esperado": "larissa61@email.com",
+          "tipo": "email",
+          "achou": false
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_027_contrato.png",
+      "regime": "confuso",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 41.6,
+      "detalhes": [
+        {
+          "esperado": "Lucas Ferreira",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "629.946.804-16",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua Oscar Freire, 431 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 98043-6279",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "lucas69@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_028_contrato.png",
+      "regime": "confuso",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 6,
+      "fp_tarja": 1,
+      "fp_detalhes": [
+        {
+          "tipo": "email",
+          "texto": "fernandal3@email.com",
+          "origem": "regex"
+        }
+      ],
+      "latencia_s": 48.39,
+      "detalhes": [
+        {
+          "esperado": "Fernanda Alves",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "214.895.134-34",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Av. Brasil, 1652 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 94262-3414",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "fernanda13@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    },
+    {
+      "arquivo": "confuso_029_contrato.png",
+      "regime": "confuso",
+      "tipo_doc": "contrato",
+      "total_pii": 5,
+      "acertos": 5,
+      "recall": 1.0,
+      "n_detectados": 5,
+      "fp_tarja": 0,
+      "fp_detalhes": [],
+      "latencia_s": 48.83,
+      "detalhes": [
+        {
+          "esperado": "Maria Oliveira",
+          "tipo": "nome",
+          "achou": true
+        },
+        {
+          "esperado": "769.367.632-51",
+          "tipo": "cpf",
+          "achou": true
+        },
+        {
+          "esperado": "Rua das Flores, 1829 - São Paulo/SP",
+          "tipo": "endereco",
+          "achou": true
+        },
+        {
+          "esperado": "(11) 92746-7965",
+          "tipo": "telefone",
+          "achou": true
+        },
+        {
+          "esperado": "maria38@email.com",
+          "tipo": "email",
+          "achou": true
+        }
+      ]
+    }
+  ]
+}

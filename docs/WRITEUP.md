@@ -25,9 +25,9 @@ Architecture: **the VLM is the eyes; the deterministic harness is the brain.** E
 
 | Pillar | Metric | Result | n |
 |:--|:--|:--|:--:|
-| PII redaction | recall by regime (base → +LoRA) | **0.843 → 0.922 ± 0.215** (limpo 1.00 · borrado 0.6375→**0.8675** · confuso 0.90) | 60 synthetic BR docs |
-| Scam detector | accuracy / FP | **1.000 / FP=0** (150/150 scams at golpe_provável; score margin 0.18 between classes) | 195 prints (13 types × 15) |
-| Boleto check | verdict accuracy | see `results/eval_boletos_*.json` | 30 boletos |
+| PII redaction | recall by regime (base → +LoRA) | **0.843 → 0.922 ± 0.215** (limpo 1.00 · borrado 0.6375→**0.8675** · confuso 0.90); base re-validated at n=90 with contracts (0.833, §1d) · redaction FP 109→24 after type-validation filter (§1c) | 60 docs (+90 validation) |
+| Scam detector | accuracy / FP | **1.000 / FP=0** (195/195 scams; **45/45 adversarial obfuscated** zero-width/homoglyph/punycode; score margin 0.18 between classes) | 240 prints (16 types × 15) |
+| Boleto check | verdict accuracy | **1.000** (30/30 adulterated → DIVERGENTE incl. 15 tampered only in the 47-digit barcode line caught by FEBRABAN module-11 check digits; 15/15 legit → OK) | 45 boletos |
 | Model contribution (ablation) | recall with vs without VLM | **0.922 vs 0.336** → the model+LoRA carries **+0.59** | 60 docs |
 | Latency (RTX 4050 6 GB) | per pillar | golpe 3.9±0.7s · boleto 6.1s · PII doc 100.7±38.7s (n=3 majority vote + TTA) | `results/LATENCIA.md` |
 

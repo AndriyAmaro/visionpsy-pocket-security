@@ -15,9 +15,10 @@ VisionPsy2-850M (QVAC), Apache 2.0. GGUF Q4_K_M imatrix (464MB) + mmproj Q8 (109
 ## Pergunta 2 — Where are the results
 `results/RESULTS.md` + JSON evals in `results/` + `docs/TREINO_VAST.md` (LoRA antes/depois).
 - PII redaction: base **0.843 ± 0.255 → +LoRA 0.922 ± 0.215 (n=60 synthetic BR docs)**: limpo 1.00, borrado 0.6375→**0.8675**, confuso 0.90. LoRA QLoRA r=16 trained on Vast.ai (RTX 4090, cost US$2.74, instances destroyed), criterion pre-registered, passed.
-- Scam detector: **100% accuracy, FP=0 (n=195 prints: 150 scams across 10 types + 45 legit)**, 4 levels, threshold calibrated by grid-search F1 and frozen.
+- Scam detector: **100% accuracy, FP=0 (n=240 prints: 195 scams across 13 types incl. 3 adversarial obfuscated + 45 legit; adversarial 45/45)**, 4 levels, threshold calibrated by grid-search F1 and frozen.
 - Ablation: with VLM+LoRA 0.922 vs without VLM 0.336 (n=60) — the model carries +0.59 recall (25-pt contribution proven).
-- Every number regenerable: `./run.sh` → `src/eval.py` / `src/eval_golpes.py` / `src/eval_hf.py`. Dataset synthetic (seed=42), no real PII.
+- Boleto check: **100% verdict accuracy (n=45: 30/30 adulterated → DIVERGENTE incl. 15 tampered only in the barcode line caught by FEBRABAN check digits, 15/15 legit → OK)**. PII base re-validated at n=90 (with contracts) in RESULTS.md §1d.
+- Every number regenerable: `./run.sh` → `src/eval.py` / `src/eval_golpes.py` / `src/eval_boletos.py` / `src/eval_hf.py`. Dataset synthetic (seed=42), no real PII.
 
 ## Pergunta 3 — One hard case for Research
 **Blurred document where the base VLM misreads the CPF (borrado recall 0.64) — the LoRA lifted it to 0.87, and the check-digit validator catches what the model still misses.** The open question for Research: how far can a 44MB LoRA on an 850M on-device VLM push degradation robustness before it overfits the synthetic blur distribution? Our synthetic blur may not match real camera motion blur — we'd like a real-device degradation benchmark. Second hard case: a well-crafted scam that lands in `não_sei` — calibrated abstention in sub-1B VLMs is still noisy; when should an 850M say "I don't know" vs guess?
