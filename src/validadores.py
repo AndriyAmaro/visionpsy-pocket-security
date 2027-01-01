@@ -129,3 +129,45 @@ if __name__ == "__main__":
     texto = f"Nome: Teste CPF {cpf} CNPJ {cnpj} tel (11) 99999-0000 email teste@email.com CEP 01310-100"
     for r in encontrar_pii_regex(texto):
         print(f"  {r['tipo']}: {r['valor']}")
+
+
+def _dv_mod11(campo: str) -> int:
+    """DV módulo 11 FEBRABAN: pesos 2..9 da direita pra esquerda; resto 0/1/10 → DV=1."""
+    soma = 0
+    peso = 2
+    for dig in reversed(campo):
+        soma += int(dig) * peso
+        peso = peso + 1 if peso < 9 else 2
+    resto = soma % 11
+    return 1 if resto in (0, 1, 10) else 11 - resto
+
+
+def gerar_linha_digitavel(valor_centavos: int, banco: str = "23793") -> str:
+    """Gera linha digitável de 47 dígitos com os 4 DVs válidos (dataset sintético).
+    Estrutura: c1(9)+dv1+c2(10)+dv2+c3(10)+dv3+dg(1)+c5(14) = 47."""
+    import random
+    c1 = banco[:3] + "9" + "".join(str(random.randint(0, 9)) for _ in range(5))  # 3 banco + 1 moeda(9=real) + 5 livres = 9
+    c2 = "".join(str(random.randint(0, 9)) for _ in range(10))                # 10 dígitos
+    c3 = "".join(str(random.randint(0, 9)) for _ in range(10))                # 10 dígitos
+    c5 = f"{valor_centavos:014d}"                                              # valor 14 dígitos
+    d1, d2, d3 = _dv_mod11(c1), _dv_mod11(c2), _dv_mod11(c3)
+    dg = _dv_mod11(c1 + str(d1) + c2 + str(d2) + c3 + str(d3) + c5)            # DV geral sobre os 43 dígitos
+    return c1 + str(d1) + c2 + str(d2) + c3 + str(d3) + str(dg) + c5
+
+
+def linha_digitavel_valida(linha: str) -> bool:
+    """Valida os 4 DVs da linha digitável de 47 dígitos. True = autêntica."""
+    d = re.sub(r"\D", "", linha or "")
+    if len(d) != 47:
+        return False
+    c1, dv1 = d[0:9], d[9]
+    c2, dv2 = d[10:20], d[20]
+    c3, dv3 = d[21:31], d[31]
+    dg = d[32]
+    c5 = d[33:47]
+    if _dv_mod11(c1) != int(dv1): return False
+    if _dv_mod11(c2) != int(dv2): return False
+    if _dv_mod11(c3) != int(dv3): return False
+    if _dv_mod11(d[0:32] + d[33:47]) != int(dg): return False  # DV geral sobre os 43 dígitos
+    return True
+

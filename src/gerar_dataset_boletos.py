@@ -13,7 +13,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.dirname(__file__))
-from validadores import gerar_cnpj_valido
+from validadores import gerar_cnpj_valido, gerar_linha_digitavel
 
 random.seed(42)
 
@@ -38,7 +38,7 @@ def cnpj_invalido(cnpj: str) -> str:
     return "".join(digs)
 
 
-def gerar_boleto(adulterado: bool):
+def gerar_boleto(adulterado: bool, so_codigo: bool = False):
     cnpj = gerar_cnpj_valido()
     valor = random.randint(50, 3000)
     venc = f"{random.randint(1, 28):02d}/01/2027"
@@ -46,15 +46,30 @@ def gerar_boleto(adulterado: bool):
     banco = random.choice(BANCOS)
 
     # campos exibidos na imagem (adulterados ou não)
-    cnpj_img = cnpj_invalido(cnpj) if (adulterado and random.random() < 0.7) else cnpj
+    modo_adulteracao = None  # None=legit, "campo"=cnpj/valor, "codigo"=só linha digitável
+    cnpj_img = cnpj
     valor_img = valor
     centavos = random.randint(0, 99)
-    if adulterado and random.random() < 0.6:
-        valor_img = valor + random.choice([100, 500, 1000])  # valor MAIOR que o combinado
-    # garante que TODO boleto "adulterado" foi de fato adulterado (pelo menos um campo)
-    if adulterado and cnpj_img == cnpj and valor_img == valor:
-        cnpj_img = cnpj_invalido(cnpj)
+    if adulterado:
+        r = 0.99 if so_codigo else random.random()
+        if r < 0.5:
+            modo_adulteracao = "campo"
+            if random.random() < 0.7:
+                cnpj_img = cnpj_invalido(cnpj)
+            if random.random() < 0.6:
+                valor_img = valor + random.choice([100, 500, 1000])
+            if cnpj_img == cnpj and valor_img == valor:
+                cnpj_img = cnpj_invalido(cnpj)
+        else:
+            modo_adulteracao = "codigo"  # só a linha digitável é adulterada (caso difícil)
     valor_txt = f"R$ {valor_img},{centavos:02d}"
+    # linha digitável de 47 dígitos (válida; adulterada no modo "codigo")
+    ld = gerar_linha_digitavel(valor_img * 100 + centavos)
+    if modo_adulteracao == "codigo":
+        digs = list(ld)
+        pos = random.randint(0, 46)
+        digs[pos] = str((int(digs[pos]) + 1 + random.randint(0, 8)) % 10)
+        ld = "".join(digs)
 
     # esperado = o combinado verdadeiro (para adulterado) ou o exibido (legítimo)
     if adulterado:
@@ -73,6 +88,9 @@ def gerar_boleto(adulterado: bool):
         d.text((30, y), label, fill=(100, 100, 100), font=fonte(18))
         d.text((200, y), val, fill="black", font=fonte(20))
         y += 45
+    d.text((30, y), "Linha digitável:", fill=(100, 100, 100), font=fonte(18))
+    d.text((200, y), ld, fill="black", font=fonte(16))
+    y += 45
     # código de barras fake (semente local, não reseta a global)
     rng = random.Random(hash(cnpj_img + valor_txt) & 0xffffffff)
     for i in range(0, w - 60, 4):
@@ -92,6 +110,11 @@ def main():
     for i in range(15):
         img, esp, _ = gerar_boleto(adulterado=True)
         nome = f"adulterado_{i:03d}.png"
+        img.save(os.path.join(PASTA, nome))
+        manifesto.append({"arquivo": nome, "rotulo": "adulterado", "esperado": esp})
+    for i in range(15):
+        img, esp, _ = gerar_boleto(adulterado=True, so_codigo=True)
+        nome = f"adulterado_codigo_{i:03d}.png"
         img.save(os.path.join(PASTA, nome))
         manifesto.append({"arquivo": nome, "rotulo": "adulterado", "esperado": esp})
     with open(os.path.join(PASTA, "ground_truth.json"), "w") as f:

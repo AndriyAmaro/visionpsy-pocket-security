@@ -13,7 +13,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 from vlm_client import chat, extrair_json
-from validadores import cnpj_valido
+from validadores import cnpj_valido, linha_digitavel_valida
 
 PROMPT_BOLETO = """Você está vendo uma foto de um boleto bancário brasileiro. Extraia TODOS os campos legíveis:
 - beneficiário (nome/razão social)
@@ -64,6 +64,12 @@ def conferir_boleto(foto_path: str, esperado: dict = None) -> dict:
         campos["cnpj_valido"] = cnpj_valido(campos["cnpj"])
         checks.append({"campo": "cnpj", "lido": campos["cnpj"], "valido": campos["cnpj_valido"],
                        "esperado": (esperado or {}).get("cnpj"), "ok": campos["cnpj_valido"] and (not esperado or not esperado.get("cnpj") or campos["cnpj"] == esperado.get("cnpj"))})
+    # código de barras / linha digitável: valida os 4 DVs (FEBRABAN módulo 11)
+    cb = re.sub(r"\D", "", campos.get("codigo_barras") or "")
+    if len(cb) == 47:
+        ok_cb = linha_digitavel_valida(cb)
+        checks.append({"campo": "codigo_barras", "lido": cb, "dv_valido": ok_cb,
+                       "ok": ok_cb, "nota": "linha digitável 47 dígitos, DV módulo 11 inválido = adulterado"})
     # valor
     v_lido = normalizar_valor(campos["valor"])
     if v_lido is not None:

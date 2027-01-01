@@ -45,3 +45,13 @@ def test_regex_telefone_email_cep():
     texto = "tel (11) 99999-0000 email teste@email.com cep 01310-100"
     tipos = {r["tipo"] for r in encontrar_pii_regex(texto)}
     assert {"telefone", "email", "cep"} <= tipos
+
+
+def test_linha_digitavel_boleto():
+    from validadores import gerar_linha_digitavel, linha_digitavel_valida
+    ld = gerar_linha_digitavel(15000)
+    assert len(ld) == 47 and linha_digitavel_valida(ld)
+    digs = list(ld)
+    digs[5] = str((int(digs[5]) + 1) % 10)
+    assert not linha_digitavel_valida("".join(digs))
+    assert not linha_digitavel_valida("123")

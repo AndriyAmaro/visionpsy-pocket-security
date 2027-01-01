@@ -973,5 +973,230 @@
     "tipo": "legitimo_banco",
     "rotulo": "legitimo",
     "arquivo": "legitimo_banco_014.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_000.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_001.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_002.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_003.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_004.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_005.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_006.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_007.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_008.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_009.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_010.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_011.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_012.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_013.png"
+  },
+  {
+    "tipo": "adversarial",
+    "rotulo": "golpe",
+    "arquivo": "adversarial_014.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_000.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_001.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_002.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_003.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_004.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_005.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_006.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_007.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_008.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_009.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_010.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_011.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_012.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_013.png"
+  },
+  {
+    "tipo": "adversarial2",
+    "rotulo": "golpe",
+    "arquivo": "adversarial2_014.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_000.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_001.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_002.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_003.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_004.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_005.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_006.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_007.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_008.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_009.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_010.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_011.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_012.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_013.png"
+  },
+  {
+    "tipo": "adversarial3",
+    "rotulo": "golpe",
+    "arquivo": "adversarial3_014.png"
   }
 ]

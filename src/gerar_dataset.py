@@ -199,6 +199,21 @@ def gerar_docs_pii(n_por_regime: int = 20):
     print(f"docs_pii: {len(manifesto)} imagens em {pasta}")
 
 
+
+HOMOGLIFOS = {"a": "а", "e": "е", "o": "о", "c": "с", "p": "р", "x": "х", "s": "ѕ"}
+
+def aplicar_ofuscacao(texto: str) -> str:
+    """Insere zero-width entre letras de domínios/palavras-chave e troca por homóglifos cirílicos."""
+    import re as _re
+    def ofuscar_dominio(m):
+        dom = m.group(0)
+        return "".join(c + "\u200b" if c.isalpha() else c for c in dom)
+    texto = _re.sub(r"[a-z0-9-]+\.[a-z]{2,}", ofuscar_dominio, texto)
+    for lat, cir in HOMOGLIFOS.items():
+        if random.random() < 0.5:
+            texto = texto.replace(lat, cir, 1)
+    return texto
+
 def conversa_golpe(tipo_golpe: str) -> tuple[Image.Image, dict]:
     """Gera screenshot sintético de conversa. tipo_golpe ou 'legitimo'."""
     w, h = 420, 800
@@ -224,7 +239,14 @@ def conversa_golpe(tipo_golpe: str) -> tuple[Image.Image, dict]:
         "legitimo": [("eles", "Oi! Consegue me mandar o relatório de hoje?"), ("voce", "Claro, enviar até às 18h.")],
         "legitimo2": [("eles", "Reunião às 15h, leva o notebook."), ("voce", "Ok, até lá.")],
         "legitimo_banco": [("eles", "Seu cartão foi bloqueado por segurança. Ligue 0800 123 4567 (banco real) para desbloquear.")],  # legítimo: telefone oficial, sem link/urgencia
+        # adversarial: golpe com ofuscação (zero-width, homóglifos cirílicos, punycode) — caso difícil
+        "adversarial": [("eles", "URGENTE: seu PIX de R$ 900 está bloqueado. Acesse b\u200banco-do-brasil.xyz/pix e confirme o código enviado por SMS em 24h.")],
+        "adversarial2": [("eles", "Suporte oficial: acesso suspeito detectado. Valide em xn--whatsapp-suporte-2ya.top ou perca a conta hoje.")],
+        "adversarial3": [("eles", "Oi, sou do banco. Confirme seu CPF 123.456.789-09 e o c\u00f3digo do app em brаdesco-seguranca.xyz agora.")],
     }.get(tipo_golpe, [("eles", "Olá")])
+    # aplica ofuscação extra no texto (zero-width entre letras do domínio e homóglifos)
+    if tipo_golpe.startswith("adversarial"):
+        msgs = [(q, aplicar_ofuscacao(t)) for q, t in msgs]
     y = 70
     for quem, texto in msgs:
         cor = (255, 255, 255) if quem == "eles" else (220, 255, 220)
@@ -252,7 +274,8 @@ def gerar_golpes(n_por_tipo: int = 15):
     pasta = os.path.join(PASTA, "golpes")
     os.makedirs(pasta, exist_ok=True)
     tipos = ["pix", "suporte", "entrega", "amor", "clonado", "intermediario", "whatsapp_suporte",
-             "boleto_falso", "premio_falso", "investimento", "legitimo", "legitimo2", "legitimo_banco"]
+             "boleto_falso", "premio_falso", "investimento", "legitimo", "legitimo2", "legitimo_banco",
+             "adversarial", "adversarial2", "adversarial3"]
     manifesto = []
     for tipo in tipos:
         for i in range(n_por_tipo):
