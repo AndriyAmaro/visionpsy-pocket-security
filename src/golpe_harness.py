@@ -37,7 +37,7 @@ REGEX_GOLPE = {
     "link": (re.compile(r"https?://[^\s]+|www\.[^\s]+|[a-z0-9-]+\.(com|xyz|net|top|info|click|link|site|online|club|icu|ru|cn|tk)\b", re.I), 0.25),
     "premio": (re.compile(r"(pr[êe]mio|sorteio|ganhou|contemplad|loteria|heran[çc]a|investimento|lucro|renda extra)", re.I), 0.2),
     # novos por tipo de golpe BR
-    "falso_suporte": (re.compile(r"(suporte|atendente|banco|federal|receita|whatsapp oficial|seguran[çc]a da conta|acesso suspeito|confirme seu (cpf|rg|dados))", re.I), 0.3),
+    "falso_suporte": (re.compile(r"(suporte|atendente|federal|receita|whatsapp oficial|seguran[çc]a da conta|acesso suspeito|confirme seu (cpf|rg|dados|c[óo]digo))", re.I), 0.3),
     "taxa_entrega": (re.compile(r"(taxad[oa]|taxa de entrega|alf[âa]ndega|correios|transportadora|liberar|libera[çc][aã]o|pendente de taxa)", re.I), 0.3),
     "golpe_amor": (re.compile(r"(preso|aeroporto|perdi o cart[aã]o|emerg[êe]ncia|me manda|ajuda|doente|hospital)", re.I), 0.3),
     "chave_pix_no_texto": (re.compile(r"(chave pix|envie para|pix para|CPF \d{3}|cnpj \d{2})", re.I), 0.25),
