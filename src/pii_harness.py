@@ -210,6 +210,39 @@ def detectar_pii(foto_path: str, pasta_saida: str = None, usar_vlm: bool = True)
     for pr in encontrar_pii_regex(texto_tudo):
         textos_pii.append({"tipo": pr["tipo"], "texto": pr["valor"], "origem": "regex"})
 
+    # 4c. FILTRO DE VALIDAÇÃO POR TIPO (anti-over-redaction): só tarja PII que passa validação determinística.
+    # - cpf/cnpj: dígito verificador (já filtrado no regex; VLM passa por aqui)
+    # - conta/agencia: precisa casar regex de dígitos (rejeita "Banco do Brasil" rotulado como conta)
+    # - data: só se contexto de nascimento ("nasc") — senão é vencimento e NÃO é PII
+    # - telefone/email/cep/placa/pix: regex casa
+    # - nome/endereco/rg: mantidos (VLM) — são PII de documento
+    from validadores import cpf_valido, cnpj_valido, REGEX_PATTERNS
+    def pii_valido(t: dict) -> bool:
+        tipo, txt = t["tipo"], t["texto"]
+        if tipo == "cpf":
+            return cpf_valido(txt)
+        if tipo == "cnpj":
+            return cnpj_valido(txt)
+        if tipo in ("conta", "conta_bancaria", "agencia"):
+            return bool(re.search(r"\d{3,6}-\d", txt)) or bool(REGEX_PATTERNS["agencia"].search(txt))
+        if tipo == "data":
+            # só nascimento: contexto "nasc" no OCR perto
+            return bool(re.search(r"nasc", texto_ocr, re.I))
+        if tipo in ("telefone",):
+            return bool(REGEX_PATTERNS["telefone"].search(txt))
+        if tipo == "email":
+            return bool(REGEX_PATTERNS["email"].search(txt))
+        if tipo == "cep":
+            return bool(REGEX_PATTERNS["cep"].search(txt))
+        if tipo == "placa":
+            return bool(REGEX_PATTERNS["placa_veiculo"].search(txt.upper()))
+        if tipo == "chave_pix":
+            return bool(REGEX_PATTERNS["chave_pix"].search(txt))
+        return True  # nome, endereco, rg, qr, outro → mantém (VLM/contorno)
+    antes = len(textos_pii)
+    textos_pii = [t for t in textos_pii if pii_valido(t)]
+    logs.append(f"filtro validação por tipo: {antes} → {len(textos_pii)} (rejeitou {antes - len(textos_pii)} over-redaction)")
+
     # 4b. VLM lê números na imagem binarizada (pega CPF/CNPJ que o OCR errou no borrado)
     if usar_vlm:
         gray2 = cv2.cvtColor(img_proc, cv2.COLOR_BGR2GRAY) if len(img_proc.shape) == 3 else img_proc

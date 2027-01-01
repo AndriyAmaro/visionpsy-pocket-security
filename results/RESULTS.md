@@ -35,6 +35,14 @@ Critério pré-registrado (docs/TREINO_VAST.md): borrado sobe ✓, limpo/confuso
 - borrado_010_comprovante.png (borrado): NAO achou cpf='336.884.443-10'
 - borrado_010_comprovante.png (borrado): NAO achou endereco='Av. Paulista, 102 - São Paulo/SP'
 
+## 1c-filtro-over-redaction — critério pré-registrado e resultado
+
+**Achado (eval n=60 com métrica nova de FP de tarja):** FP de tarja (over-redaction) = **109 em 60 docs**, quase todos `data` (vencimento tarjado como nascimento) e `conta="Nome do Banco"` (VLM rotulando banco como conta). Recall nesse run: 0.8683 ± 0.2687 (base, sem LoRA).
+
+**Critério pré-registrado ANTES da mudança:** filtro de validação por tipo no `pii_harness.py` (cpf/cnpj → dígito; conta → regex dígitos; data → só com contexto "nasc"; etc). Re-eval n=60 deve: (1) recall ≥ 0.84 (não cai vs base 0.8433), (2) FP de tarja cai de 109 para < 30. Se recall cair → registra como morte e reverte.
+
+**Resultado:** ver `results/eval_completo_*.json` mais recente (campo `fp_tarja_total`) — [preenchido após o re-eval]
+
 
 ## 2-detector-golpe (Computer use)
 
