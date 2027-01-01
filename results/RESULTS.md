@@ -103,6 +103,23 @@ O modelo (com LoRA) responde por +0.586 de recall sobre o harness puro — prova
 - Dataset sintético gerado por `src/gerar_dataset.py` (seed=42) — nenhum dado real de terceiros.
 - `src/eval.py` regenera esta tabela deterministicamente.
 
+## 7-merge-lora-gguf — critère pré-registrado (ANTES do merge e do re-eval)
+
+Objetivo: fechar a reprodutibilidade em 1 comando — `./setup.sh && ./run.sh` em clone limpo deve reproduzir o **0.922** (hoje o run.sh usa o GGUF base = 0.843; o LoRA só reproduz via HF+peft na Vast).
+
+Plano: merge do adapter `adapter_out/` (QLoRA r=16, 44MB) no base `qvac/VisionPsy2-850M` (bf16) na Vast.ai RTX 4090 → `merge_and_unload` → converter para GGUF Q4_K_M (`src/merge_lora_gguf.py`) → release GitHub v0.2-lora → re-eval do GGUF mergeado via llama-server.
+
+**Critério pré-registrado (eval n=60, mesmo dataset seed=42, mesmo match de eval.py, RTX 4090):**
+1. recall geral ≥ **0.90** (base GGUF 0.8433; LoRA em HF bf16 0.9217 — o Q4 do merge pode perder um pouco)
+2. limpo = **1.00**
+3. borrado ≥ **0.80** (base 0.6375; LoRA HF 0.8675)
+4. FP de tarja ≤ **40** (filtro v2 no base = 24)
+
+Se passar → GGUF mergeado vira o modelo padrão do setup.sh (release v0.2-lora), run.sh reproduz 0.9+ em 1 comando, e este § registra o número medido. Se falhar → **morte registrada com número**, modelo padrão continua o base e o 0.922 segue reproduzível via `eval_hf.py` + adapter público. Custo Vast anotado aqui; teto US$ 0,60/h; instância destruída após uso.
+
+**Resultado:** (preenchido após o merge — ver git log desta seção)
+
+
 ## 6-boleto — confere boleto antes de pagar
 
 **n=45 boletos sintéticos (15 legítimos + 15 adulterados em CNPJ/valor + 15 adulterados SÓ na linha digitável)** — eval `src/eval_boletos.py --n 45`:
