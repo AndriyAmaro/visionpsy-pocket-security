@@ -41,7 +41,11 @@ Critério pré-registrado (docs/TREINO_VAST.md): borrado sobe ✓, limpo/confuso
 
 **Critério pré-registrado ANTES da mudança:** filtro de validação por tipo no `pii_harness.py` (cpf/cnpj → dígito; conta → regex dígitos; data → só com contexto "nasc"; etc). Re-eval n=60 deve: (1) recall ≥ 0.84 (não cai vs base 0.8433), (2) FP de tarja cai de 109 para < 30. Se recall cair → registra como morte e reverte.
 
-**Resultado:** ver `results/eval_completo_*.json` mais recente (campo `fp_tarja_total`) — [preenchido após o re-eval]
+**Rodada 1 (filtro v1 — validação por tipo básico):** recall **0.8642 ± 0.2523** (não caiu vs 0.8683 sem filtro → critério 1 PASSOU), FP de tarja **109 → 66**. Faltou <30.
+
+**Rodada 2 (filtro v2 — fail-closed):** tipo normalizado (lower/sem acento) e vocabulário fechado; valor passa por blacklist de alucinação ("illegible", "nome", banco) + validação por tipo (rg formato, endereço precisa rua/av/vírgula, conta só dígitos, pix só válido). Critério pré-registrado ANTES do re-eval n=60: **(1) recall ≥ 0.84 (não cai), (2) FP de tarja < 30**. Se recall cair → morte registrada e filtro revertido.
+
+**Resultado rodada 2:** [preenchido após o re-eval]
 
 
 ## 2-detector-golpe (Computer use)

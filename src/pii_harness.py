@@ -210,35 +210,67 @@ def detectar_pii(foto_path: str, pasta_saida: str = None, usar_vlm: bool = True)
     for pr in encontrar_pii_regex(texto_tudo):
         textos_pii.append({"tipo": pr["tipo"], "texto": pr["valor"], "origem": "regex"})
 
-    # 4c. FILTRO DE VALIDAÇÃO POR TIPO (anti-over-redaction): só tarja PII que passa validação determinística.
-    # - cpf/cnpj: dígito verificador (já filtrado no regex; VLM passa por aqui)
-    # - conta/agencia: precisa casar regex de dígitos (rejeita "Banco do Brasil" rotulado como conta)
-    # - data: só se contexto de nascimento ("nasc") — senão é vencimento e NÃO é PII
-    # - telefone/email/cep/placa/pix: regex casa
-    # - nome/endereco/rg: mantidos (VLM) — são PII de documento
+    # 4c. FILTRO DE VALIDAÇÃO POR TIPO v2 (anti-over-redaction, fail-closed):
+    # tipo é normalizado (lower, sem acento, espaço→_) e só tipos do vocabulário fechado passam;
+    # valor passa por validação determinística por tipo + blacklist global de alucinação.
     from validadores import cpf_valido, cnpj_valido, REGEX_PATTERNS
+    import unicodedata as _ud
+    def _norm_tipo(t: str) -> str:
+        t = _ud.normalize("NFKD", t.lower()).encode("ascii", "ignore").decode()
+        return re.sub(r"[^a-z0-9]+", "_", t).strip("_")
+    TIPOS_VALIDOS = {"cpf", "cnpj", "rg", "conta", "conta_bancaria", "contas", "agencia",
+                     "telefone", "email", "cep", "placa", "placa_veiculo", "chave_pix", "pix",
+                     "data", "nascimento", "qr", "nome", "endereco"}
+    BLACKLIST_VALOR = {"illegible", "iligible", "non_legible", "non legible", "nenhum dado disponivel",
+                       "n a", "nome", "name", "categoria", "sem dados", "nao informado"}
+    BANCOS_NORM = {"banco do brasil", "caixa economica", "caixa", "itau", "bradesco", "santander",
+                   "nubank", "inter", "banco inter", "mercado pago", "picpay", "c6", "c6 bank"}
     def pii_valido(t: dict) -> bool:
-        tipo, txt = t["tipo"], t["texto"]
+        tipo = _norm_tipo(t.get("tipo", "outro"))
+        txt = (t.get("texto") or "").strip()
+        if not txt or len(txt) < 3:
+            return False
+        ntxt = _ud.normalize("NFKD", txt.lower()).encode("ascii", "ignore").decode()
+        if ntxt in BLACKLIST_VALOR or "illegible" in ntxt or "iligible" in ntxt:
+            return False
+        if tipo not in TIPOS_VALIDOS:
+            return False  # fail-closed: tipo fora do vocabulário é alucinação
         if tipo == "cpf":
             return cpf_valido(txt)
         if tipo == "cnpj":
             return cnpj_valido(txt)
-        if tipo in ("conta", "conta_bancaria", "agencia"):
+        if tipo == "rg":
+            return bool(re.match(r"^\d{1,2}\.?\d{3}\.?\d{3}-?\d$", txt)) and not re.match(r"^\d{2}/\d{2}/\d{4}$", txt)
+        if tipo in ("conta", "conta_bancaria", "contas", "agencia"):
             return bool(re.search(r"\d{3,6}-\d", txt)) or bool(REGEX_PATTERNS["agencia"].search(txt))
         if tipo == "data":
-            # só nascimento: contexto "nasc" no OCR perto
-            return bool(re.search(r"nasc", texto_ocr, re.I))
-        if tipo in ("telefone",):
+            return bool(re.search(r"nasc", texto_ocr, re.I))  # só nascimento; vencimento não é PII
+        if tipo == "nascimento":
+            return True
+        if tipo == "telefone":
             return bool(REGEX_PATTERNS["telefone"].search(txt))
         if tipo == "email":
             return bool(REGEX_PATTERNS["email"].search(txt))
         if tipo == "cep":
             return bool(REGEX_PATTERNS["cep"].search(txt))
-        if tipo == "placa":
+        if tipo in ("placa", "placa_veiculo"):
             return bool(REGEX_PATTERNS["placa_veiculo"].search(txt.upper()))
-        if tipo == "chave_pix":
-            return bool(REGEX_PATTERNS["chave_pix"].search(txt))
-        return True  # nome, endereco, rg, qr, outro → mantém (VLM/contorno)
+        if tipo in ("chave_pix", "pix"):
+            if REGEX_PATTERNS["chave_pix"].search(txt):
+                return True
+            # pix por cpf/cnpj/telefone/email no texto → só se válido
+            if cpf_valido(txt) or cnpj_valido(txt):
+                return True
+            return bool(REGEX_PATTERNS["telefone"].search(txt) or REGEX_PATTERNS["email"].search(txt))
+        if tipo == "nome":
+            if ntxt in BANCOS_NORM or ntxt in BLACKLIST_VALOR:
+                return False
+            return len(txt.split()) >= 1 and not txt.isdigit()
+        if tipo == "endereco":
+            if ntxt in BANCOS_NORM:
+                return False
+            return bool(re.search(r"(rua|av|avenida|alameda|rodovia|estrada|,)", ntxt))
+        return True  # qr
     antes = len(textos_pii)
     textos_pii = [t for t in textos_pii if pii_valido(t)]
     logs.append(f"filtro validação por tipo: {antes} → {len(textos_pii)} (rejeitou {antes - len(textos_pii)} over-redaction)")
