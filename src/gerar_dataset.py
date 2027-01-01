@@ -141,6 +141,45 @@ def doc_boleto() -> tuple[Image.Image, dict]:
     return img, {"tipo_doc": "boleto", "pii": pii}
 
 
+
+def doc_contrato() -> tuple[Image.Image, dict]:
+    """Contrato de prestação de serviço: PII rico (nome, CPF, endereço, telefone, email, valor)."""
+    nome = random.choice(NOMES_BR)
+    cpf = gerar_cpf_valido()
+    end = f"{random.choice(Ruas)}, {random.randint(1, 2000)} - São Paulo/SP"
+    tel = f"(11) 9{random.randint(1000, 9999)}-{random.randint(1000, 9999)}"
+    email = f"{nome.split()[0].lower()}{random.randint(10, 99)}@email.com"
+    valor = f"R$ {random.randint(500, 8000)},{random.randint(0, 99):02d}"
+    w, h = 800, 1000
+    img = Image.new("RGB", (w, h), (252, 250, 245))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, w, 55], fill=(60, 60, 60))
+    d.text((30, 15), "CONTRATO DE PRESTAÇÃO DE SERVIÇOS", fill="white", font=fonte(20))
+    linhas = [
+        ("Contratante:", nome),
+        ("CPF:", cpf),
+        ("Endereço:", end),
+        ("Telefone:", tel),
+        ("E-mail:", email),
+        ("Valor do serviço:", valor),
+        ("Cláusula 1:", "O Contratado presta os serviços descritos no Anexo I."),
+        ("Cláusula 2:", "O pagamento será efetuado em até 30 dias após a entrega."),
+    ]
+    y = 90
+    for label, valor_txt in linhas:
+        d.text((40, y), label, fill=(80, 80, 80), font=fonte(18))
+        d.text((230, y), valor_txt, fill="black", font=fonte(19))
+        y += 48
+    d.text((40, y + 20), "Assinatura: ______________________", fill="black", font=fonte(18))
+    pii = [
+        {"tipo": "nome", "valor": nome},
+        {"tipo": "cpf", "valor": cpf},
+        {"tipo": "endereco", "valor": end},
+        {"tipo": "telefone", "valor": tel},
+        {"tipo": "email", "valor": email},
+    ]
+    return img, {"tipo_doc": "contrato", "pii": pii}
+
 def degradar(img: Image.Image, nivel: str) -> Image.Image:
     """Aplica dégradation reproduzível: limpo | borrado | confuso."""
     if nivel == "limpo":
@@ -170,7 +209,7 @@ def degradar(img: Image.Image, nivel: str) -> Image.Image:
 def gerar_docs_pii(n_por_regime: int = 20):
     pasta = os.path.join(PASTA, "docs_pii")
     os.makedirs(pasta, exist_ok=True)
-    geradores = [doc_comprovante, doc_cnh, doc_boleto]
+    geradores = [doc_comprovante, doc_cnh, doc_boleto, doc_contrato]
     regimes = ["limpo", "borrado", "confuso"]
     manifesto = []
     for regime in regimes:

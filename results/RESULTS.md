@@ -51,6 +51,12 @@ Critério pré-registrado (docs/TREINO_VAST.md): borrado sobe ✓, limpo/confuso
 - FPs restantes (24) são majoritariamente nome/endereço lidos com erro no borrado (quase-PII) — over-redaction residual, listado no JSON
 - **Decisão: filtro v2 mantido.** Trade-off explícito: -0.004 de recall (ruído) vs -85 FPs de tarja (produto melhor, mais LGPD-friendly). O LoRA foi treinado e medido no harness sem esse filtro; o critério do LoRA ("FP não sobe") agora tem número: no base 109, no produto final 24.
 
+## 1d-contrato-4o-tipo — critério pré-registrado
+
+Ampliação do dataset PII: +30 contratos de prestação de serviço (nome, CPF, endereço, telefone, email — 10 por regime), n=60 → **n=90**. Critério ANTES do re-eval: (1) recall geral (n=90) ≥ 0.83 (não cai vs 0.8392 do n=60), (2) limpo segue 1.00, (3) FP de tarja < 40. Se recall cair → morte registrada e dataset revertido.
+
+**Resultado:** [preenchido após re-eval n=90]
+
 
 ## 2-detector-golpe (Computer use)
 

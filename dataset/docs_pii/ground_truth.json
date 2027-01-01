@@ -1914,5 +1914,815 @@
     ],
     "arquivo": "confuso_019_cnh.png",
     "regime": "confuso"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Gabriel Pinto"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "104.332.181-00"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Faria Lima, 66 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 91488-2535"
+      },
+      {
+        "tipo": "email",
+        "valor": "gabriel37@email.com"
+      }
+    ],
+    "arquivo": "limpo_020_contrato.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Beatriz Rocha"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "083.863.794-99"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua das Flores, 1555 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 93615-7924"
+      },
+      {
+        "tipo": "email",
+        "valor": "beatriz53@email.com"
+      }
+    ],
+    "arquivo": "limpo_021_contrato.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Ana Costa"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "511.615.594-34"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua das Flores, 1495 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 98527-9785"
+      },
+      {
+        "tipo": "email",
+        "valor": "ana25@email.com"
+      }
+    ],
+    "arquivo": "limpo_022_contrato.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Rafael Martins"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "495.931.034-06"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Paulista, 1752 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 94814-2654"
+      },
+      {
+        "tipo": "email",
+        "valor": "rafael58@email.com"
+      }
+    ],
+    "arquivo": "limpo_023_contrato.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Gabriel Pinto"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "525.534.192-44"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Brasil, 335 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 98573-7216"
+      },
+      {
+        "tipo": "email",
+        "valor": "gabriel44@email.com"
+      }
+    ],
+    "arquivo": "limpo_024_contrato.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Rafael Martins"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "350.305.641-60"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Brasil, 1871 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 96155-4483"
+      },
+      {
+        "tipo": "email",
+        "valor": "rafael93@email.com"
+      }
+    ],
+    "arquivo": "limpo_025_contrato.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "724.238.849-07"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Faria Lima, 1839 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 97543-6930"
+      },
+      {
+        "tipo": "email",
+        "valor": "bruno38@email.com"
+      }
+    ],
+    "arquivo": "limpo_026_contrato.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Fernanda Alves"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "101.226.916-79"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Faria Lima, 1221 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 98668-9669"
+      },
+      {
+        "tipo": "email",
+        "valor": "fernanda42@email.com"
+      }
+    ],
+    "arquivo": "limpo_027_contrato.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Gabriel Pinto"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "184.514.627-15"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua das Flores, 1954 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 95315-9201"
+      },
+      {
+        "tipo": "email",
+        "valor": "gabriel32@email.com"
+      }
+    ],
+    "arquivo": "limpo_028_contrato.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Camiladias"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "489.325.288-70"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua das Flores, 1227 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 96310-9005"
+      },
+      {
+        "tipo": "email",
+        "valor": "camiladias12@email.com"
+      }
+    ],
+    "arquivo": "limpo_029_contrato.png",
+    "regime": "limpo"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "430.391.171-22"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Augusta, 263 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 98787-3705"
+      },
+      {
+        "tipo": "email",
+        "valor": "bruno43@email.com"
+      }
+    ],
+    "arquivo": "borrado_020_contrato.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Rafael Martins"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "346.578.713-74"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Brasil, 132 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 96539-1344"
+      },
+      {
+        "tipo": "email",
+        "valor": "rafael85@email.com"
+      }
+    ],
+    "arquivo": "borrado_021_contrato.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Larissa Gomes"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "031.051.834-26"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua da Consolação, 439 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 99834-3167"
+      },
+      {
+        "tipo": "email",
+        "valor": "larissa83@email.com"
+      }
+    ],
+    "arquivo": "borrado_022_contrato.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Lucas Ferreira"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "311.656.670-45"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Paulista, 125 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 97596-6559"
+      },
+      {
+        "tipo": "email",
+        "valor": "lucas23@email.com"
+      }
+    ],
+    "arquivo": "borrado_023_contrato.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Lucas Ferreira"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "247.317.810-00"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua das Flores, 1985 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 92528-4872"
+      },
+      {
+        "tipo": "email",
+        "valor": "lucas31@email.com"
+      }
+    ],
+    "arquivo": "borrado_024_contrato.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "026.064.746-27"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua da Consolação, 318 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 94111-5861"
+      },
+      {
+        "tipo": "email",
+        "valor": "bruno37@email.com"
+      }
+    ],
+    "arquivo": "borrado_025_contrato.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Juliana Lima"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "009.788.208-94"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Paulista, 1744 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 94044-2122"
+      },
+      {
+        "tipo": "email",
+        "valor": "juliana86@email.com"
+      }
+    ],
+    "arquivo": "borrado_026_contrato.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "939.909.169-47"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Haddock Lobo, 1915 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 95272-4346"
+      },
+      {
+        "tipo": "email",
+        "valor": "bruno95@email.com"
+      }
+    ],
+    "arquivo": "borrado_027_contrato.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Gabriel Pinto"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "475.107.991-39"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Paulista, 1102 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 94492-9288"
+      },
+      {
+        "tipo": "email",
+        "valor": "gabriel43@email.com"
+      }
+    ],
+    "arquivo": "borrado_028_contrato.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Juliana Lima"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "427.849.808-04"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Oscar Freire, 1909 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 92697-3200"
+      },
+      {
+        "tipo": "email",
+        "valor": "juliana43@email.com"
+      }
+    ],
+    "arquivo": "borrado_029_contrato.png",
+    "regime": "borrado"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Carlos Souza"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "935.348.740-48"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Paulista, 1300 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 97939-5533"
+      },
+      {
+        "tipo": "email",
+        "valor": "carlos15@email.com"
+      }
+    ],
+    "arquivo": "confuso_020_contrato.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Carlos Souza"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "278.680.112-54"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua das Flores, 1710 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 97049-3426"
+      },
+      {
+        "tipo": "email",
+        "valor": "carlos65@email.com"
+      }
+    ],
+    "arquivo": "confuso_021_contrato.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Camiladias"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "053.315.869-96"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Augusta, 1896 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 94878-3662"
+      },
+      {
+        "tipo": "email",
+        "valor": "camiladias32@email.com"
+      }
+    ],
+    "arquivo": "confuso_022_contrato.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Bruno Carvalho"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "563.421.607-91"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Brasil, 409 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 98541-6728"
+      },
+      {
+        "tipo": "email",
+        "valor": "bruno49@email.com"
+      }
+    ],
+    "arquivo": "confuso_023_contrato.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Ana Costa"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "654.145.868-53"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Haddock Lobo, 1924 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 91452-2889"
+      },
+      {
+        "tipo": "email",
+        "valor": "ana43@email.com"
+      }
+    ],
+    "arquivo": "confuso_024_contrato.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Beatriz Rocha"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "655.698.169-92"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Brasil, 522 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 91727-8144"
+      },
+      {
+        "tipo": "email",
+        "valor": "beatriz10@email.com"
+      }
+    ],
+    "arquivo": "confuso_025_contrato.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Larissa Gomes"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "356.159.514-60"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Oscar Freire, 1366 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 97691-6344"
+      },
+      {
+        "tipo": "email",
+        "valor": "larissa61@email.com"
+      }
+    ],
+    "arquivo": "confuso_026_contrato.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Lucas Ferreira"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "629.946.804-16"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua Oscar Freire, 431 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 98043-6279"
+      },
+      {
+        "tipo": "email",
+        "valor": "lucas69@email.com"
+      }
+    ],
+    "arquivo": "confuso_027_contrato.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Fernanda Alves"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "214.895.134-34"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Av. Brasil, 1652 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 94262-3414"
+      },
+      {
+        "tipo": "email",
+        "valor": "fernanda13@email.com"
+      }
+    ],
+    "arquivo": "confuso_028_contrato.png",
+    "regime": "confuso"
+  },
+  {
+    "tipo_doc": "contrato",
+    "pii": [
+      {
+        "tipo": "nome",
+        "valor": "Maria Oliveira"
+      },
+      {
+        "tipo": "cpf",
+        "valor": "769.367.632-51"
+      },
+      {
+        "tipo": "endereco",
+        "valor": "Rua das Flores, 1829 - São Paulo/SP"
+      },
+      {
+        "tipo": "telefone",
+        "valor": "(11) 92746-7965"
+      },
+      {
+        "tipo": "email",
+        "valor": "maria38@email.com"
+      }
+    ],
+    "arquivo": "confuso_029_contrato.png",
+    "regime": "confuso"
   }
 ]
