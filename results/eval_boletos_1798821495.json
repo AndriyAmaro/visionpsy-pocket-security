@@ -1,0 +1,475 @@
+{
+  "n": 45,
+  "acuracia_veredito": 1.0,
+  "detectou_adulterados": 1.0,
+  "legitimos_ok": 1.0,
+  "latencia_media_s": 28.94,
+  "resultados": [
+    {
+      "arquivo": "legitimo_000.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 31.96
+    },
+    {
+      "arquivo": "legitimo_001.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 26.78
+    },
+    {
+      "arquivo": "legitimo_002.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 25.48
+    },
+    {
+      "arquivo": "legitimo_003.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 25.03
+    },
+    {
+      "arquivo": "legitimo_004.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 28.84
+    },
+    {
+      "arquivo": "legitimo_005.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 26.63
+    },
+    {
+      "arquivo": "legitimo_006.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 26.52
+    },
+    {
+      "arquivo": "legitimo_007.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 28.15
+    },
+    {
+      "arquivo": "legitimo_008.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 28.6
+    },
+    {
+      "arquivo": "legitimo_009.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 27.44
+    },
+    {
+      "arquivo": "legitimo_010.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 26.43
+    },
+    {
+      "arquivo": "legitimo_011.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 25.79
+    },
+    {
+      "arquivo": "legitimo_012.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 25.53
+    },
+    {
+      "arquivo": "legitimo_013.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 24.5
+    },
+    {
+      "arquivo": "legitimo_014.png",
+      "rotulo": "legitimo",
+      "veredito": "OK — confere",
+      "esperado_veredito": "OK",
+      "correto": true,
+      "divergencias": [],
+      "latencia_s": 26.75
+    },
+    {
+      "arquivo": "adulterado_000.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 25.2
+    },
+    {
+      "arquivo": "adulterado_001.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 25.07
+    },
+    {
+      "arquivo": "adulterado_002.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 29.69
+    },
+    {
+      "arquivo": "adulterado_003.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 33.0
+    },
+    {
+      "arquivo": "adulterado_004.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 38.24
+    },
+    {
+      "arquivo": "adulterado_005.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "cnpj",
+        "valor"
+      ],
+      "latencia_s": 33.96
+    },
+    {
+      "arquivo": "adulterado_006.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 33.47
+    },
+    {
+      "arquivo": "adulterado_007.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "cnpj"
+      ],
+      "latencia_s": 30.79
+    },
+    {
+      "arquivo": "adulterado_008.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 31.79
+    },
+    {
+      "arquivo": "adulterado_009.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 32.06
+    },
+    {
+      "arquivo": "adulterado_010.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 31.75
+    },
+    {
+      "arquivo": "adulterado_011.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "cnpj"
+      ],
+      "latencia_s": 28.1
+    },
+    {
+      "arquivo": "adulterado_012.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "valor"
+      ],
+      "latencia_s": 31.77
+    },
+    {
+      "arquivo": "adulterado_013.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "valor"
+      ],
+      "latencia_s": 27.37
+    },
+    {
+      "arquivo": "adulterado_014.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 32.39
+    },
+    {
+      "arquivo": "adulterado_codigo_000.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 53.39
+    },
+    {
+      "arquivo": "adulterado_codigo_001.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 25.05
+    },
+    {
+      "arquivo": "adulterado_codigo_002.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 28.14
+    },
+    {
+      "arquivo": "adulterado_codigo_003.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 27.21
+    },
+    {
+      "arquivo": "adulterado_codigo_004.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 26.52
+    },
+    {
+      "arquivo": "adulterado_codigo_005.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 25.04
+    },
+    {
+      "arquivo": "adulterado_codigo_006.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 25.16
+    },
+    {
+      "arquivo": "adulterado_codigo_007.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 26.17
+    },
+    {
+      "arquivo": "adulterado_codigo_008.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 25.21
+    },
+    {
+      "arquivo": "adulterado_codigo_009.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 36.06
+    },
+    {
+      "arquivo": "adulterado_codigo_010.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 25.15
+    },
+    {
+      "arquivo": "adulterado_codigo_011.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 26.74
+    },
+    {
+      "arquivo": "adulterado_codigo_012.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 27.91
+    },
+    {
+      "arquivo": "adulterado_codigo_013.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 27.41
+    },
+    {
+      "arquivo": "adulterado_codigo_014.png",
+      "rotulo": "adulterado",
+      "veredito": "DIVERGENTE — não pague, confirme no app do banco",
+      "esperado_veredito": "DIVERGENTE",
+      "correto": true,
+      "divergencias": [
+        "codigo_barras"
+      ],
+      "latencia_s": 27.93
+    }
+  ]
+}

@@ -92,11 +92,10 @@ O modelo (com LoRA) responde por +0.586 de recall sobre o harness puro — prova
 
 ## 6-boleto — confere boleto antes de pagar
 
-**Ampliação (caso difícil novo):** linha digitável FEBRABAN de 47 dígitos impressa no boleto, validada pelos 4 DVs módulo 11 (`linha_digitavel_valida` em `validadores.py`, testado em CI). Critério pré-registrado ANTES do re-eval n=45 (15 legítimos + 15 adulterados em CNPJ/valor + 15 adulterados SÓ no código de barras): acurácia do veredito deve seguir **1.000** — se o VLM não ler a linha direito, os adulterado_codigo escapam e entram na lista honesta de erros.
+**n=45 boletos sintéticos (15 legítimos + 15 adulterados em CNPJ/valor + 15 adulterados SÓ na linha digitável)** — eval `src/eval_boletos.py --n 45`:
 
-**n=30 boletos sintéticos (15 legítimos + 15 adulterados)** — eval `src/eval_boletos.py --n 30`:
-
-- Acurácia do veredito: **1.0** · adulterados → DIVERGENTE: **1.0** (15/15) · legítimos → OK: **1.0** (15/15)
-- Como pega: VLM lê beneficiário/CNPJ/valor/vencimento → dígito CNPJ módulo 11 (inválido = adulterado) + valor lido ≠ esperado → "DIVERGENTE — não pague"
-- Latência média: 32.34s/foto (RTX 4050 6GB compartilhada)
-- Nota honesta: a primeira rodada (0.933) tinha 2 rótulos errados no gerador (imagem não adulterada, rótulo "adulterado"); o detector acertou os 2 — o bug foi corrigido no gerador e o re-eval deu 1.000. Registrado aqui porque o júri lê a trilha.
+- Acurácia do veredito: **1.0** · adulterados → DIVERGENTE: **1.0** (30/30, incl. **15/15 adulterados só no código de barras** pegos pelo DV FEBRABAN) · legítimos → OK: **1.0** (15/15)
+- Como pega: VLM lê beneficiário/CNPJ/valor/vencimento/linha digitável → dígito CNPJ módulo 11 + **4 DVs da linha digitável de 47 dígitos (módulo 11)** + valor lido ≠ esperado → "DIVERGENTE — não pague"
+- Latência média: 28.94s/foto (RTX 4050 6GB compartilhada)
+- Caso difícil provado: boleto com CNPJ e valor certos mas código de barras adulterado → DV inválido → não pague. O determinístico pega o que o modelo poderia deixar passar.
+- Nota honesta: rodada anterior (n=30, antes da linha digitável) teve 2 rótulos errados no gerador; corrigido e re-eval deu 1.000. Trilha no git.
