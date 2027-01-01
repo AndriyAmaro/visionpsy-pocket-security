@@ -1,9 +1,11 @@
 #!/bin/bash
 # VisionPsy — "Segurança no bolso sem nuvem"
-# Um comando: sobe o servidor local e roda a demo nos 3 exemplos oficiais.
+# ./run.sh        -> demo nos 3 pilares + avaliação completa (mais lenta)
+# ./run.sh demo   -> só a demo rápida (~2 min), sem evals — ideal pro júri ver o produto primeiro
 # Requisito: llama-server instalado, modelo em models/, Python com uv.
 set -e
 cd "$(dirname "$0")"
+MODE="${1:-full}"
 
 MODELS_DIR="models"
 PORT=8080
@@ -40,12 +42,17 @@ echo ""
 echo "=== 3b. Demo konfer boleto: confere valor/CNPJ/vencimento antes de pagar ==="
 uv run --with opencv-python-headless --with numpy --with pillow python3 src/boleto_check.py dataset/docs_pii/limpo_000_boleto.png --esperado-valor "R$ 150,00"
 
-echo ""
-echo "=== 4. Avaliação completa (90 docs PII + 240 golpes + 45 boletos + latência) ==="
-uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval.py --n 90
-uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval_golpes.py --n 240
-uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval_boletos.py --n 45
-uv run --with opencv-python-headless --with numpy --with pillow python3 src/medir_latencia.py
+if [ "$MODE" != "demo" ]; then
+  echo ""
+  echo "=== 4. Avaliação completa (90 docs PII + 240 golpes + 45 boletos + latência) ==="
+  uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval.py --n 90
+  uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval_golpes.py --n 240
+  uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval_boletos.py --n 45
+  uv run --with opencv-python-headless --with numpy --with pillow python3 src/medir_latencia.py
+else
+  echo ""
+  echo "Modo demo: pulando evals. Para a avaliação completa: ./run.sh"
+fi
 
 echo ""
 echo "Resultados em results/ e imagens tarjadas em outputs/"
