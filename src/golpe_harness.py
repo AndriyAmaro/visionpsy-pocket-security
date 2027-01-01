@@ -191,12 +191,22 @@ def detectar_golpe(screenshot_path: str, w_texto: float = 0.6, w_vlm: float = 0.
         pass
     if qr_dados:
         texto_qr = " ".join(qr_dados)
-        if re.search(r"(pix|pag|pagamento|boleto|cobran[cç]|http)", texto + " " + texto_qr, re.I):
+        # QR só pesa se houver sinal de fraude: urgência/suporte falso no texto OU domínio suspeito no payload
+        sinal_fraude_texto = bool(re.search(r"(urgente|24h|bloqueio|suspens|perdeu|perder|imediato|agora|expira|em minutos|suporte|atendente|acesso suspeito|confirme seu|codigo|sms)", texto, re.I))
+        dominio_suspeito = False
+        for dom in extrair_dominios(texto_qr):
+            ul = url_lexico(dom)
+            nome_dom = dom.split(".")[0].lower()
+            lev_banco = any(0 < levenshtein(nome_dom, b.split(".")[0].lower()) <= 2 for b in BANCOS_REAIS)
+            if ul["score"] > 0 or lev_banco:
+                dominio_suspeito = True
+        if sinal_fraude_texto or dominio_suspeito:
             st["score"] = min(st["score"] + 0.35, 1.0)
-            st["evidencias"].append({"tipo": "qr_pagamento", "trecho": texto_qr[:80], "peso": 0.35,
-                                      "nota": f"QR na imagem + pedido de pagamento (decodado: {texto_qr[:60]})"})
+            st["evidencias"].append({"tipo": "qr_fraude", "trecho": texto_qr[:80], "peso": 0.35,
+                                      "nota": f"QR na imagem + {'urgencia/fraude no texto' if sinal_fraude_texto else 'dominio suspeito no QR'} (payload: {texto_qr[:60]})"})
         else:
-            st["evidencias"].append({"tipo": "qr_presente", "trecho": texto_qr[:60], "peso": 0.0})
+            st["evidencias"].append({"tipo": "qr_presente", "trecho": texto_qr[:60], "peso": 0.0,
+                                      "nota": "QR legitimo (sem sinal de fraude) — não pesa"})
     r = chat(screenshot_path, PROMPT_GOLPE, max_tokens=500)
     js = extrair_json(r["conteudo"])
     nivel_vlm = js.get("nivel", "nao_sei") if js else "nao_sei"

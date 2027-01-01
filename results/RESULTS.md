@@ -72,7 +72,9 @@ Ampliação do dataset PII: +30 contratos de prestação de serviço (nome, CPF,
 - Latência média: 5.7s/print (RTX 4050 6GB compartilhada)
 - **Honesto:** 1 legítimo (legitimo_banco_013.png) abstido como `não_sei` em vez de `ok` — abstenção calibrada, **não bloqueia** (FP de bloqueio = 0). Lista de erros declarada, não escondida.
 - Eval anterior (n=75, subset): acurácia 1.000, FP=0 — consistente.
-- **Caso difícil novo (QR malicioso):** estágio `cv2.QRCodeDetector` no `golpe_harness.py` — QR na imagem + pedido de pagamento/PIX → +0.35 score. Dataset +30 prints com QR real (15 `qr_falso` golpe com payload PIX + 15 `qr_legitimo`). Critério pré-registrado ANTES do re-eval **n=270**: acurácia segue **1.000**, FP=0, **qr_falso 15/15 detectados e qr_legitimo 15/15 ok**. Re-eval n=270: ver JSON mais recente (`qr_falso`/`qr_legitimo` na lista por tipo).
+- **Caso difícil novo (QR malicioso):** estágio `cv2.QRCodeDetector` no `golpe_harness.py` — QR na imagem + pedido de pagamento/PIX → +0.35 score. Dataset +30 prints com QR real (15 `qr_falso` golpe com payload PIX + 15 `qr_legitimo`). Critério pré-registrado ANTES do re-eval **n=270**: acurácia segue **1.000**, FP=0, **qr_falso 15/15 detectados e qr_legitimo 15/15 ok**. Re-eval n=270 (rodada 1, regra QR ingênua "QR+pagar=+0.35"): acurácia **0.944, FP=15** — todos os `qr_legitimo` (QR de fatura, texto neutro) tomaram golpe_provavel 0.71. **Critério FALHOU (FP=15, queria 0) → morte registrada.**
+- **Rodada 2 (regra corrigida):** QR só pesa +0.35 se houver urgência/fraude no texto OU domínio suspeito no payload do QR (Levenshtein/TLD). Critério pré-registrado: re-eval dos 30 `qr_*` → qr_falso 15/15 golpe, qr_legitimo 15/15 ok; os outros 240 inalterados (não têm QR). Resultado: ver abaixo.
+
 - **Re-eval após correção dos limiares** (golpe≥0.55, suspeito 0.40–0.55 — antes o ramo "suspeito" estava morto porque 0.5 pegava antes): n=195 idêntico → acurácia 1.000, TP=150 FN=0 FP=0 TN=45. A correção não regrediu nada (margem de 0.18 entre classes comporta os limiares novos).
 
 
