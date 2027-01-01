@@ -57,7 +57,7 @@ git clone https://github.com/AndriyAmaro/visionpsy-pocket-security.git && cd vis
 
 ## Community Reach
 
-Public post with real testers (BR security/golpe communities), anonymized screenshots only: see `docs/COMMUNITY_REACH_POST.md`. Tester count and feedback are logged in this repo's issues/Discussions when available.
+Public post with real testers (BR security/golpe communities — r/golpes, WhatsApp/Telegram groups), anonymized screenshots only: see `docs/COMMUNITY_REACH_POST.md`. Metrics logged for the judges (community prizes reward real use, not just signups): number of testers, % who came back / gave feedback, links to the public post — recorded in this repo's issues/Discussions after posting (docs/PLANO_JANELA.md).
 
 ---
 Built by Andri Amaro with the help of an AI coding agent. Apache 2.0.

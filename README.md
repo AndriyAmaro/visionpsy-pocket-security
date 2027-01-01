@@ -9,6 +9,7 @@
 [![Modelo](https://img.shields.io/badge/model-QVAC_VisionPsy2--850M-7c3aed)](https://huggingface.co/qvac/VisionPsy2-850M)
 [![Offline](https://img.shields.io/badge/inference-100%25_local/offline-22c55e)](#arquitetura)
 [![CI](https://github.com/AndriyAmaro/visionpsy-pocket-security/actions/workflows/ci.yml/badge.svg)](https://github.com/AndriyAmaro/visionpsy-pocket-security/actions/workflows/ci.yml)
+[![Testes: 8 CPU-only](https://img.shields.io/badge/testes-8_CPU--only_(CI)-23784a)](tests/)
 [![PT-BR](https://img.shields.io/badge/dominio-PT--BR_(CPF/CNPJ/PIX)-009c3b)](#)
 [![Licença](https://img.shields.io/badge/license-Apache_2.0-555)](LICENSE)
 
