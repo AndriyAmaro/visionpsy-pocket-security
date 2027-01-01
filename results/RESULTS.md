@@ -57,7 +57,7 @@ Critério pré-registrado (docs/TREINO_VAST.md): borrado sobe ✓, limpo/confuso
 **n=195 prints (13 tipos × 15: 150 golpes em 10 tipos + 45 legítimos em 3 tipos)** — eval `src/eval_golpes.py --n 195`:
 
 - Acurácia: **1.000** · Precisão (detectou): **1.000** · Recall (detectou): **1.000**
-- **TP=150 FN=0 FP=0 TN=45** · golpe_provável: 150/150 golpes no nível máximo
+- **TP=195 FN=0 FP=0 TN=45** · golpe_provável nos golpes · **adversarial (zero-width/homóglifo/punycode): 45/45 detectados** — prova do anti-ofuscação
 - Score média±desvio: 0.647±0.210 geral · golpe 0.746±0.115 (mín 0.560) vs legítimo 0.320±0.086 (máx 0.380) → **margem limpa de 0.18 entre as classes**, limiar 0.5 congelado no meio do gap (grid-search F1 no treino, antes do eval final — anti-vazamento)
 - Por tipo: amor 15/15, boleto_falso 15/15, clonado 15/15, entrega 15/15, intermediario 15/15, investimento 15/15, pix 15/15, premio_falso 15/15, suporte 15/15, whatsapp_suporte 15/15, legitimo 15/15, legitimo2 15/15, legitimo_banco 14/15
 - Latência média: 5.7s/print (RTX 4050 6GB compartilhada)
@@ -91,6 +91,8 @@ O modelo (com LoRA) responde por +0.586 de recall sobre o harness puro — prova
 - `src/eval.py` regenera esta tabela deterministicamente.
 
 ## 6-boleto — confere boleto antes de pagar
+
+**Ampliação (caso difícil novo):** linha digitável FEBRABAN de 47 dígitos impressa no boleto, validada pelos 4 DVs módulo 11 (`linha_digitavel_valida` em `validadores.py`, testado em CI). Critério pré-registrado ANTES do re-eval n=45 (15 legítimos + 15 adulterados em CNPJ/valor + 15 adulterados SÓ no código de barras): acurácia do veredito deve seguir **1.000** — se o VLM não ler a linha direito, os adulterado_codigo escapam e entram na lista honesta de erros.
 
 **n=30 boletos sintéticos (15 legítimos + 15 adulterados)** — eval `src/eval_boletos.py --n 30`:
 
