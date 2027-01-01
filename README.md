@@ -98,7 +98,7 @@ O VLM é os olhos; o harness determinístico é o cérebro que decide e para. Ca
 
 ```
 models/            # GGUF Q4 + mmproj (setup.sh baixa do HF)
-dataset/           # sintético BR (docs_pii 60 + golpes 195 + treino_borrado 300), seed=42
+dataset/           # sintético BR (docs_pii 90 + golpes 240 + boletos 45 + treino_borrado 300), seed=42
 src/
   vlm_client.py    # cliente llama-server, prompts JSON
   preprocess.py    # crop/CLAHE/bg-removal/tiling

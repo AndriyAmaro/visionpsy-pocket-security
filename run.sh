@@ -41,10 +41,10 @@ echo "=== 3b. Demo konfer boleto: confere valor/CNPJ/vencimento antes de pagar =
 uv run --with opencv-python-headless --with numpy --with pillow python3 src/boleto_check.py dataset/docs_pii/limpo_000_boleto.png --esperado-valor "R$ 150,00"
 
 echo ""
-echo "=== 4. Avaliação completa (60 docs PII + 195 golpes + 30 boletos + latência) ==="
-uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval.py --n 60
-uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval_golpes.py --n 195
-uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval_boletos.py --n 30
+echo "=== 4. Avaliação completa (90 docs PII + 240 golpes + 45 boletos + latência) ==="
+uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval.py --n 90
+uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval_golpes.py --n 240
+uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval_boletos.py --n 45
 uv run --with opencv-python-headless --with numpy --with pillow python3 src/medir_latencia.py
 
 echo ""
