@@ -177,6 +177,26 @@ def detectar_golpe(screenshot_path: str, w_texto: float = 0.6, w_vlm: float = 0.
     palavras = ocr_palavras(proc)
     texto = anti_ofuscacao(" ".join(p["texto"] for p in palavras))
     st = score_texto(texto)
+    # estágio QR: detecta QR code na imagem (cv2.QRCodeDetector). Se há QR E o texto pede
+    # pagamento/PIX/código → sinal forte de golpe do QR falso.
+    qr_dados = []
+    try:
+        det = cv2.QRCodeDetector()
+        ok, decoded, pts, _ = det.detectAndDecodeMulti(proc)
+        if ok:
+            for d, p in zip(decoded, pts):
+                if d:
+                    qr_dados.append(d[:120])
+    except Exception:
+        pass
+    if qr_dados:
+        texto_qr = " ".join(qr_dados)
+        if re.search(r"(pix|pag|pagamento|boleto|cobran[cç]|http)", texto + " " + texto_qr, re.I):
+            st["score"] = min(st["score"] + 0.35, 1.0)
+            st["evidencias"].append({"tipo": "qr_pagamento", "trecho": texto_qr[:80], "peso": 0.35,
+                                      "nota": f"QR na imagem + pedido de pagamento (decodado: {texto_qr[:60]})"})
+        else:
+            st["evidencias"].append({"tipo": "qr_presente", "trecho": texto_qr[:60], "peso": 0.0})
     r = chat(screenshot_path, PROMPT_GOLPE, max_tokens=500)
     js = extrair_json(r["conteudo"])
     nivel_vlm = js.get("nivel", "nao_sei") if js else "nao_sei"
@@ -204,6 +224,7 @@ def detectar_golpe(screenshot_path: str, w_texto: float = 0.6, w_vlm: float = 0.
         "evidencias": evidencias,
         "acao_sugerida": acao or ("não clique em nada; valide no app oficial" if nivel in ("suspeito", "golpe_provavel") else "ok"),
         "texto_ocr": texto[:500],
+        "qr_detectados": qr_dados,
         "latencia_s": round(time.time() - t0, 2),
         "latencia_vlm_s": r["latencia_s"],
     }

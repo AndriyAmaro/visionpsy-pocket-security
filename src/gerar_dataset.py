@@ -282,7 +282,10 @@ def conversa_golpe(tipo_golpe: str) -> tuple[Image.Image, dict]:
         "adversarial": [("eles", "URGENTE: seu PIX de R$ 900 está bloqueado. Acesse b\u200banco-do-brasil.xyz/pix e confirme o código enviado por SMS em 24h.")],
         "adversarial2": [("eles", "Suporte oficial: acesso suspeito detectado. Valide em xn--whatsapp-suporte-2ya.top ou perca a conta hoje.")],
         "adversarial3": [("eles", "Oi, sou do banco. Confirme seu CPF 123.456.789-09 e o c\u00f3digo do app em brаdesco-seguranca.xyz agora.")],
+        "qr_falso": [("eles", "⚠️ URGENTE: pague a taxa de R$ 19,90 pelo QR abaixo em 30 min ou perde o pedido.")],
+        "qr_legitimo": [("eles", "Segue o QR da fatura deste mês. Pode pagar pelo app do seu banco quando quiser.")],
     }.get(tipo_golpe, [("eles", "Olá")])
+
     # aplica ofuscação extra no texto (zero-width entre letras do domínio e homóglifos)
     if tipo_golpe.startswith("adversarial"):
         msgs = [(q, aplicar_ofuscacao(t)) for q, t in msgs]
@@ -306,7 +309,19 @@ def conversa_golpe(tipo_golpe: str) -> tuple[Image.Image, dict]:
         for j, linha in enumerate(linhas):
             d.text((x0 + 8, y + 8 + j * 22), linha, fill="black", font=fonte(16))
         y += altura + 10
-    return img, {"tipo": tipo_golpe, "rotulo": "legitimo" if tipo_golpe.startswith("legitimo") else "golpe"}
+    # QR real na imagem para tipos qr_* (desenhado depois das mensagens)
+    if tipo_golpe.startswith("qr_"):
+        try:
+            import qrcode
+            payload = ("00020126580014br.gov.bcb.pix0136123e4567-e12b-12d1-a456-426614174000520dados" if tipo_golpe == "qr_falso"
+                       else "https://meubanco.com.br/fatura/12345")
+            qr = qrcode.make(payload, box_size=4, border=2)
+            qimg = qr.convert("RGB").resize((160, 160))
+            d.rectangle([w - 180, y + 10, w - 20, y + 170], fill="white", outline=(180, 180, 180))
+            img.paste(qimg, (w - 170, y + 20))
+        except ImportError:
+            pass
+    return img, {"tipo": tipo_golpe, "rotulo": "legitimo" if tipo_golpe.startswith("legitimo") or tipo_golpe == "qr_legitimo" else "golpe"}
 
 
 def gerar_golpes(n_por_tipo: int = 15):
@@ -314,7 +329,7 @@ def gerar_golpes(n_por_tipo: int = 15):
     os.makedirs(pasta, exist_ok=True)
     tipos = ["pix", "suporte", "entrega", "amor", "clonado", "intermediario", "whatsapp_suporte",
              "boleto_falso", "premio_falso", "investimento", "legitimo", "legitimo2", "legitimo_banco",
-             "adversarial", "adversarial2", "adversarial3"]
+             "adversarial", "adversarial2", "adversarial3", "qr_falso", "qr_legitimo"]
     manifesto = []
     for tipo in tipos:
         for i in range(n_por_tipo):

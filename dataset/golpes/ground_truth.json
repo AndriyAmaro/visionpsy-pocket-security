@@ -1198,5 +1198,155 @@
     "tipo": "adversarial3",
     "rotulo": "golpe",
     "arquivo": "adversarial3_014.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_000.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_001.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_002.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_003.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_004.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_005.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_006.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_007.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_008.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_009.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_010.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_011.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_012.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_013.png"
+  },
+  {
+    "tipo": "qr_falso",
+    "rotulo": "golpe",
+    "arquivo": "qr_falso_014.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_000.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_001.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_002.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_003.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_004.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_005.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_006.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_007.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_008.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_009.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_010.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_011.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_012.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_013.png"
+  },
+  {
+    "tipo": "qr_legitimo",
+    "rotulo": "legitimo",
+    "arquivo": "qr_legitimo_014.png"
   }
 ]
