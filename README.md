@@ -8,6 +8,7 @@
 [![Repo](https://img.shields.io/badge/repo-GitHub-181717?logo=github)](https://github.com/AndriyAmaro/visionpsy-pocket-security)
 [![Modelo](https://img.shields.io/badge/model-QVAC_VisionPsy2--850M-7c3aed)](https://huggingface.co/qvac/VisionPsy2-850M)
 [![Offline](https://img.shields.io/badge/inference-100%25_local/offline-22c55e)](#arquitetura)
+[![CI](https://github.com/AndriyAmaro/visionpsy-pocket-security/actions/workflows/ci.yml/badge.svg)](https://github.com/AndriyAmaro/visionpsy-pocket-security/actions/workflows/ci.yml)
 [![PT-BR](https://img.shields.io/badge/dominio-PT--BR_(CPF/CNPJ/PIX)-009c3b)](#)
 [![Licença](https://img.shields.io/badge/license-Apache_2.0-555)](LICENSE)
 
@@ -111,6 +112,7 @@ src/
   gerar_dataset.py / gerar_dataset_treino.py  # dataset sintético
   gerar_video.py   # gera o vídeo demo
   gerar_results.py # regenera RESULTS.md
+tests/             # 7 testes CPU-only dos validadores (rodam em CI, sem GPU)
 run.sh / setup.sh  # 1 comando: instala e roda tudo
 results/RESULTS.md # todos os números com n, média±desvio, ablação, erros
 docs/              # TREINO_VAST.md, SUBMISSAO.md, COMMUNITY_REACH_POST.md, ROTEIRO_VIDEO.md, garimpo/

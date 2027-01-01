@@ -1,0 +1,10 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Roda testes dos validadores (CPU, sem GPU)
+        run: uv run --with pytest python3 -m pytest tests/ -q
