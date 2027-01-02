@@ -1,7 +1,7 @@
 """
 Merge do LoRA (adapter_out/) no modelo base qvac/VisionPsy2-850M e export GGUF Q4_K_M.
 Roda na Vast.ai (RTX 4090): python merge_lora_gguf.py
-Saída: /root/modelo_merge (HF bf16 mergeado) → llama.cpp convert → VisionPsy2-850M-q4_k_m-imat-LORA.gguf
+Saída: /root/modelo_merge (HF bf16 mergeado) → convert_hf_to_gguf f16 → llama-quantize Q4_K_M → /root/VisionPsy2-850M-q4_k_m-LORA.gguf
 """
 import os, sys, torch
 from transformers import AutoModelForImageTextToText, AutoProcessor
@@ -24,13 +24,18 @@ def main():
     proc.save_pretrained(OUT_HF)
     print("HF mergeado salvo em", OUT_HF, flush=True)
 
-    # converte pra GGUF Q4_K_M via llama.cpp
+    # converte pra GGUF f16 e quantiza pra Q4_K_M (llama.cpp novo: convert só sai f16/q8_0; Q4_K_M vai no llama-quantize)
     import subprocess
     conv = "/root/llama.cpp/convert_hf_to_gguf.py"
-    r = subprocess.run([sys.executable, conv, OUT_HF, "--outfile", OUT_GGUF, "--outtype", "q4_k_m"],
+    f16 = "/root/model-f16.gguf"
+    r = subprocess.run([sys.executable, conv, OUT_HF, "--outfile", f16, "--outtype", "f16"],
                        capture_output=True, text=True)
     print(r.stdout[-2000:])
     print(r.stderr[-2000:])
+    q = subprocess.run(["/root/llama.cpp/build-cpu/bin/llama-quantize", f16, OUT_GGUF, "Q4_K_M"],
+                       capture_output=True, text=True)
+    print(q.stdout[-1500:])
+    print(q.stderr[-1500:])
     if os.path.exists(OUT_GGUF):
         print("GGUF LoRA gerado:", OUT_GGUF, os.path.getsize(OUT_GGUF) / 1e6, "MB")
     # mmproj também precisa: copia do base GGUF original

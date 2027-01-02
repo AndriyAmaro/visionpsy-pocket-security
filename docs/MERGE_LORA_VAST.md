@@ -19,12 +19,16 @@ uv pip install --python /root/venv/bin/python torch transformers peft accelerate
 # llama.cpp só pro convert:
 git clone --depth 1 https://github.com/ggerganov/llama.cpp /root/llama.cpp
 uv pip install --python /root/venv/bin/python -q -r /root/llama.cpp/requirements.txt
-# 4. copia adapter do repo local (scp) e roda o merge:
-scp -P <PORT> -r adapter_out/ root@<HOST>:/root/adapter_out
-/root/venv/bin/python /root/merge_lora_gguf.py   # baixa base HF, mergeia, converte Q4_K_M
-# 5. baixa o GGUF de volta e publica no release:
-scp -P <PORT> root@<HOST>:/root/VisionPsy2-850M-q4_k_m-imat-LORA.gguf ./models/
-gh release upload v0.2-lora models/VisionPsy2-850M-q4_k_m-imat-LORA.gguf
+# 4. clona o repo (vem adapter_out/ público) e roda o merge:
+git clone --depth 1 https://github.com/AndriyAmaro/visionpsy-pocket-security /root/repo
+cp -r /root/repo/adapter_out /root/adapter_out
+# build CPU-only só pro llama-quantize (quantização é CPU; nvcc 12.0 do ubuntu 24.04 quebra com gcc 13 — não precisa de CUDA aqui):
+cmake -S /root/llama.cpp -B /root/llama.cpp/build-cpu -G Ninja -DGGML_CUDA=OFF && cmake --build /root/llama.cpp/build-cpu --target llama-quantize -j 8
+/root/venv/bin/python /root/repo/src/merge_lora_gguf.py   # baixa base HF, mergeia, converte f16 → llama-quantize Q4_K_M
+# 5. baixa o GGUF de volta, re-eval LOCAL (RTX 4050) contra o critério do RESULTS §7, e publica no release:
+scp -P <PORT> root@<HOST>:/root/VisionPsy2-850M-q4_k_m-LORA.gguf ./models/
+# eval local: llama-server com o GGUF mergeado na 8080 + src/eval.py --n 60 (critério pré-registrado: recall≥0.90, limpo=1.00, borrado≥0.80, FP≤40)
+gh release upload v0.2-lora models/VisionPsy2-850M-q4_k_m-LORA.gguf   # só se o critério passar
 # 6. destrói
 vastai destroy instances -y <INSTANCE_ID>
 ```
