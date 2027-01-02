@@ -44,9 +44,9 @@ uv run --with opencv-python-headless --with numpy --with pillow python3 src/bole
 
 if [ "$MODE" != "demo" ]; then
   echo ""
-  echo "=== 4. Avaliação completa (90 docs PII + 240 golpes + 45 boletos + latência) ==="
+  echo "=== 4. Avaliação completa (90 docs PII + 270 golpes + 45 boletos + latência) ==="
   uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval.py --n 90
-  uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval_golpes.py --n 240
+  uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval_golpes.py --n 270
   uv run --with opencv-python-headless --with numpy --with pillow python3 src/eval_boletos.py --n 45
   uv run --with opencv-python-headless --with numpy --with pillow python3 src/medir_latencia.py
 else

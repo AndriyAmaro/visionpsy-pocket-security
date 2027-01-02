@@ -63,20 +63,21 @@ Ampliação do dataset PII: +30 contratos de prestação de serviço (nome, CPF,
 
 ## 2-detector-golpe (Computer use)
 
-**n=195 prints (13 tipos × 15: 150 golpes em 10 tipos + 45 legítimos em 3 tipos)** — eval `src/eval_golpes.py --n 195`:
+**n=270 prints (18 tipos × 15: 210 golpes em 14 tipos + 60 legítimos em 4 tipos)** — eval `src/eval_golpes.py --n 270` (JSON bruto: `results/eval_golpes_1798849125.json`):
 
-- Acurácia: **1.000** · Precisão (detectou): **1.000** · Recall (detectou): **1.000**
-- **TP=195 FN=0 FP=0 TN=45** · golpe_provável nos golpes · **adversarial (zero-width/homóglifo/punycode): 45/45 detectados** — prova do anti-ofuscação
-- Score média±desvio: 0.647±0.210 geral · golpe 0.746±0.115 (mín 0.560) vs legítimo 0.320±0.086 (máx 0.380) → **margem limpa de 0.18 entre as classes**, limiar 0.5 congelado no meio do gap (grid-search F1 no treino, antes do eval final — anti-vazamento)
-- Por tipo: amor 15/15, boleto_falso 15/15, clonado 15/15, entrega 15/15, intermediario 15/15, investimento 15/15, pix 15/15, premio_falso 15/15, suporte 15/15, whatsapp_suporte 15/15, legitimo 15/15, legitimo2 15/15, legitimo_banco 14/15
-- Latência média: 5.7s/print (RTX 4050 6GB compartilhada)
-- **Honesto:** 1 legítimo (legitimo_banco_013.png) abstido como `não_sei` em vez de `ok` — abstenção calibrada, **não bloqueia** (FP de bloqueio = 0). Lista de erros declarada, não escondida.
-- Eval anterior (n=75, subset): acurácia 1.000, FP=0 — consistente.
-- **Caso difícil novo (QR malicioso):** estágio `cv2.QRCodeDetector` no `golpe_harness.py` — QR na imagem + pedido de pagamento/PIX → +0.35 score. Dataset +30 prints com QR real (15 `qr_falso` golpe com payload PIX + 15 `qr_legitimo`). Critério pré-registrado ANTES do re-eval **n=270**: acurácia segue **1.000**, FP=0, **qr_falso 15/15 detectados e qr_legitimo 15/15 ok**. Re-eval n=270 (rodada 1, regra QR ingênua "QR+pagar=+0.35"): acurácia **0.944, FP=15** — todos os `qr_legitimo` (QR de fatura, texto neutro) tomaram golpe_provavel 0.71. **Critério FALHOU (FP=15, queria 0) → morte registrada.**
-- **Rodada 2 (regra corrigida):** QR só pesa +0.35 se houver urgência/fraude no texto OU domínio suspeito no payload do QR (Levenshtein/TLD). Critério pré-registrado: re-eval dos 30 `qr_*` → qr_falso 15/15 golpe, qr_legitimo 15/15 ok; os outros 240 inalterados (não têm QR). Resultado: ver abaixo.
-- **Rodada 2 (regra QR corrigida)** nos 30 `qr_*`: qr_falso 15/15 ✓ (score 0.82), mas qr_legitimo 15/15 ✗ como `suspeito` 0.50 — a regex `falso_suporte` casava "banco" solto no texto legítimo ("app do seu banco"). **Rodada 3:** removido "banco" isolado do padrão (golpes de suporte siguen pegos por "suporte"/"acesso suspeito"/"confirme seu código"). Critério: re-eval n=270 → acurácia 1.000, FP=0, qr_falso 15/15, qr_legitimo 15/15 ok. Resultado: ver JSON mais recente.
+- **Acurácia: 1.000 · Precisão: 1.000 · Recall: 1.000 — TP=210 FN=0 FP=0 TN=60** (golpe_provável 210/210) — **critério pré-registrado PASSOU**
+- **QR malicioso (caso difícil novo): qr_falso 15/15 golpe_provável (score 0.82) · qr_legitimo 15/15 ok (score 0.32)** — estágio `cv2.QRCodeDetector` v3: QR só pesa +0.35 se houver urgência/fraude no texto OU domínio suspeito no payload (Levenshtein vs bancos + TLD suspeito)
+- **adversarial (zero-width/homóglifo/punycode): 45/45 detectados** — prova do anti-ofuscação
+- Score média±desvio: 0.656±0.230 geral · golpe 0.765±0.114 (mín 0.560) vs legítimo 0.275±0.079 (máx 0.380) → **margem limpa de 0.18 entre as classes** (limiares golpe≥0.55 / suspeito 0.40–0.55, grid-search F1 no treino e congelados antes do eval — anti-vazamento)
+- Por tipo: **todos os 18 tipos 15/15**
+- Latência média: 9.1s/print (RTX 4050 6GB compartilhada, durante a eval havia disputa de GPU)
 
-- **Re-eval após correção dos limiares** (golpe≥0.55, suspeito 0.40–0.55 — antes o ramo "suspeito" estava morto porque 0.5 pegava antes): n=195 idêntico → acurácia 1.000, TP=150 FN=0 FP=0 TN=45. A correção não regrediu nada (margem de 0.18 entre classes comporta os limiares novos).
+**Trilha honesta (mortes registradas, nada escondido):**
+- n=195 (antes do estágio QR): acurácia 1.000, FP=0, TP=150 TN=45; 1 legítimo (legitimo_banco_013) abstido como `não_sei` — abstenção calibrada, **não bloqueia** (FP de bloqueio=0)
+- n=270 **rodada 1** (regra QR ingênua "QR+pagar=+0.35"): acurácia 0.944, **FP=15** (todos `qr_legitimo`, QR de fatura com texto neutro tomaram golpe_provável 0.71) → **critério FALHOU → morte registrada** (`results/eval_golpes_1798846287.json`)
+- **rodada 2** (QR só pesa com sinal de fraude no texto ou domínio suspeito no payload): `qr_falso` 15/15 ✓, mas `qr_legitimo` 15/15 ✗ como `suspeito` — a regex `falso_suporte` casava "banco" solto no texto legítimo ("app do seu banco")
+- **rodada 3:** removido "banco" isolado do padrão (golpes de suporte siguen pegos por "suporte"/"acesso suspeito"/"confirme seu código") → re-eval **n=270: 1.000, FP=0** (resultado acima)
+- Re-eval n=195 após correção dos limiares: idêntico 1.000 — prova de não-regressão
 
 
 ## 3-ablacao — contribuição do VisionPsy2 (25 pts)

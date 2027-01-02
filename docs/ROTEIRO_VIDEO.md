@@ -21,7 +21,7 @@
 - Fala: "Antes de clicar, o agente para e mostra a evidência. Nunca um veredito absoluto — se não sabe, diz 'não sei'."
 
 ## 90–120s: número-veredito + ablação + repo
-- Tela do RESULTS.md: recall PII 0.922±0.215 com LoRA (n=60; borrado 0.64→0.87) vs 0.843 base; detector 100% FP=0 com n=195
+- Tela do RESULTS.md: recall PII 0.922±0.215 com LoRA (n=60; borrado 0.64→0.87) vs 0.843 base; detector 100% FP=0 com n=270
 - Tabela ablação: completo+LoRA 0.922 vs sem VLM 0.336 (n=60) — prova os 25 pontos de contribuição do VisionPsy2
 - Fala: "Tudo roda local, offline, um comando. O código tá no repo público."
 - Fecha: modelo + comando ./run.sh na tela

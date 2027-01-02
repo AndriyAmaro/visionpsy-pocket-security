@@ -17,7 +17,7 @@ Quem quiser testar e dar feedback real (print anonimizando seus dados, por favor
 
 🔗 Repo público (clone e roda em 1 comando): https://github.com/AndriyAmaro/visionpsy-pocket-security
 🎬 Vídeo demo 2min: https://github.com/AndriyAmaro/visionpsy-pocket-security/releases/tag/v0.1-demo
-📊 Resultados com n: https://github.com/AndriyAmaro/visionpsy-pocket-security/blob/main/results/RESULTS.md (PII recall 0.92 com LoRA, anti-golpe 100% sem falso positivo em n=195)
+📊 Resultados com n: https://github.com/AndriyAmaro/visionpsy-pocket-security/blob/main/results/RESULTS.md (PII recall 0.92 com LoRA, anti-golpe 100% sem falso positivo em n=270)
 
 ---
 

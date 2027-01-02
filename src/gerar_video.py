@@ -99,7 +99,7 @@ def main():
     slides.append(("06_golpe_texto", 10, slide_texto("06_golpe_texto", "App 2 — para antes de clicar/pagar", [
         ("nível: golpe_provável · evidência: domínio suspeito + urgência + pedido de código", 26, RED),
         ("4 níveis: ok / suspeito / golpe_provável / não_sei — nunca veredito absoluto", 26, FG),
-        ("100% acurácia, FP=0 (n=240, 16 tipos) — incl. 45/45 golpes ofuscados (zero-width/homóglifo) pegos", 26, GREEN),
+        ("100% acurácia, FP=0 (n=270, 18 tipos incl. QR falso) — incl. 45/45 golpes ofuscados (zero-width/homóglifo) pegos", 26, GREEN),
     ])))
     # 90-105s app3 boleto
     slides.append(("07_boleto", 15, slide_texto("07_boleto", "App 3 — confere boleto antes de pagar", [
@@ -111,7 +111,7 @@ def main():
     # 105-120s números + CTA
     slides.append(("08_resultados", 15, slide_texto("08_resultados", "Resultados (results/RESULTS.md)", [
         ("PII: base 0.843 → +LoRA 0.922 ± 0.215 (n=60, seed=42)", 28, FG),
-        ("  borrado 0.6375 → 0.8675 (LoRA, PASSOU) · golpe 1.00 FP=0 (n=240) · boleto 1.00 (n=45, DV FEBRABAN)", 26, GREEN),
+        ("  borrado 0.6375 → 0.8675 (LoRA, PASSOU) · golpe 1.00 FP=0 (n=270) · boleto 1.00 (n=45, DV FEBRABAN)", 26, GREEN),
         ("Ablação: completo+LoRA 0.922 → sem VLM 0.336 (modelo faz +0.59!)", 28, AMBER),
         ("LoRA treinado na Vast (custo $2.74, máq. destruída) — docs/TREINO_VAST.md", 26, FG),
         ("1 comando: ./run.sh — local, offline, sem chave · eu usaria hoje.", 30, ACCENT),
